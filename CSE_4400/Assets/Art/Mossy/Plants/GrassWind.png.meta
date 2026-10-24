@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 450a69afd3b18c7479c40bd3f1918441
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8312328922383768885
+    second: GrassWind_0
+  - first:
+      213: -5787634510446707168
+    second: GrassWind_1
+  - first:
+      213: -2070563200497548110
+    second: GrassWind_2
+  - first:
+      213: -9131172461157297545
+    second: GrassWind_3
+  - first:
+      213: 9085997556086001132
+    second: GrassWind_4
+  - first:
+      213: 6257282731216074590
+    second: GrassWind_5
+  - first:
+      213: 6345027449677419565
+    second: GrassWind_6
+  - first:
+      213: 3694135565703452254
+    second: GrassWind_7
+  - first:
+      213: -4036130306412939455
+    second: GrassWind_8
+  - first:
+      213: 6629446053325425447
+    second: GrassWind_9
+  - first:
+      213: 3772099478438067782
+    second: GrassWind_10
+  - first:
+      213: -2218296921525362443
+    second: GrassWind_11
+  - first:
+      213: 1527919533681919803
+    second: GrassWind_12
+  - first:
+      213: 6841155793750650871
+    second: GrassWind_13
+  - first:
+      213: 4942296036824939634
+    second: GrassWind_14
+  - first:
+      213: 6957477192811390617
+    second: GrassWind_15
+  - first:
+      213: 1336341991515972795
+    second: GrassWind_16
+  - first:
+      213: -2720153379725930825
+    second: GrassWind_17
+  - first:
+      213: -8823348065476868664
+    second: GrassWind_18
+  - first:
+      213: 4837749799105541088
+    second: GrassWind_19
+  - first:
+      213: 4251213463050636745
+    second: GrassWind_20
+  - first:
+      213: -8717643146228788671
+    second: GrassWind_21
+  - first:
+      213: 1553217404057482781
+    second: GrassWind_22
+  - first:
+      213: 3034307794979039772
+    second: GrassWind_23
+  - first:
+      213: -3885285981982988478
+    second: GrassWind_24
+  - first:
+      213: -7003263002185686434
+    second: GrassWind_25
+  - first:
+      213: 6259617203900385106
+    second: GrassWind_26
+  - first:
+      213: -1106694439794359814
+    second: GrassWind_27
+  - first:
+      213: 4601910946473617331
+    second: GrassWind_28
+  - first:
+      213: -1511844185663450545
+    second: GrassWind_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GrassWind_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 632
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc22c1db2eca4ac80800000000000000
+      internalID: -8312328922383768885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_1
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 632
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e3803b3113eafa0800000000000000
+      internalID: -5787634510446707168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_2
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 632
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4095d4db1e343e0800000000000000
+      internalID: -2070563200497548110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_3
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 632
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772d3ed860f874180800000000000000
+      internalID: -9131172461157297545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_4
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 632
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cedc29833a2f71e70800000000000000
+      internalID: 9085997556086001132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_5
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 632
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57f155dd7556d650800000000000000
+      internalID: 6257282731216074590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 474
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24102c19d01e0850800000000000000
+      internalID: 6345027449677419565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_7
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 474
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5614e189b4344330800000000000000
+      internalID: 3694135565703452254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_8
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 474
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1477113eed8ccf7c0800000000000000
+      internalID: -4036130306412939455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_9
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 474
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc31aaf06800c50800000000000000
+      internalID: 6629446053325425447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_10
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 474
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ebcbd7d70395430800000000000000
+      internalID: 3772099478438067782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_11
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 474
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f06322f3b60731e0800000000000000
+      internalID: -2218296921525362443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37cd7a78b2443510800000000000000
+      internalID: 1527919533681919803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_13
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 316
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffec9bc2faa0fe50800000000000000
+      internalID: 6841155793750650871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_14
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 316
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c75c16f00969440800000000000000
+      internalID: 4942296036824939634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_15
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 316
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996a76205aced8060800000000000000
+      internalID: 6957477192811390617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_16
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 316
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb46fb606f3ab8210800000000000000
+      internalID: 1336341991515972795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_17
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 316
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be8bd2c9e2104ad0800000000000000
+      internalID: -2720153379725930825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 158
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c50f9bbeab2d8580800000000000000
+      internalID: -8823348065476868664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_19
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 158
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e337ef8fc3232340800000000000000
+      internalID: 4837749799105541088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_20
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 158
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdcd79ee185ffa30800000000000000
+      internalID: 4251213463050636745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_21
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 158
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1421a6e1fb5b40780800000000000000
+      internalID: -8717643146228788671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_22
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 158
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16fccbeff22e8510800000000000000
+      internalID: 1553217404057482781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_23
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 158
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1aace2fcd60c1a20800000000000000
+      internalID: 3034307794979039772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24769190cf0b41ac0800000000000000
+      internalID: -3885285981982988478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_25
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 0
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52261687696fce90800000000000000
+      internalID: -7003263002185686434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_26
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 0
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257086c9ea0aed650800000000000000
+      internalID: 6259617203900385106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_27
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 0
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af14821454b34a0f0800000000000000
+      internalID: -1106694439794359814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_28
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 0
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7aa84bf954ddf30800000000000000
+      internalID: 4601910946473617331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GrassWind_29
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 0
+        width: 195
+        height: 158
+      alignment: 9
+      pivot: {x: 0.5, y: 0.003164557}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f425ac529b9d40be0800000000000000
+      internalID: -1511844185663450545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 81d377bdc35dbd44f99fb22413d55d06
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GrassWind_0: -8312328922383768885
+      GrassWind_1: -5787634510446707168
+      GrassWind_10: 3772099478438067782
+      GrassWind_11: -2218296921525362443
+      GrassWind_12: 1527919533681919803
+      GrassWind_13: 6841155793750650871
+      GrassWind_14: 4942296036824939634
+      GrassWind_15: 6957477192811390617
+      GrassWind_16: 1336341991515972795
+      GrassWind_17: -2720153379725930825
+      GrassWind_18: -8823348065476868664
+      GrassWind_19: 4837749799105541088
+      GrassWind_2: -2070563200497548110
+      GrassWind_20: 4251213463050636745
+      GrassWind_21: -8717643146228788671
+      GrassWind_22: 1553217404057482781
+      GrassWind_23: 3034307794979039772
+      GrassWind_24: -3885285981982988478
+      GrassWind_25: -7003263002185686434
+      GrassWind_26: 6259617203900385106
+      GrassWind_27: -1106694439794359814
+      GrassWind_28: 4601910946473617331
+      GrassWind_29: -1511844185663450545
+      GrassWind_3: -9131172461157297545
+      GrassWind_4: 9085997556086001132
+      GrassWind_5: 6257282731216074590
+      GrassWind_6: 6345027449677419565
+      GrassWind_7: 3694135565703452254
+      GrassWind_8: -4036130306412939455
+      GrassWind_9: 6629446053325425447
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

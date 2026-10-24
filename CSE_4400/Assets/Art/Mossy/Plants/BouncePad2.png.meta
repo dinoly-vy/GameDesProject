@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: b64d1f9e67c833342a8f5f35c89ea6e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4505200648083875539
+    second: BouncePad2_0
+  - first:
+      213: -6540022927465248313
+    second: BouncePad2_1
+  - first:
+      213: -8705557453292383488
+    second: BouncePad2_2
+  - first:
+      213: 844851538763696395
+    second: BouncePad2_3
+  - first:
+      213: -5464157658452425462
+    second: BouncePad2_4
+  - first:
+      213: 7547512123389610067
+    second: BouncePad2_5
+  - first:
+      213: 8162547038471071819
+    second: BouncePad2_6
+  - first:
+      213: 2278350299997624833
+    second: BouncePad2_7
+  - first:
+      213: -6694329548741203765
+    second: BouncePad2_8
+  - first:
+      213: 5679324911328696383
+    second: BouncePad2_9
+  - first:
+      213: 6824923503915308907
+    second: BouncePad2_10
+  - first:
+      213: 8651147388811407778
+    second: BouncePad2_11
+  - first:
+      213: -5346652464320458564
+    second: BouncePad2_12
+  - first:
+      213: 1861298396290332120
+    second: BouncePad2_13
+  - first:
+      213: 2207972004438154126
+    second: BouncePad2_14
+  - first:
+      213: 882906615417992010
+    second: BouncePad2_15
+  - first:
+      213: 8821763036331244974
+    second: BouncePad2_16
+  - first:
+      213: -6146584040260926830
+    second: BouncePad2_17
+  - first:
+      213: 8238390011624724093
+    second: BouncePad2_18
+  - first:
+      213: -4112614775737332930
+    second: BouncePad2_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BouncePad2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29d91151ef4a71c0800000000000000
+      internalID: -4505200648083875539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_1
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 336
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c906894ccb2d35a0800000000000000
+      internalID: -6540022927465248313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_2
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 336
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003d0c8ce95af2780800000000000000
+      internalID: -8705557453292383488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_3
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 336
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09c3ff8ff389bb00800000000000000
+      internalID: 844851538763696395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_4
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 336
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05863b5f896b24b0800000000000000
+      internalID: -5464157658452425462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358879ca9462eb860800000000000000
+      internalID: 7547512123389610067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_6
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 224
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b482c72d841374170800000000000000
+      internalID: 8162547038471071819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_7
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 224
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a5341d6835e9f10800000000000000
+      internalID: 2278350299997624833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_8
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 224
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc821e55eb6f813a0800000000000000
+      internalID: -6694329548741203765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_9
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 224
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3816cf9ae301de40800000000000000
+      internalID: 5679324911328696383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67161e44cff6be50800000000000000
+      internalID: 6824923503915308907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 112
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1f6a1e6bc0f0870800000000000000
+      internalID: 8651147388811407778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_12
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 112
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb056b659efdcc5b0800000000000000
+      internalID: -5346652464320458564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_13
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 112
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5b3e3a709a4d910800000000000000
+      internalID: 1861298396290332120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_14
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 112
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b1b86f6da44ae10800000000000000
+      internalID: 2207972004438154126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43f4dd83e6b04c00800000000000000
+      internalID: 882906615417992010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_16
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 0
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadf139edb23d6a70800000000000000
+      internalID: 8821763036331244974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_17
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 0
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2928922a162f2baa0800000000000000
+      internalID: -6146584040260926830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_18
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 0
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7694041114a45270800000000000000
+      internalID: 8238390011624724093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BouncePad2_19
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 0
+        width: 167
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004464286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b472aa6ae0de6c0800000000000000
+      internalID: -4112614775737332930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 645649a8edd5a81498f4072f8093c6ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BouncePad2_0: -4505200648083875539
+      BouncePad2_1: -6540022927465248313
+      BouncePad2_10: 6824923503915308907
+      BouncePad2_11: 8651147388811407778
+      BouncePad2_12: -5346652464320458564
+      BouncePad2_13: 1861298396290332120
+      BouncePad2_14: 2207972004438154126
+      BouncePad2_15: 882906615417992010
+      BouncePad2_16: 8821763036331244974
+      BouncePad2_17: -6146584040260926830
+      BouncePad2_18: 8238390011624724093
+      BouncePad2_19: -4112614775737332930
+      BouncePad2_2: -8705557453292383488
+      BouncePad2_3: 844851538763696395
+      BouncePad2_4: -5464157658452425462
+      BouncePad2_5: 7547512123389610067
+      BouncePad2_6: 8162547038471071819
+      BouncePad2_7: 2278350299997624833
+      BouncePad2_8: -6694329548741203765
+      BouncePad2_9: 5679324911328696383
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

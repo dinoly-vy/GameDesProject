@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 882a4100995cdd94f944f71a7cee1ff6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3780428113675264583
+    second: WizardWalk_0
+  - first:
+      213: -3296105904661747924
+    second: WizardWalk_1
+  - first:
+      213: 3579638112786476959
+    second: WizardWalk_2
+  - first:
+      213: 1696037751385348016
+    second: WizardWalk_3
+  - first:
+      213: 8686772319226258053
+    second: WizardWalk_4
+  - first:
+      213: 2822935972725220548
+    second: WizardWalk_5
+  - first:
+      213: 8955967633970252401
+    second: WizardWalk_6
+  - first:
+      213: -6887877905694037223
+    second: WizardWalk_7
+  - first:
+      213: -9141679009337617509
+    second: WizardWalk_8
+  - first:
+      213: -1333390319657357658
+    second: WizardWalk_9
+  - first:
+      213: -5075511998832402296
+    second: WizardWalk_10
+  - first:
+      213: 4177038986444947335
+    second: WizardWalk_11
+  - first:
+      213: 835149995120763480
+    second: WizardWalk_12
+  - first:
+      213: 8292327941933424695
+    second: WizardWalk_13
+  - first:
+      213: -4861531867079264546
+    second: WizardWalk_14
+  - first:
+      213: 618441050738427979
+    second: WizardWalk_15
+  - first:
+      213: 1033526250944413103
+    second: WizardWalk_16
+  - first:
+      213: -3631592725097089972
+    second: WizardWalk_17
+  - first:
+      213: 8611569076955531230
+    second: WizardWalk_18
+  - first:
+      213: 4899973802610198723
+    second: WizardWalk_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WizardWalk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742a38ef657c67430800000000000000
+      internalID: 3780428113675264583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27a19aa421e142d0800000000000000
+      internalID: -3296105904661747924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f6619d5ed6da130800000000000000
+      internalID: 3579638112786476959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7d9f05959898710800000000000000
+      internalID: 1696037751385348016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5826d2c566d9d8870800000000000000
+      internalID: 8686772319226258053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c465f58f451d2720800000000000000
+      internalID: 2822935972725220548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_6
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a41b2cc1df94c70800000000000000
+      internalID: 8955967633970252401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_7
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b68dec9875960a0800000000000000
+      internalID: -6887877905694037223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_8
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9359cd206b322180800000000000000
+      internalID: -9141679009337617509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_9
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aee0e1a198de7de0800000000000000
+      internalID: -1333390319657357658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880ac507ab82099b0800000000000000
+      internalID: -5075511998832402296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_11
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f3208c3d2d7f930800000000000000
+      internalID: 4177038986444947335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_12
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852a759ee7c079b00800000000000000
+      internalID: 835149995120763480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_13
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730ecfb1454441370800000000000000
+      internalID: 8292327941933424695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_14
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6bf7e368e588cb0800000000000000
+      internalID: -4861531867079264546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4888c7ebd4259800800000000000000
+      internalID: 618441050738427979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_16
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad359d36a2d75e00800000000000000
+      internalID: 1033526250944413103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_17
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44f1b358adf99dc0800000000000000
+      internalID: -3631592725097089972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_18
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed74cae0370728770800000000000000
+      internalID: 8611569076955531230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardWalk_19
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c80d495634300440800000000000000
+      internalID: 4899973802610198723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3d23da28f9ceecd419cd934ad6f68546
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WizardWalk_0: 3780428113675264583
+      WizardWalk_1: -3296105904661747924
+      WizardWalk_10: -5075511998832402296
+      WizardWalk_11: 4177038986444947335
+      WizardWalk_12: 835149995120763480
+      WizardWalk_13: 8292327941933424695
+      WizardWalk_14: -4861531867079264546
+      WizardWalk_15: 618441050738427979
+      WizardWalk_16: 1033526250944413103
+      WizardWalk_17: -3631592725097089972
+      WizardWalk_18: 8611569076955531230
+      WizardWalk_19: 4899973802610198723
+      WizardWalk_2: 3579638112786476959
+      WizardWalk_3: 1696037751385348016
+      WizardWalk_4: 8686772319226258053
+      WizardWalk_5: 2822935972725220548
+      WizardWalk_6: 8955967633970252401
+      WizardWalk_7: -6887877905694037223
+      WizardWalk_8: -9141679009337617509
+      WizardWalk_9: -1333390319657357658
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

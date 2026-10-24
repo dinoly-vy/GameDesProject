@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: d64874ea12a4f7442886f3a53f0c3196
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7569303162780795979
+    second: Sprout2_0
+  - first:
+      213: 6681765120792797426
+    second: Sprout2_1
+  - first:
+      213: 1243163968779947774
+    second: Sprout2_2
+  - first:
+      213: 6866707506378047102
+    second: Sprout2_3
+  - first:
+      213: -2212162058063830949
+    second: Sprout2_4
+  - first:
+      213: -7825939270198673717
+    second: Sprout2_5
+  - first:
+      213: 5934639716771455787
+    second: Sprout2_6
+  - first:
+      213: -1836196158226555923
+    second: Sprout2_7
+  - first:
+      213: -3173581847413512573
+    second: Sprout2_8
+  - first:
+      213: 2781709169723507724
+    second: Sprout2_9
+  - first:
+      213: 2681489756033347678
+    second: Sprout2_10
+  - first:
+      213: 3516460473703382809
+    second: Sprout2_11
+  - first:
+      213: -6690874786088973178
+    second: Sprout2_12
+  - first:
+      213: -8753181471043280922
+    second: Sprout2_13
+  - first:
+      213: -4311413966301412595
+    second: Sprout2_14
+  - first:
+      213: 9008079882669717179
+    second: Sprout2_15
+  - first:
+      213: -3617253099060102173
+    second: Sprout2_16
+  - first:
+      213: 7853416848851621927
+    second: Sprout2_17
+  - first:
+      213: 8100307464638845339
+    second: Sprout2_18
+  - first:
+      213: -5039952660895714409
+    second: Sprout2_19
+  - first:
+      213: -6328178049424013504
+    second: Sprout2_20
+  - first:
+      213: -8147648718598432115
+    second: Sprout2_21
+  - first:
+      213: 4911538467388978950
+    second: Sprout2_22
+  - first:
+      213: -5590804384659463525
+    second: Sprout2_23
+  - first:
+      213: 6880427960773983808
+    second: Sprout2_24
+  - first:
+      213: -6839380051577163878
+    second: Sprout2_25
+  - first:
+      213: 1201215202146581187
+    second: Sprout2_26
+  - first:
+      213: 4003120842173595603
+    second: Sprout2_27
+  - first:
+      213: 2286903981406531456
+    second: Sprout2_28
+  - first:
+      213: 6520834095645355881
+    second: Sprout2_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprout2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b444ac66f119b0960800000000000000
+      internalID: 7569303162780795979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 924
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f02371d9f56abc50800000000000000
+      internalID: 6681765120792797426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 924
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe81b40b0b904110800000000000000
+      internalID: 1243163968779947774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_3
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 924
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7efb2e78127b4f50800000000000000
+      internalID: 6866707506378047102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_4
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 924
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5022872452dc41e0800000000000000
+      internalID: -2212162058063830949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 924
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce370682bda46390800000000000000
+      internalID: -7825939270198673717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 693
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23661c11631c5250800000000000000
+      internalID: 5934639716771455787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 693
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb18fa92558486e0800000000000000
+      internalID: -1836196158226555923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_8
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 693
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3862a47cf1c25f3d0800000000000000
+      internalID: -3173581847413512573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_9
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 693
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0401d170cd9a9620800000000000000
+      internalID: 2781709169723507724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_10
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 693
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e507739d9b0963520800000000000000
+      internalID: 2681489756033347678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_11
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 693
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fbac97b2afcc030800000000000000
+      internalID: 3516460473703382809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 462
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c8c82f4dc3523a0800000000000000
+      internalID: -6690874786088973178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_13
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 462
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef1fe314d3768680800000000000000
+      internalID: -8753181471043280922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_14
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 462
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0342fa27d7ca24c0800000000000000
+      internalID: -4311413966301412595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_15
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 462
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6feda2de0230d70800000000000000
+      internalID: 9008079882669717179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_16
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 462
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb77dfa87feccdc0800000000000000
+      internalID: -3617253099060102173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_17
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 462
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7285edcc301fcfc60800000000000000
+      internalID: 7853416848851621927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 231
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b915e39c8b21a6070800000000000000
+      internalID: 8100307464638845339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_19
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 231
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b68af1cd7e0ab0800000000000000
+      internalID: -5039952660895714409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_20
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 231
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04748a8979bcd28a0800000000000000
+      internalID: -6328178049424013504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_21
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 231
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a164598acbdee80800000000000000
+      internalID: -8147648718598432115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_22
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 231
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607f261b63a492440800000000000000
+      internalID: 4911538467388978950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_23
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 231
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b922da398097962b0800000000000000
+      internalID: -5590804384659463525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e3998b6c03c7f50800000000000000
+      internalID: 6880427960773983808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_25
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 0
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fa9d56414a511a0800000000000000
+      internalID: -6839380051577163878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_26
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cafebeacd29ba010800000000000000
+      internalID: 1201215202146581187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_27
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df38be4231fd8730800000000000000
+      internalID: 4003120842173595603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fa927fd07bcbf10800000000000000
+      internalID: 2286903981406531456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprout2_29
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 144
+        height: 231
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0021645022}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f6236af08ae7a50800000000000000
+      internalID: 6520834095645355881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4feee696d5f4484db3def012bc6b2ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprout2_0: 7569303162780795979
+      Sprout2_1: 6681765120792797426
+      Sprout2_10: 2681489756033347678
+      Sprout2_11: 3516460473703382809
+      Sprout2_12: -6690874786088973178
+      Sprout2_13: -8753181471043280922
+      Sprout2_14: -4311413966301412595
+      Sprout2_15: 9008079882669717179
+      Sprout2_16: -3617253099060102173
+      Sprout2_17: 7853416848851621927
+      Sprout2_18: 8100307464638845339
+      Sprout2_19: -5039952660895714409
+      Sprout2_2: 1243163968779947774
+      Sprout2_20: -6328178049424013504
+      Sprout2_21: -8147648718598432115
+      Sprout2_22: 4911538467388978950
+      Sprout2_23: -5590804384659463525
+      Sprout2_24: 6880427960773983808
+      Sprout2_25: -6839380051577163878
+      Sprout2_26: 1201215202146581187
+      Sprout2_27: 4003120842173595603
+      Sprout2_28: 2286903981406531456
+      Sprout2_29: 6520834095645355881
+      Sprout2_3: 6866707506378047102
+      Sprout2_4: -2212162058063830949
+      Sprout2_5: -7825939270198673717
+      Sprout2_6: 5934639716771455787
+      Sprout2_7: -1836196158226555923
+      Sprout2_8: -3173581847413512573
+      Sprout2_9: 2781709169723507724
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

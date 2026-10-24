@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 58cf2b5ebe208fa4faea8f4287f53d6a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2447042935249407145
+    second: PoisonPlant_0
+  - first:
+      213: -271981032024435066
+    second: PoisonPlant_1
+  - first:
+      213: 7164821816098029170
+    second: PoisonPlant_2
+  - first:
+      213: 5831230508712820247
+    second: PoisonPlant_3
+  - first:
+      213: -6810546458361955835
+    second: PoisonPlant_4
+  - first:
+      213: -7057989350272199606
+    second: PoisonPlant_5
+  - first:
+      213: 4362237378695729897
+    second: PoisonPlant_6
+  - first:
+      213: -643078579147877321
+    second: PoisonPlant_7
+  - first:
+      213: 2065907561610626171
+    second: PoisonPlant_8
+  - first:
+      213: -3384793875251413303
+    second: PoisonPlant_9
+  - first:
+      213: 3127161513530579312
+    second: PoisonPlant_10
+  - first:
+      213: -3880985162672516465
+    second: PoisonPlant_11
+  - first:
+      213: 7500117808501045356
+    second: PoisonPlant_12
+  - first:
+      213: 7120932241152299202
+    second: PoisonPlant_13
+  - first:
+      213: -152344048773641110
+    second: PoisonPlant_14
+  - first:
+      213: -6577099281107329966
+    second: PoisonPlant_15
+  - first:
+      213: -3194002174136594196
+    second: PoisonPlant_16
+  - first:
+      213: 349889297971773902
+    second: PoisonPlant_17
+  - first:
+      213: 9132941658696788435
+    second: PoisonPlant_18
+  - first:
+      213: -4459831569981549636
+    second: PoisonPlant_19
+  - first:
+      213: 4189183942194453774
+    second: PoisonPlant_20
+  - first:
+      213: 8324191612997872598
+    second: PoisonPlant_21
+  - first:
+      213: 5050436822673984394
+    second: PoisonPlant_22
+  - first:
+      213: 980362924415979678
+    second: PoisonPlant_23
+  - first:
+      213: -2590113102299075927
+    second: PoisonPlant_24
+  - first:
+      213: -3571174333687709816
+    second: PoisonPlant_25
+  - first:
+      213: -3410990391566648231
+    second: PoisonPlant_26
+  - first:
+      213: 5051899490472398819
+    second: PoisonPlant_27
+  - first:
+      213: 7369244730660486888
+    second: PoisonPlant_28
+  - first:
+      213: -6059371175654754893
+    second: PoisonPlant_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PoisonPlant_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 684
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac8ba9a594a5f120800000000000000
+      internalID: 2447042935249407145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 684
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6861a8041bab93cf0800000000000000
+      internalID: -271981032024435066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_2
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 684
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27efd7b1b7f8e6360800000000000000
+      internalID: 7164821816098029170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_3
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 684
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e7f33a041bce050800000000000000
+      internalID: 5831230508712820247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_4
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 684
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a7a0774141c71a0800000000000000
+      internalID: -6810546458361955835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_5
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 684
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44198ca41cfc0e90800000000000000
+      internalID: -7057989350272199606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e21717a8c7c98c30800000000000000
+      internalID: 4362237378695729897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_7
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 513
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7345a3f70735317f0800000000000000
+      internalID: -643078579147877321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_8
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 513
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74489c4bf39bac10800000000000000
+      internalID: 2065907561610626171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_9
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 513
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ceb8b367ebc601d0800000000000000
+      internalID: -3384793875251413303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_10
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 513
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079534104d8e56b20800000000000000
+      internalID: 3127161513530579312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_11
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 513
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82d7509e88f32ac0800000000000000
+      internalID: -3880985162672516465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c683945d865c51860800000000000000
+      internalID: 7500117808501045356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_13
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 342
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0528f1522a2d260800000000000000
+      internalID: 7120932241152299202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_14
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 342
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cc33115e3c2edf0800000000000000
+      internalID: -152344048773641110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_15
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 342
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cde110d0379b4a0800000000000000
+      internalID: -6577099281107329966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_16
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 342
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce053c6f1ff9ca3d0800000000000000
+      internalID: -3194002174136594196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_17
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 342
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec18154767e0bd400800000000000000
+      internalID: 349889297971773902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 171
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d92df8dc0abebe70800000000000000
+      internalID: 9132941658696788435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_19
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 171
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb35d29f0de7b12c0800000000000000
+      internalID: -4459831569981549636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_20
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 171
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d5545a998f22a30800000000000000
+      internalID: 4189183942194453774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_21
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 171
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db26072b28758370800000000000000
+      internalID: 8324191612997872598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_22
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 171
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b09082881c61640800000000000000
+      internalID: 5050436822673984394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_23
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 171
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9017c4b2e2fa9d00800000000000000
+      internalID: 980362924415979678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aae0614bd11e0cd0800000000000000
+      internalID: -2590113102299075927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_25
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f3d894dd3a07ec0800000000000000
+      internalID: -3571174333687709816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_26
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c3662af4ab9a0d0800000000000000
+      internalID: -3410990391566648231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_27
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 0
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef859a02d3fb1640800000000000000
+      internalID: 5051899490472398819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_28
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eeffe1e901d44660800000000000000
+      internalID: 7369244730660486888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PoisonPlant_29
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 0
+        width: 238
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0029239766}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b57bd8050ac8eba0800000000000000
+      internalID: -6059371175654754893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2d74334744f57074d97f0a4395ef48f2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PoisonPlant_0: 2447042935249407145
+      PoisonPlant_1: -271981032024435066
+      PoisonPlant_10: 3127161513530579312
+      PoisonPlant_11: -3880985162672516465
+      PoisonPlant_12: 7500117808501045356
+      PoisonPlant_13: 7120932241152299202
+      PoisonPlant_14: -152344048773641110
+      PoisonPlant_15: -6577099281107329966
+      PoisonPlant_16: -3194002174136594196
+      PoisonPlant_17: 349889297971773902
+      PoisonPlant_18: 9132941658696788435
+      PoisonPlant_19: -4459831569981549636
+      PoisonPlant_2: 7164821816098029170
+      PoisonPlant_20: 4189183942194453774
+      PoisonPlant_21: 8324191612997872598
+      PoisonPlant_22: 5050436822673984394
+      PoisonPlant_23: 980362924415979678
+      PoisonPlant_24: -2590113102299075927
+      PoisonPlant_25: -3571174333687709816
+      PoisonPlant_26: -3410990391566648231
+      PoisonPlant_27: 5051899490472398819
+      PoisonPlant_28: 7369244730660486888
+      PoisonPlant_29: -6059371175654754893
+      PoisonPlant_3: 5831230508712820247
+      PoisonPlant_4: -6810546458361955835
+      PoisonPlant_5: -7057989350272199606
+      PoisonPlant_6: 4362237378695729897
+      PoisonPlant_7: -643078579147877321
+      PoisonPlant_8: 2065907561610626171
+      PoisonPlant_9: -3384793875251413303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

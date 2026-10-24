@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 8e4ddd68befecc94b8a4cce47016e038
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -333546869442720500
+    second: SlimeGreen_0
+  - first:
+      213: -1292242400718345371
+    second: SlimeGreen_1
+  - first:
+      213: -3833225532081431400
+    second: SlimeGreen_2
+  - first:
+      213: 5350891728164368291
+    second: SlimeGreen_3
+  - first:
+      213: 243277578138389322
+    second: SlimeGreen_4
+  - first:
+      213: -185550312786678539
+    second: SlimeGreen_5
+  - first:
+      213: -8346885777181025459
+    second: SlimeGreen_6
+  - first:
+      213: -1622431099599813564
+    second: SlimeGreen_7
+  - first:
+      213: -7570513953214519321
+    second: SlimeGreen_8
+  - first:
+      213: -4337565673081518066
+    second: SlimeGreen_9
+  - first:
+      213: 4826530825842230522
+    second: SlimeGreen_10
+  - first:
+      213: 6699319835492837000
+    second: SlimeGreen_11
+  - first:
+      213: 8572201814398406570
+    second: SlimeGreen_12
+  - first:
+      213: 9002164846710197739
+    second: SlimeGreen_13
+  - first:
+      213: 9022469694412698478
+    second: SlimeGreen_14
+  - first:
+      213: 9098735370712501039
+    second: SlimeGreen_15
+  - first:
+      213: 8251793674295131098
+    second: SlimeGreen_16
+  - first:
+      213: 3205862461784109602
+    second: SlimeGreen_17
+  - first:
+      213: -3976196460036577811
+    second: SlimeGreen_18
+  - first:
+      213: -1361744700991655301
+    second: SlimeGreen_19
+  - first:
+      213: 6130945802551322913
+    second: SlimeGreen_20
+  - first:
+      213: 6938540330658348143
+    second: SlimeGreen_21
+  - first:
+      213: -5673255878994959354
+    second: SlimeGreen_22
+  - first:
+      213: 915168844239295726
+    second: SlimeGreen_23
+  - first:
+      213: -6751972326843884132
+    second: SlimeGreen_24
+  - first:
+      213: -6697404140341247646
+    second: SlimeGreen_25
+  - first:
+      213: -828707200600216800
+    second: SlimeGreen_26
+  - first:
+      213: 815441777247884021
+    second: SlimeGreen_27
+  - first:
+      213: 5299562145220949026
+    second: SlimeGreen_28
+  - first:
+      213: -1024854224733086265
+    second: SlimeGreen_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SlimeGreen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d4ce2b3e00f5bf0800000000000000
+      internalID: -333546869442720500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 408
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b2c751268011ee0800000000000000
+      internalID: -1292242400718345371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_2
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 408
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c145810b5adcac0800000000000000
+      internalID: -3833225532081431400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_3
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 408
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af20d03daf224a40800000000000000
+      internalID: 5350891728164368291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_4
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 408
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b81ca1bab406300800000000000000
+      internalID: 243277578138389322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_5
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 408
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc236e39facc6df0800000000000000
+      internalID: -185550312786678539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 306
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b5d5efb97e92c80800000000000000
+      internalID: -8346885777181025459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_7
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 306
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4448ecbc287fb79e0800000000000000
+      internalID: -1622431099599813564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_8
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 306
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7a28b7ba120f690800000000000000
+      internalID: -7570513953214519321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_9
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 306
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e084c02700fddc3c0800000000000000
+      internalID: -4337565673081518066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_10
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 306
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af48ccbc6384bf240800000000000000
+      internalID: 4826530825842230522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_11
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 306
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886674755e3c8fc50800000000000000
+      internalID: 6699319835492837000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf0d2af12496f670800000000000000
+      internalID: 8572201814398406570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_13
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 204
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed8ba98b3d1eec70800000000000000
+      internalID: 9002164846710197739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_14
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 204
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63323c4260463d70800000000000000
+      internalID: 9022469694412698478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_15
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 204
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bc99ccc93354e70800000000000000
+      internalID: 9098735370712501039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_16
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 204
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb3d2c70a2448270800000000000000
+      internalID: 8251793674295131098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_17
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 204
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222b6617ce28d7c20800000000000000
+      internalID: 3205862461784109602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 102
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5aa5ae266b1d8c0800000000000000
+      internalID: -3976196460036577811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_19
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 102
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b723f96c86c1a1de0800000000000000
+      internalID: -1361744700991655301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_20
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 102
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1296e3a69be751550800000000000000
+      internalID: 6130945802551322913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_21
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 102
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cbc943ba5aa4060800000000000000
+      internalID: 6938540330658348143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_22
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 102
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604eb9416db8441b0800000000000000
+      internalID: -5673255878994959354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_23
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 102
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4536e073553bc00800000000000000
+      internalID: 915168844239295726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dd33531fc2c42a0800000000000000
+      internalID: -6751972326843884132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_25
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261cab13b6a0e03a0800000000000000
+      internalID: -6697404140341247646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_26
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 0
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b6a651137df74f0800000000000000
+      internalID: -828707200600216800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_27
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 0
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f29fdbd9f7015b00800000000000000
+      internalID: 815441777247884021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_28
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 0
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224700b51b3db8940800000000000000
+      internalID: 5299562145220949026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeGreen_29
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 0
+        width: 153
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.004901961}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdd934338cf6c1f0800000000000000
+      internalID: -1024854224733086265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8ca0c4a30b4963d44b7098c79f10228f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SlimeGreen_0: -333546869442720500
+      SlimeGreen_1: -1292242400718345371
+      SlimeGreen_10: 4826530825842230522
+      SlimeGreen_11: 6699319835492837000
+      SlimeGreen_12: 8572201814398406570
+      SlimeGreen_13: 9002164846710197739
+      SlimeGreen_14: 9022469694412698478
+      SlimeGreen_15: 9098735370712501039
+      SlimeGreen_16: 8251793674295131098
+      SlimeGreen_17: 3205862461784109602
+      SlimeGreen_18: -3976196460036577811
+      SlimeGreen_19: -1361744700991655301
+      SlimeGreen_2: -3833225532081431400
+      SlimeGreen_20: 6130945802551322913
+      SlimeGreen_21: 6938540330658348143
+      SlimeGreen_22: -5673255878994959354
+      SlimeGreen_23: 915168844239295726
+      SlimeGreen_24: -6751972326843884132
+      SlimeGreen_25: -6697404140341247646
+      SlimeGreen_26: -828707200600216800
+      SlimeGreen_27: 815441777247884021
+      SlimeGreen_28: 5299562145220949026
+      SlimeGreen_29: -1024854224733086265
+      SlimeGreen_3: 5350891728164368291
+      SlimeGreen_4: 243277578138389322
+      SlimeGreen_5: -185550312786678539
+      SlimeGreen_6: -8346885777181025459
+      SlimeGreen_7: -1622431099599813564
+      SlimeGreen_8: -7570513953214519321
+      SlimeGreen_9: -4337565673081518066
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

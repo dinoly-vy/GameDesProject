@@ -1,0 +1,1180 @@
+fileFormatVersion: 2
+guid: 859bd5b4f11e55e4786691b5542adcf3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2429967955094951849
+    second: BlueFlower2_0
+  - first:
+      213: 4277262447022586956
+    second: BlueFlower2_1
+  - first:
+      213: 6360651043695539867
+    second: BlueFlower2_2
+  - first:
+      213: -5838809848761916641
+    second: BlueFlower2_3
+  - first:
+      213: 9112026755466098579
+    second: BlueFlower2_4
+  - first:
+      213: -2574315813206183923
+    second: BlueFlower2_5
+  - first:
+      213: 1604248933393820606
+    second: BlueFlower2_6
+  - first:
+      213: -5587652918538202956
+    second: BlueFlower2_7
+  - first:
+      213: 2223028723030957663
+    second: BlueFlower2_8
+  - first:
+      213: -9047380077220454408
+    second: BlueFlower2_9
+  - first:
+      213: 3676186120143313476
+    second: BlueFlower2_10
+  - first:
+      213: 6006798790399385593
+    second: BlueFlower2_11
+  - first:
+      213: 4459810063954914847
+    second: BlueFlower2_12
+  - first:
+      213: -6336578149331646883
+    second: BlueFlower2_13
+  - first:
+      213: -1991666932515862668
+    second: BlueFlower2_14
+  - first:
+      213: -7974167119075839083
+    second: BlueFlower2_15
+  - first:
+      213: 3559314578834349987
+    second: BlueFlower2_16
+  - first:
+      213: -6235351348275078117
+    second: BlueFlower2_17
+  - first:
+      213: -1813286665925579830
+    second: BlueFlower2_18
+  - first:
+      213: 7052220853882429879
+    second: BlueFlower2_19
+  - first:
+      213: 6703786049856344340
+    second: BlueFlower2_20
+  - first:
+      213: -3563789084787434317
+    second: BlueFlower2_21
+  - first:
+      213: -537432520523199773
+    second: BlueFlower2_22
+  - first:
+      213: -8366521536456107101
+    second: BlueFlower2_23
+  - first:
+      213: 596086972853805782
+    second: BlueFlower2_24
+  - first:
+      213: 7358671814093608445
+    second: BlueFlower2_25
+  - first:
+      213: 3459023328914272966
+    second: BlueFlower2_26
+  - first:
+      213: 3092440503026239991
+    second: BlueFlower2_27
+  - first:
+      213: -2086497256819454251
+    second: BlueFlower2_28
+  - first:
+      213: -1102774058678310098
+    second: BlueFlower2_29
+  - first:
+      213: 8153123014469210314
+    second: BlueFlower2_30
+  - first:
+      213: 2508856507428396606
+    second: BlueFlower2_31
+  - first:
+      213: 5650503956354871914
+    second: BlueFlower2_32
+  - first:
+      213: -8201532749207995370
+    second: BlueFlower2_33
+  - first:
+      213: -7524101464070130647
+    second: BlueFlower2_34
+  - first:
+      213: -462086424675564660
+    second: BlueFlower2_35
+  - first:
+      213: 1039798536206127934
+    second: BlueFlower2_36
+  - first:
+      213: -65801487663849436
+    second: BlueFlower2_37
+  - first:
+      213: -1838626928487782376
+    second: BlueFlower2_38
+  - first:
+      213: 2339544448444377737
+    second: BlueFlower2_39
+  - first:
+      213: -4492869011099747168
+    second: BlueFlower2_40
+  - first:
+      213: -6138124920345855472
+    second: BlueFlower2_41
+  - first:
+      213: 2973315742791926039
+    second: BlueFlower2_42
+  - first:
+      213: 3591425198236777461
+    second: BlueFlower2_43
+  - first:
+      213: 3096418901169740633
+    second: BlueFlower2_44
+  - first:
+      213: 3668926002113120944
+    second: BlueFlower2_45
+  - first:
+      213: -8549354298800973234
+    second: BlueFlower2_46
+  - first:
+      213: -6951498195210898742
+    second: BlueFlower2_47
+  - first:
+      213: 1278291124128254198
+    second: BlueFlower2_48
+  - first:
+      213: 2880322223861116342
+    second: BlueFlower2_49
+  - first:
+      213: 4933663887628301557
+    second: BlueFlower2_50
+  - first:
+      213: 5497155511793126879
+    second: BlueFlower2_51
+  - first:
+      213: -1527207362284820952
+    second: BlueFlower2_52
+  - first:
+      213: 3518003609928639328
+    second: BlueFlower2_53
+  - first:
+      213: 1601418186930450215
+    second: BlueFlower2_54
+  - first:
+      213: 3737412327482854707
+    second: BlueFlower2_55
+  - first:
+      213: 1580202614508607869
+    second: BlueFlower2_56
+  - first:
+      213: -7170330052845201764
+    second: BlueFlower2_57
+  - first:
+      213: 6456118664514388668
+    second: BlueFlower2_58
+  - first:
+      213: -8247349505994417249
+    second: BlueFlower2_59
+  - first:
+      213: -1349240059301507186
+    second: BlueFlower2_60
+  - first:
+      213: 2885737478925254523
+    second: BlueFlower2_61
+  - first:
+      213: -6843925898982810498
+    second: BlueFlower2_62
+  - first:
+      213: 72084372561189458
+    second: BlueFlower2_63
+  - first:
+      213: 8814164304837877348
+    second: BlueFlower2_64
+  - first:
+      213: 6249713668025624373
+    second: BlueFlower2_65
+  - first:
+      213: -6328783548823838874
+    second: BlueFlower2_66
+  - first:
+      213: -4759639204038311759
+    second: BlueFlower2_67
+  - first:
+      213: -7774585157911943787
+    second: BlueFlower2_68
+  - first:
+      213: 6097453832886481842
+    second: BlueFlower2_69
+  - first:
+      213: -1599621532313062283
+    second: BlueFlower2_70
+  - first:
+      213: -5958592490782424303
+    second: BlueFlower2_71
+  - first:
+      213: -2977731750914063145
+    second: BlueFlower2_72
+  - first:
+      213: -5498351480774866165
+    second: BlueFlower2_73
+  - first:
+      213: 5948483897056989459
+    second: BlueFlower2_74
+  - first:
+      213: 1915422945470821511
+    second: BlueFlower2_75
+  - first:
+      213: 2122257144828074408
+    second: BlueFlower2_76
+  - first:
+      213: 2339000607001009601
+    second: BlueFlower2_77
+  - first:
+      213: -6247081089264548289
+    second: BlueFlower2_78
+  - first:
+      213: 5280062526533053662
+    second: BlueFlower2_79
+  - first:
+      213: 8638976316797719970
+    second: BlueFlower2_80
+  - first:
+      213: -3309093582137432746
+    second: BlueFlower2_81
+  - first:
+      213: -5195035146088734871
+    second: BlueFlower2_82
+  - first:
+      213: -1360182537714685897
+    second: BlueFlower2_83
+  - first:
+      213: 8948358933325670981
+    second: BlueFlower2_84
+  - first:
+      213: -6777508138974173686
+    second: BlueFlower2_85
+  - first:
+      213: -6119436867153219001
+    second: BlueFlower2_86
+  - first:
+      213: 7311401949491248906
+    second: BlueFlower2_87
+  - first:
+      213: -2359789496835364511
+    second: BlueFlower2_88
+  - first:
+      213: -1772383641484014932
+    second: BlueFlower2_89
+  - first:
+      213: -4603300365714114963
+    second: BlueFlower2_90
+  - first:
+      213: 1485098709187517951
+    second: BlueFlower2_91
+  - first:
+      213: 861223972004139440
+    second: BlueFlower2_92
+  - first:
+      213: -7819145758740785815
+    second: BlueFlower2_93
+  - first:
+      213: -947194393319249186
+    second: BlueFlower2_94
+  - first:
+      213: 6153693884692391645
+    second: BlueFlower2_95
+  - first:
+      213: 2647271395799262666
+    second: BlueFlower2_96
+  - first:
+      213: 2661118410703833809
+    second: BlueFlower2_97
+  - first:
+      213: -4584910458874159330
+    second: BlueFlower2_98
+  - first:
+      213: 1148296503722918117
+    second: BlueFlower2_99
+  - first:
+      213: 7138512829271782910
+    second: BlueFlower2_100
+  - first:
+      213: -8745397847429721619
+    second: BlueFlower2_101
+  - first:
+      213: 4274770545318232522
+    second: BlueFlower2_102
+  - first:
+      213: 7751924274239504865
+    second: BlueFlower2_103
+  - first:
+      213: -2521712543971226482
+    second: BlueFlower2_104
+  - first:
+      213: -2181098180983662970
+    second: BlueFlower2_105
+  - first:
+      213: -9029478626695875199
+    second: BlueFlower2_106
+  - first:
+      213: 2234059734689710701
+    second: BlueFlower2_107
+  - first:
+      213: -3300627924485755113
+    second: BlueFlower2_108
+  - first:
+      213: 185050424192851837
+    second: BlueFlower2_109
+  - first:
+      213: -4705590152259561091
+    second: BlueFlower2_110
+  - first:
+      213: -3537619131144802053
+    second: BlueFlower2_111
+  - first:
+      213: 1945438178144622861
+    second: BlueFlower2_112
+  - first:
+      213: 8819138409815761623
+    second: BlueFlower2_113
+  - first:
+      213: -6484790539588438830
+    second: BlueFlower2_114
+  - first:
+      213: -6587800870003304444
+    second: BlueFlower2_115
+  - first:
+      213: -8847323455244119305
+    second: BlueFlower2_116
+  - first:
+      213: 1502970990968649622
+    second: BlueFlower2_117
+  - first:
+      213: 505599426743053324
+    second: BlueFlower2_118
+  - first:
+      213: 8398095842533210197
+    second: BlueFlower2_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueFlower2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7540b0bfaf8b120800000000000000
+      internalID: 2429967955094951849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1280
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c36ed9883eb5b30800000000000000
+      internalID: 4277262447022586956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1280
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96b0bf8c62954850800000000000000
+      internalID: 6360651043695539867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1280
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f136e7db06168fea0800000000000000
+      internalID: -5838809848761916641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1280
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39779677e0c647e70800000000000000
+      internalID: 9112026755466098579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1280
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00bc2e3861364cd0800000000000000
+      internalID: -2574315813206183923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbec3eb7ef634610800000000000000
+      internalID: 1604248933393820606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_7
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 960
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b01b56764ba472b0800000000000000
+      internalID: -5587652918538202956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_8
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 960
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e10c178d8c9de10800000000000000
+      internalID: 2223028723030957663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_9
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 960
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff145d31cf317280800000000000000
+      internalID: -9047380077220454408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_10
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 960
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a1d5b8ccf640330800000000000000
+      internalID: 3676186120143313476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_11
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 960
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff500bacaf6c5350800000000000000
+      internalID: 6006798790399385593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eaeb3cf9d64ed30800000000000000
+      internalID: 4459810063954914847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_13
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 640
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56c59deeb3ff08a0800000000000000
+      internalID: -6336578149331646883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_14
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 640
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47700882a7d2c54e0800000000000000
+      internalID: -1991666932515862668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_15
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 640
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59372ef0141165190800000000000000
+      internalID: -7974167119075839083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_16
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 640
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af5a4b50c9356130800000000000000
+      internalID: 3559314578834349987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_17
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 640
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c9f4c2cf49779a0800000000000000
+      internalID: -6235351348275078117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbad817269e5d6e0800000000000000
+      internalID: -1813286665925579830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_19
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 320
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1a34990858ed160800000000000000
+      internalID: 7052220853882429879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_20
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 320
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41118e7e4e1a80d50800000000000000
+      internalID: 6703786049856344340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_21
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 320
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc94da85b0ea8ec0800000000000000
+      internalID: -3563789084787434317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_22
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 320
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eac87358f7aa88f0800000000000000
+      internalID: -537432520523199773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_23
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 320
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3abd0e58df424eb80800000000000000
+      internalID: -8366521536456107101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2603091f9b54800800000000000000
+      internalID: 596086972853805782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_25
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df59ab9e6014f1660800000000000000
+      internalID: 7358671814093608445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_26
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c279b5146be00030800000000000000
+      internalID: 3459023328914272966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_27
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9c8e7c04e8aea20800000000000000
+      internalID: 3092440503026239991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_28
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de0376bcc54b03e0800000000000000
+      internalID: -2086497256819454251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueFlower2_29
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 360
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0015625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ba6fc16d822b0f0800000000000000
+      internalID: -1102774058678310098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b2016ded5b40e77439989852e1132445
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlueFlower2_0: 2429967955094951849
+      BlueFlower2_1: 4277262447022586956
+      BlueFlower2_10: 3676186120143313476
+      BlueFlower2_11: 6006798790399385593
+      BlueFlower2_12: 4459810063954914847
+      BlueFlower2_13: -6336578149331646883
+      BlueFlower2_14: -1991666932515862668
+      BlueFlower2_15: -7974167119075839083
+      BlueFlower2_16: 3559314578834349987
+      BlueFlower2_17: -6235351348275078117
+      BlueFlower2_18: -1813286665925579830
+      BlueFlower2_19: 7052220853882429879
+      BlueFlower2_2: 6360651043695539867
+      BlueFlower2_20: 6703786049856344340
+      BlueFlower2_21: -3563789084787434317
+      BlueFlower2_22: -537432520523199773
+      BlueFlower2_23: -8366521536456107101
+      BlueFlower2_24: 596086972853805782
+      BlueFlower2_25: 7358671814093608445
+      BlueFlower2_26: 3459023328914272966
+      BlueFlower2_27: 3092440503026239991
+      BlueFlower2_28: -2086497256819454251
+      BlueFlower2_29: -1102774058678310098
+      BlueFlower2_3: -5838809848761916641
+      BlueFlower2_4: 9112026755466098579
+      BlueFlower2_5: -2574315813206183923
+      BlueFlower2_6: 1604248933393820606
+      BlueFlower2_7: -5587652918538202956
+      BlueFlower2_8: 2223028723030957663
+      BlueFlower2_9: -9047380077220454408
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

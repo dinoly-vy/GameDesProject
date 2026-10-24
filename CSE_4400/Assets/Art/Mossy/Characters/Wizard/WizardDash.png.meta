@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: a74450b5e364e854e9b03efb8fa1f92b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 779684245813450795
+    second: WizardDash_0
+  - first:
+      213: -7444109307293791666
+    second: WizardDash_1
+  - first:
+      213: 3888816610576550484
+    second: WizardDash_2
+  - first:
+      213: 8153998578915328210
+    second: WizardDash_3
+  - first:
+      213: 9113148263631754095
+    second: WizardDash_4
+  - first:
+      213: 3323653398092388006
+    second: WizardDash_5
+  - first:
+      213: -5959187945887774984
+    second: WizardDash_6
+  - first:
+      213: -8407043114320600287
+    second: WizardDash_7
+  - first:
+      213: -5396193799542865135
+    second: WizardDash_8
+  - first:
+      213: 5563196853826678598
+    second: WizardDash_9
+  - first:
+      213: 3666089115183832500
+    second: WizardDash_10
+  - first:
+      213: 1811700836904004158
+    second: WizardDash_11
+  - first:
+      213: 2737545078860997526
+    second: WizardDash_12
+  - first:
+      213: 6196282905676280330
+    second: WizardDash_13
+  - first:
+      213: -4276365761747953678
+    second: WizardDash_14
+  - first:
+      213: -3244401824247193498
+    second: WizardDash_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WizardDash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28ddacc0bef1da00800000000000000
+      internalID: 779684245813450795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a039d860631b890800000000000000
+      internalID: -7444109307293791666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_2
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45acd0e7a1ad7f530800000000000000
+      internalID: 3888816610576550484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 438
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0c94b7182d82170800000000000000
+      internalID: 8153998578915328210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f631d3fef08687e70800000000000000
+      internalID: 9113148263631754095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_5
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a611d5f72dff1e20800000000000000
+      internalID: 3323653398092388006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_6
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6c197e226bc4da0800000000000000
+      internalID: -5959187945887774984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_7
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 292
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123e68774de245b80800000000000000
+      internalID: -8407043114320600287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113051f545edc15b0800000000000000
+      internalID: -5396193799542865135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_9
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fe8ef3012743d40800000000000000
+      internalID: 5563196853826678598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_10
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd557160a090e230800000000000000
+      internalID: 3666089115183832500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_11
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 146
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ae0f6ff44742910800000000000000
+      internalID: 1811700836904004158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693e02ebeb6bdf520800000000000000
+      internalID: 2737545078860997526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_13
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02f8a0397e9df550800000000000000
+      internalID: 6196282905676280330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_14
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7de513ffb47a4c0800000000000000
+      internalID: -4276365761747953678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WizardDash_15
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 0
+        width: 134
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034246575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660ed1dfab199f2d0800000000000000
+      internalID: -3244401824247193498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 730e544af10992c43a8594e8f2f38085
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WizardDash_0: 779684245813450795
+      WizardDash_1: -7444109307293791666
+      WizardDash_10: 3666089115183832500
+      WizardDash_11: 1811700836904004158
+      WizardDash_12: 2737545078860997526
+      WizardDash_13: 6196282905676280330
+      WizardDash_14: -4276365761747953678
+      WizardDash_15: -3244401824247193498
+      WizardDash_2: 3888816610576550484
+      WizardDash_3: 8153998578915328210
+      WizardDash_4: 9113148263631754095
+      WizardDash_5: 3323653398092388006
+      WizardDash_6: -5959187945887774984
+      WizardDash_7: -8407043114320600287
+      WizardDash_8: -5396193799542865135
+      WizardDash_9: 5563196853826678598
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

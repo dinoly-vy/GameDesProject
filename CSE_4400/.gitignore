@@ -106,3 +106,6 @@ InitTestScene*.unity*
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
 .DS_Store
+
+# Unity crash-recovery scenes
+/[Aa]ssets/_Recovery/

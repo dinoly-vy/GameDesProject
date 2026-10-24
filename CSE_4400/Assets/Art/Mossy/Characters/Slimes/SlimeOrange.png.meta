@@ -1,0 +1,877 @@
+fileFormatVersion: 2
+guid: b4a3199de381df04aa173c3a72974013
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1491395644184643914
+    second: SlimeOrange_0
+  - first:
+      213: 8987762137887152276
+    second: SlimeOrange_1
+  - first:
+      213: -643537186568063600
+    second: SlimeOrange_2
+  - first:
+      213: -4678929009866580910
+    second: SlimeOrange_3
+  - first:
+      213: -1593833576666595171
+    second: SlimeOrange_4
+  - first:
+      213: -5572681177311581499
+    second: SlimeOrange_5
+  - first:
+      213: -9156823407297711377
+    second: SlimeOrange_6
+  - first:
+      213: -1557846030046834514
+    second: SlimeOrange_7
+  - first:
+      213: 8647582223567662770
+    second: SlimeOrange_8
+  - first:
+      213: -8721456563058699297
+    second: SlimeOrange_9
+  - first:
+      213: -5166539415321101018
+    second: SlimeOrange_10
+  - first:
+      213: 8742061274614205004
+    second: SlimeOrange_11
+  - first:
+      213: 2534515922371768739
+    second: SlimeOrange_12
+  - first:
+      213: 4984261344786282701
+    second: SlimeOrange_13
+  - first:
+      213: -3640969168958179315
+    second: SlimeOrange_14
+  - first:
+      213: 8137544890951018858
+    second: SlimeOrange_15
+  - first:
+      213: -5334831637494803325
+    second: SlimeOrange_16
+  - first:
+      213: -1700203146693084287
+    second: SlimeOrange_17
+  - first:
+      213: 3720564761102775418
+    second: SlimeOrange_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SlimeOrange_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49c037cf6082b410800000000000000
+      internalID: 1491395644184643914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_1
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 580
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49818729b02fabc70800000000000000
+      internalID: 8987762137887152276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_2
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 580
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0953bd2a652b117f0800000000000000
+      internalID: -643537186568063600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_3
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 580
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25cd1a50bda111fb0800000000000000
+      internalID: -4678929009866580910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_4
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 580
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9082b77ec091e9e0800000000000000
+      internalID: -1593833576666595171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_5
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 580
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca66db9efbd9a2b0800000000000000
+      internalID: -5572681177311581499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 435
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2b90140ad6ce080800000000000000
+      internalID: -9156823407297711377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_7
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 435
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea05e4c1a4b616ae0800000000000000
+      internalID: -1557846030046834514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_8
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 435
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2beabb92732620870800000000000000
+      internalID: 8647582223567662770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_9
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 435
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd313e2d67927f680800000000000000
+      internalID: -8721456563058699297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_10
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 435
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d3bb776c3cc48b0800000000000000
+      internalID: -5166539415321101018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_11
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 435
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a041e696a025970800000000000000
+      internalID: 8742061274614205004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a17a8e8dc86c2320800000000000000
+      internalID: 2534515922371768739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_13
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 290
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc872bb0947ab2540800000000000000
+      internalID: 4984261344786282701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_14
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 290
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d08391ed4dda87dc0800000000000000
+      internalID: -3640969168958179315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_15
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 290
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a692ee8b6fd5ee070800000000000000
+      internalID: 8137544890951018858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_16
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 290
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3845b9e04eed6f5b0800000000000000
+      internalID: -5334831637494803325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_17
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 290
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b7b530f3aa768e0800000000000000
+      internalID: -1700203146693084287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 145
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74fd5510f912a330800000000000000
+      internalID: 3720564761102775418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_19
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 145
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ffb2eb4f22d5549a3c448393940709
+      internalID: 432298669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_20
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 145
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9223d1cb468394d8f70b156a2321c2
+      internalID: 147735376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_21
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 145
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa94819aabcdd5842baa67020d52f2ae
+      internalID: 1478404763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_22
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 145
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92a618e6dc5ea71488d4a72b2b3af91a
+      internalID: -1829612926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_23
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 145
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16720c82b6128f94596fdd35fc1d42e3
+      internalID: -1650866352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00cdc87dba03b0b47b3ccfc2acbb7f91
+      internalID: 1453494898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_25
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67c96868d6de1b49977b6bd8fd6b15a
+      internalID: 1658776471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_26
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86d80c550c970ae42937cbcb24ce1a4f
+      internalID: 1427661680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_27
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 0
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d79b4e8771904d4794d058edbdf6dbf
+      internalID: -648430516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_28
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c13f16675abe4141b155c0bf35bfcdf
+      internalID: 494410597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlimeOrange_29
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 0
+        width: 238
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0034482758}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f74a868735be23848b13bc473113058c
+      internalID: -790110037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 515e271f8f93bd745a1f551d0272c3ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SlimeOrange_0: 1491395644184643914
+      SlimeOrange_1: 8987762137887152276
+      SlimeOrange_10: -5166539415321101018
+      SlimeOrange_11: 8742061274614205004
+      SlimeOrange_12: 2534515922371768739
+      SlimeOrange_13: 4984261344786282701
+      SlimeOrange_14: -3640969168958179315
+      SlimeOrange_15: 8137544890951018858
+      SlimeOrange_16: -5334831637494803325
+      SlimeOrange_17: -1700203146693084287
+      SlimeOrange_18: 3720564761102775418
+      SlimeOrange_19: 432298669
+      SlimeOrange_2: -643537186568063600
+      SlimeOrange_20: 147735376
+      SlimeOrange_21: 1478404763
+      SlimeOrange_22: -1829612926
+      SlimeOrange_23: -1650866352
+      SlimeOrange_24: 1453494898
+      SlimeOrange_25: 1658776471
+      SlimeOrange_26: 1427661680
+      SlimeOrange_27: -648430516
+      SlimeOrange_28: 494410597
+      SlimeOrange_29: -790110037
+      SlimeOrange_3: -4678929009866580910
+      SlimeOrange_4: -1593833576666595171
+      SlimeOrange_5: -5572681177311581499
+      SlimeOrange_6: -9156823407297711377
+      SlimeOrange_7: -1557846030046834514
+      SlimeOrange_8: 8647582223567662770
+      SlimeOrange_9: -8721456563058699297
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

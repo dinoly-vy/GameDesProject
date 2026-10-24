@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 38ec8993e647494488fc64133e0ee3d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8581876271254444398
+    second: Fern_0
+  - first:
+      213: 2748142535608618216
+    second: Fern_1
+  - first:
+      213: -9199251802646266135
+    second: Fern_2
+  - first:
+      213: -3197315582501088132
+    second: Fern_3
+  - first:
+      213: 1732375471906732588
+    second: Fern_4
+  - first:
+      213: 247457607386530912
+    second: Fern_5
+  - first:
+      213: 4698723864632559608
+    second: Fern_6
+  - first:
+      213: -922743055119579587
+    second: Fern_7
+  - first:
+      213: 4126190707104301120
+    second: Fern_8
+  - first:
+      213: 2367990985142014496
+    second: Fern_9
+  - first:
+      213: 4976687946020084833
+    second: Fern_10
+  - first:
+      213: 2655071336526757648
+    second: Fern_11
+  - first:
+      213: 8415631503916827379
+    second: Fern_12
+  - first:
+      213: 163625588435242592
+    second: Fern_13
+  - first:
+      213: -33432110160181742
+    second: Fern_14
+  - first:
+      213: -4689986835274866717
+    second: Fern_15
+  - first:
+      213: 2732492504566578439
+    second: Fern_16
+  - first:
+      213: 2959982989131641735
+    second: Fern_17
+  - first:
+      213: -4174775063523278487
+    second: Fern_18
+  - first:
+      213: 3804665424419605391
+    second: Fern_19
+  - first:
+      213: -286593275800353782
+    second: Fern_20
+  - first:
+      213: 4327844759459010137
+    second: Fern_21
+  - first:
+      213: -4726419059239017201
+    second: Fern_22
+  - first:
+      213: 3928057365624279620
+    second: Fern_23
+  - first:
+      213: -2511815407673135386
+    second: Fern_24
+  - first:
+      213: 5695691549326646423
+    second: Fern_25
+  - first:
+      213: -2616378202722821967
+    second: Fern_26
+  - first:
+      213: -6839095168692847404
+    second: Fern_27
+  - first:
+      213: -4140212992018094813
+    second: Fern_28
+  - first:
+      213: 761079277112760593
+    second: Fern_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 196.92308
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fern_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 728
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2966681000d07e880800000000000000
+      internalID: -8581876271254444398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 728
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecc71b631d532620800000000000000
+      internalID: 2748142535608618216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_2
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 728
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eeb5e7a931b55080800000000000000
+      internalID: -9199251802646266135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_3
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 728
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c749336fa6ad0a3d0800000000000000
+      internalID: -3197315582501088132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_4
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 728
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ab99c2052aa0810800000000000000
+      internalID: 1732375471906732588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_5
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 728
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0640e3102652f6300800000000000000
+      internalID: 247457607386530912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 546
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f70311c578353140800000000000000
+      internalID: 4698723864632559608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_7
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 546
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3683ac8412c133f0800000000000000
+      internalID: -922743055119579587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_8
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 546
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040487c269c234930800000000000000
+      internalID: 4126190707104301120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_9
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 546
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02297bc314bccd020800000000000000
+      internalID: 2367990985142014496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_10
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 546
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cde7cb15fb01540800000000000000
+      internalID: 4976687946020084833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_11
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 546
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01fbffa3055b8d420800000000000000
+      internalID: 2655071336526757648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 364
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f28c8fc3445ac470800000000000000
+      internalID: 8415631503916827379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_13
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 364
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ec8d21b90554200800000000000000
+      internalID: 163625588435242592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_14
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 364
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2168fc54ca9398ff0800000000000000
+      internalID: -33432110160181742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_15
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 364
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efde2a62d1d9eeb0800000000000000
+      internalID: -4689986835274866717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_16
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 364
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dbb1e9473cbe520800000000000000
+      internalID: 2732492504566578439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_17
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 364
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783f36098d8f31920800000000000000
+      internalID: 2959982989131641735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 182
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9614989d2383016c0800000000000000
+      internalID: -4174775063523278487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_19
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 182
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bcdb7ab03ecc430800000000000000
+      internalID: 3804665424419605391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_20
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 182
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0487e02fe0d50cf0800000000000000
+      internalID: -286593275800353782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_21
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 182
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956179af0e79f0c30800000000000000
+      internalID: 4327844759459010137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_22
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 182
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f052c6248e2686eb0800000000000000
+      internalID: -4726419059239017201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_23
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 182
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442546fbc53438630800000000000000
+      internalID: 3928057365624279620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee2a44e13d342dd0800000000000000
+      internalID: -2511815407673135386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_25
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 0
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c1fcb79492b0f40800000000000000
+      internalID: 5695691549326646423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_26
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 0
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b891a403e1c0bbd0800000000000000
+      internalID: -2616378202722821967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_27
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 0
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dcf8fcdd27a611a0800000000000000
+      internalID: -6839095168692847404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_28
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325ed4438320b86c0800000000000000
+      internalID: -4140212992018094813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fern_29
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 0
+        width: 119
+        height: 182
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0027472528}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1199736f195ef8a00800000000000000
+      internalID: 761079277112760593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ab156bc5533476e45afa5aa2ab18249d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fern_0: -8581876271254444398
+      Fern_1: 2748142535608618216
+      Fern_10: 4976687946020084833
+      Fern_11: 2655071336526757648
+      Fern_12: 8415631503916827379
+      Fern_13: 163625588435242592
+      Fern_14: -33432110160181742
+      Fern_15: -4689986835274866717
+      Fern_16: 2732492504566578439
+      Fern_17: 2959982989131641735
+      Fern_18: -4174775063523278487
+      Fern_19: 3804665424419605391
+      Fern_2: -9199251802646266135
+      Fern_20: -286593275800353782
+      Fern_21: 4327844759459010137
+      Fern_22: -4726419059239017201
+      Fern_23: 3928057365624279620
+      Fern_24: -2511815407673135386
+      Fern_25: 5695691549326646423
+      Fern_26: -2616378202722821967
+      Fern_27: -6839095168692847404
+      Fern_28: -4140212992018094813
+      Fern_29: 761079277112760593
+      Fern_3: -3197315582501088132
+      Fern_4: 1732375471906732588
+      Fern_5: 247457607386530912
+      Fern_6: 4698723864632559608
+      Fern_7: -922743055119579587
+      Fern_8: 4126190707104301120
+      Fern_9: 2367990985142014496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

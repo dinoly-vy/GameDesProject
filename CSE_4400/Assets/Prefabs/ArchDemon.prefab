@@ -1,0 +1,308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &708269076142861716
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8156342604720436762}
+  - component: {fileID: 3456094847285593236}
+  - component: {fileID: 3097960395290384371}
+  - component: {fileID: 4823916139491095109}
+  - component: {fileID: 7733494659077327485}
+  - component: {fileID: 7449773629727579862}
+  - component: {fileID: 3815070183427244639}
+  m_Layer: 7
+  m_Name: ArchDemon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8156342604720436762
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &3456094847285593236
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 2
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 3047097691534182261, guid: 093278ab34fd2f044bd0ac7800a2739c, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 4, y: 4}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+--- !u!95 &3097960395290384371
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c2b06ed219fc17d438c4d081eab19318, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!50 &4823916139491095109
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
+--- !u!61 &7733494659077327485
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.06, y: -0.25}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.625}
+    oldSize: {x: 4, y: 4}
+    newSize: {x: 4, y: 4}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.8, y: 1.45}
+  m_EdgeRadius: 0
+--- !u!114 &7449773629727579862
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97a2b6f771a0bed44ace8f6ee58ae1a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  maxHealth: 144
+  invulnerableTime: 0
+  flashInterval: 0.08
+--- !u!114 &3815070183427244639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 708269076142861716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4e06b3a6d5eb024796723a64cd7dd5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArchDemonBoss
+  displayName: Arch Demon
+  floorY: 0
+  centerX: 0
+  halfWidth: 9
+  minHeight: 1
+  ceiling: 9
+  perchX: 7.5
+  perchHeight: 1.7
+  entranceAuraTime: 1.2
+  entranceSettle: 0.6
+  restTime:
+  - 1.4
+  - 1
+  - 0.7
+  tempo:
+  - 1
+  - 1.1
+  - 1.25
+  basicWeight: 1
+  aerialWeight: 0.8
+  arcWeight: 0.8
+  tooClose: 4.5
+  teleportChance: 0.5
+  flyTime: 1
+  flyArc: 3
+  bobHeight: 0.12
+  bobSpeed: 2.2
+  teleportTime: 0.16
+  teleportSparks: {fileID: 4631895357884836424, guid: d56c979823df95e4685b3d2c9482eac1, type: 3}
+  boltPrefab: {fileID: 9103737635275543997, guid: a196f77e967e83943aba77ec6601a4f3, type: 3}
+  castPoint: {x: 0.62, y: -0.15}
+  castChargeStart: 0.25
+  quickRelease: 0.19
+  firstBoltWindup: 0.6
+  boltInterval: 0.4
+  behindDistance: 1.7
+  meleeWindup: 0.4
+  meleeBurst: {fileID: 8681236091214050713, guid: 7b1ce9e9ee0c6a54b99ffca1f306538a, type: 3}
+  meleeRecover: 0.5
+  homingPrefab: {fileID: 6127033881686823502, guid: b279ccc7c38f94e4e84c929d1120887f, type: 3}
+  airHeight: 5.4
+  airSweep: 7.5
+  airSweepPeriod: 5
+  airWave: 0.45
+  airShots: 4
+  airShotInterval: 1.1
+  airShotOutward: 0.6
+  finisherWait: 0.95
+  ramStartX: 8.6
+  ramHeight: 1
+  ramTeleportGap: 0.1
+  ramDelay: 0.2
+  ramSpeed: 27
+  ramRadius: 0.9
+  ramDamage: 1
+  ramArriveDamage: 1
+  grabOffset: 1.3
+  wallSlamDamage: 1
+  explosionDamage: 1
+  grabRecover: 0.5
+  finisherRecover: 0.8
+  arcAngles:
+  - 150
+  - 120
+  - 90
+  - 60
+  - 30
+  arcRadius: 7.5
+  arcCenterHeight: 1
+  arcTeleportTime: 0.08
+  arcPause: 0.123
+  slamHeight: 5.5
+  auraPrefab: {fileID: 1477849937770239576, guid: eda1fac8a06458f40969b34891e3e164, type: 3}
+  auraTime: 0.2
+  slamStartSpeed: 4
+  slamAcceleration: 70
+  slamMaxSpeed: 24
+  slamRadius: 1
+  slamDamage: 1
+  slamBursts: 8
+  slamRecover: 0.9
+  contactDamage: 1
+  contactInset: 0.1
+  hitColor: {r: 1, g: 0.55, b: 0.6, a: 1}
+  hitFlashTime: 0.1
+  phaseChangeTime: 1.4
+  xpReward: 60
+  deathLinger: 1.2

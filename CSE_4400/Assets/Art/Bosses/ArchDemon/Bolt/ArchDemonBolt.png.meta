@@ -1,0 +1,320 @@
+fileFormatVersion: 2
+guid: 2a698a4ad4dc5ac4188da60de4ee4629
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4512040932020771267
+    second: ArchDemonBolt_0
+  - first:
+      213: 3406498747285142478
+    second: ArchDemonBolt_1
+  - first:
+      213: 1017338489824763269
+    second: ArchDemonBolt_2
+  - first:
+      213: 8672141943824856519
+    second: ArchDemonBolt_3
+  - first:
+      213: 6292724178249458902
+    second: ArchDemonBolt_4
+  - first:
+      213: -7634024348515716754
+    second: ArchDemonBolt_5
+  - first:
+      213: -5674459145251817259
+    second: ArchDemonBolt_6
+  - first:
+      213: 3105012920754437086
+    second: ArchDemonBolt_7
+  - first:
+      213: 1446184306615653180
+    second: ArchDemonBolt_8
+  - first:
+      213: -6468912443008642084
+    second: ArchDemonBolt_9
+  - first:
+      213: 5705051554854130942
+    second: ArchDemonBolt_10
+  - first:
+      213: -4263006673862497509
+    second: ArchDemonBolt_11
+  - first:
+      213: 1445940330944137152
+    second: ArchDemonBolt_12
+  - first:
+      213: 2455733795671651362
+    second: ArchDemonBolt_13
+  - first:
+      213: -1815982369030089026
+    second: ArchDemonBolt_14
+  - first:
+      213: 5014272849283791746
+    second: ArchDemonBolt_15
+  - first:
+      213: -6641953178282412354
+    second: ArchDemonBolt_16
+  - first:
+      213: 6270382608427858887
+    second: ArchDemonBolt_17
+  - first:
+      213: 4154865799700267974
+    second: ArchDemonBolt_18
+  - first:
+      213: -3996418545512298542
+    second: ArchDemonBolt_19
+  - first:
+      213: 8862857884528757134
+    second: ArchDemonBolt_20
+  - first:
+      213: -3844423434716867010
+    second: ArchDemonBolt_21
+  - first:
+      213: 3182631097435298290
+    second: ArchDemonBolt_22
+  - first:
+      213: -8094083689237213432
+    second: ArchDemonBolt_23
+  - first:
+      213: 8400461685048528289
+    second: ArchDemonBolt_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArchDemonBolt_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 88
+        height: 44
+      alignment: 9
+      pivot: {x: 0.54545456, y: 0.4318182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9de15625dfd9e30800000000000000
+      internalID: 4512040932020771267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBolt_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 88
+        height: 44
+      alignment: 9
+      pivot: {x: 0.54545456, y: 0.4318182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb7ebfef80564f20800000000000000
+      internalID: 3406498747285142478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBolt_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 88
+        height: 44
+      alignment: 9
+      pivot: {x: 0.54545456, y: 0.4318182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d565667ff4e1e00800000000000000
+      internalID: 1017338489824763269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBolt_3
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 88
+        height: 44
+      alignment: 9
+      pivot: {x: 0.54545456, y: 0.4318182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c53273a623a95870800000000000000
+      internalID: 8672141943824856519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBolt_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 88
+        height: 44
+      alignment: 9
+      pivot: {x: 0.54545456, y: 0.4318182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d42212cc4f345750800000000000000
+      internalID: 6292724178249458902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 12cd33158d9c0b249ada480e359924f6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ArchDemonBolt_0: 4512040932020771267
+      ArchDemonBolt_1: 3406498747285142478
+      ArchDemonBolt_2: 1017338489824763269
+      ArchDemonBolt_3: 8672141943824856519
+      ArchDemonBolt_4: 6292724178249458902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
