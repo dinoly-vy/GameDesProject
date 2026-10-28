@@ -1,0 +1,91 @@
+using System;
+using UnityEngine;
+
+// Hit points for anything that can be damaged. Announces hits and death; owners decide what to do.
+public class Health : MonoBehaviour
+{
+    // Starting hit points
+    [SerializeField] private int maxHealth = 3;
+
+    // Seconds of invulnerability after a hit
+    [SerializeField] private float invulnerableTime = 0.6f;
+
+    // How fast the sprite blinks while invulnerable
+    [SerializeField] private float flashInterval = 0.08f;
+
+    // Current hit points (read-only from outside)
+    public int Current { get; private set; }
+    public int Max => maxHealth;
+    public bool IsDead => Current <= 0;
+    public bool IsInvulnerable => invulnerableTimer > 0f;
+
+    // Set by the owner to ignore all damage for a while (boss phase changes, teleporting), no blinking
+    public bool Immune { get; set; }
+
+    // Fired on a hit that didn't kill: (damage, direction the hit pushes)
+    public event Action<int, Vector2> Damaged;
+
+    // Fired once when hit points reach zero
+    public event Action Died;
+
+    private float invulnerableTimer;
+    private SpriteRenderer sr;
+
+    // Start at full health
+    private void Awake()
+    {
+        Current = maxHealth;
+        sr = GetComponent<SpriteRenderer>();
+    }
+
+    // Count down invulnerability and blink while it lasts
+    private void Update()
+    {
+        if (invulnerableTimer <= 0f) return;
+
+        invulnerableTimer -= Time.deltaTime;
+        if (sr == null) return;
+
+        // Toggle visibility every flashInterval; make sure we end visible
+        bool visible = invulnerableTimer <= 0f || Mathf.FloorToInt(invulnerableTimer / flashInterval) % 2 == 0;
+        sr.enabled = visible;
+    }
+
+    // Apply damage coming from a position; returns false if it was ignored
+    public bool TakeDamage(int amount, Vector2 fromPosition)
+    {
+        if (IsDead || IsInvulnerable || Immune) return false;
+
+        Current = Mathf.Max(0, Current - amount);
+
+        // Push away from whatever hit us
+        Vector2 pushDir = ((Vector2)transform.position - fromPosition).normalized;
+        if (pushDir == Vector2.zero) pushDir = Vector2.up;
+
+        if (IsDead)
+        {
+            Died?.Invoke();
+        }
+        else
+        {
+            invulnerableTimer = invulnerableTime;
+            Damaged?.Invoke(amount, pushDir);
+        }
+        return true;
+    }
+
+    // Raise max health (level-ups); heals by the same amount so the new points arrive full
+    public void AddMaxHealth(int amount)
+    {
+        maxHealth += amount;
+        if (!IsDead) Current += amount;
+    }
+
+    // Back to full health, visible, no invulnerability
+    public void ResetHealth()
+    {
+        Current = maxHealth;
+        invulnerableTimer = 0f;
+        if (sr != null) sr.enabled = true;
+    }
+}
