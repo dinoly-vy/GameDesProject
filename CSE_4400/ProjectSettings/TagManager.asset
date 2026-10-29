@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -11,7 +11,7 @@ TagManager:
   - 
   - Water
   - UI
-  - 
+  - Ground
   - 
   - 
   - 
@@ -38,6 +38,30 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: background_far
+    uniqueID: 1525451019
+    locked: 0
+  - name: background_mid
+    uniqueID: 3845291265
+    locked: 0
+  - name: background_close
+    uniqueID: 2617037811
+    locked: 0
+  - name: background
+    uniqueID: 1999046403
+    locked: 0
+  - name: background2
+    uniqueID: 3800625553
+    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: platform
+    uniqueID: 2567320949
+    locked: 0
+  - name: platform2
+    uniqueID: 3500088621
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  m_MigratedRenderPipelines: []
