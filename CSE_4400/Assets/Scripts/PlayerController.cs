@@ -377,6 +377,7 @@ public class PlayerController : MonoBehaviour
             StartAttack(continues ? comboIndex + 1 : 0);
             return;
         }
+        
 
         // Grab a ledge if airborne and one is in range
         if (!isGrounded && ledgeRegrabTimer <= 0f && TryGrabLedge())
@@ -392,6 +393,7 @@ public class PlayerController : MonoBehaviour
                 return;
             }
         }
+        
 
         // Horizontal speed (ignored briefly after a wall jump), faster if sprinting
         float speed = moveSpeed * (sprintHeld ? sprintMultiplier : 1f);
