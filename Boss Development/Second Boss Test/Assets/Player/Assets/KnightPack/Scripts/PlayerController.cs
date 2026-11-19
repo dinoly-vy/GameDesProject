@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     // The modes the player can be in
-    private enum State { Normal, Dashing, WallLatched, LedgeHang, LedgeClimb, Attacking, Hurt, Dead }
+    private enum State { Normal, Dashing, WallLatched, LedgeHang, LedgeClimb, Attacking, Parrying, Hurt, Dead }
 
     // One swing of the combo
     [System.Serializable]
@@ -117,6 +117,9 @@ public class PlayerController : MonoBehaviour
         },
     };
 
+    // Seconds the parry state lasts, during which a hit is blocked and the player can counterattack
+    [SerializeField] private float parryDuration = 0.25f;
+
     // Seconds after a swing ends that another press still continues the combo
     [SerializeField] private float comboWindow = 0.3f;
 
@@ -173,6 +176,7 @@ public class PlayerController : MonoBehaviour
     private bool shiftDashed;
     private bool downHeld;
     private bool attackPressed;
+    private bool parryPressed;
 
     // Countdown timers (seconds left)
     private float coyoteCounter;
@@ -184,6 +188,7 @@ public class PlayerController : MonoBehaviour
     private float ledgeTimer;
     private float ledgeRegrabTimer;
     private float attackTimer;
+    private float parryTimer;
     private float comboWindowTimer;
     private float hurtTimer;
 
@@ -230,6 +235,11 @@ public class PlayerController : MonoBehaviour
 
     // Whether the feet are touching ground
     private bool isGrounded;
+
+    //Giving public access to isGrounded for other scripts
+    public bool IsGrounded => isGrounded;
+
+    public bool IsParrying => state == State.Parrying;
 
     // Rising from a bounce pad: skip the jump-cut gravity until the apex
     private bool launched;
@@ -287,6 +297,10 @@ public class PlayerController : MonoBehaviour
         // Remember an attack press (J or left mouse) until physics uses it
         if (kb.jKey.wasPressedThisFrame || (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame))
             attackPressed = true;
+        
+        // Remember a parry press (E)
+        if (kb.eKey.wasPressedThisFrame)
+            parryPressed = true;
 
         // Face the direction of travel (not while on a wall or ledge)
         if (moveInput != 0f && state == State.Normal) SetFacing((int)Mathf.Sign(moveInput));
@@ -306,6 +320,7 @@ public class PlayerController : MonoBehaviour
             case State.WallLatched: next = "WallSlide";  break;
             case State.LedgeHang:   next = "WallHang";  break;
             case State.LedgeClimb:  next = "WallClimb"; break;
+            case State.Parrying:    next = "Parry";     break;
             case State.Attacking: next = combo[comboIndex].animation; break;
             case State.Hurt: next = "Hit"; break;
             case State.Dead: next = "Death"; break;
@@ -350,7 +365,8 @@ public class PlayerController : MonoBehaviour
             case State.WallLatched: TickWallLatched(); break;
             case State.LedgeHang: TickLedgeHang(); break;
             case State.LedgeClimb: TickLedgeClimb(); break;
-            case State.Attacking: TickAttack(); break;
+            case State.Attacking: TickAttack(); break;  
+            case State.Parrying: TickParry(); break;
             case State.Hurt: TickHurt(); break;
             case State.Dead: TickDead(); break;
         }
@@ -358,6 +374,7 @@ public class PlayerController : MonoBehaviour
         // Consume one-shot presses either way
         dashPressed = false;
         attackPressed = false;
+        parryPressed = false;
     }
 
     // Normal running and jumping
@@ -367,6 +384,13 @@ public class PlayerController : MonoBehaviour
         if (dashPressed && dashCooldownTimer <= 0f && (isGrounded || airJumpsLeft > 0))
         {
             StartDash();
+            return;
+        }
+
+        // Parry takes priority over everything else except a dash
+        if (parryPressed)
+        {
+            StartParry();
             return;
         }
 
@@ -668,6 +692,27 @@ public class PlayerController : MonoBehaviour
         if (isGrounded) rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
     }
 
+    // Start parry mode: face the held direction, stop horizontal movement, start the parry timer
+    private void StartParry()
+    {
+        state = State.Parrying;
+        parryTimer = parryDuration;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+    }
+
+    // Hold still during the parry window, then return to Normal
+    private void TickParry()
+    {
+        parryTimer -= Time.fixedDeltaTime;
+
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+
+        if (parryTimer <= 0f)
+        {
+            state = State.Normal;
+        }
+    }
+
     // Hold still on the ground, hit during the window, then chain the queued hit or return to Normal
     private void TickAttack()
     {
@@ -708,7 +753,17 @@ public class PlayerController : MonoBehaviour
 
             // Damage it if it has health
             var target = col.GetComponentInParent<Health>();
-            if (target != null) target.TakeDamage(damage, transform.position);
+            if (target != null)
+            {
+                target.TakeDamage(damage, transform.position);
+            }
+
+            // Damage the boss
+            var bossTarget = col.GetComponentInParent<BossHealth>();
+            if (bossTarget != null)
+            {
+                bossTarget.TakeDamage(damage);
+            }
         }
     }
 
@@ -805,4 +860,4 @@ public class PlayerController : MonoBehaviour
         // Need at least the required fraction of rays touching
         return hits >= Mathf.CeilToInt(samples * wallContactFraction);
     }
-}
+}
