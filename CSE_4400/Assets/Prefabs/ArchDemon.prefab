@@ -305,4 +305,13 @@ MonoBehaviour:
   hitFlashTime: 0.1
   phaseChangeTime: 1.4
   xpReward: 60
-  deathLinger: 1.2
+  defeatedSprite: {fileID: -1462640314477377944, guid: 2e1793f6572fa5e42b47f1c1918e5e94, type: 3}
+  defeatStun: 0.5
+  defeatGravity: 30
+  lyingAngle: 90
+  lyingHeight: 0.45
+  defeatedGreySprite: {fileID: -2690751121904100019, guid: dfc91606012011c459ea32e6e6d61be9, type: 3}
+  greyTime: 1.2
+  powerOrbPrefab: {fileID: 2702222706979165269, guid: f9566d90e04827e44aac2f3c680b38b9, type: 3}
+  orbForward: 1.1
+  orbHeight: 0.8

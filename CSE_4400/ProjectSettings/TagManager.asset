@@ -38,8 +38,29 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: background_far
+    uniqueID: 1525451019
+    locked: 0
+  - name: background_mid
+    uniqueID: -449676031
+    locked: 0
+  - name: background_close
+    uniqueID: -1677929485
+    locked: 0
+  - name: background
+    uniqueID: 1999046403
+    locked: 0
+  - name: background2
+    uniqueID: -494341743
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: platform
+    uniqueID: -1727646347
+    locked: 0
+  - name: platform2
+    uniqueID: -794878675
     locked: 0
   m_RenderingLayers:
   - Default

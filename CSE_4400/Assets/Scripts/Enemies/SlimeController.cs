@@ -39,10 +39,8 @@ public class SlimeController : MonoBehaviour
     [SerializeField] private float hurtKnockback = 4f;
     [SerializeField] private float hurtDuration = 0.35f;
 
-    [Header("Animation")]
-    // Squish speed while patrolling / chasing
-    [SerializeField] private float patrolAnimFps = 15f;
-    [SerializeField] private float chaseAnimFps = 30f;
+    // Look only, fixed in code: animation speed while patrolling and while chasing (frames per second)
+    private const float patrolAnimFps = 15f, chaseAnimFps = 30f;
 
     private Rigidbody2D rb;
     private Collider2D body;

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ede01c843f0bcd344a16d9716b0b2906, type: 3}
+  m_Name: GloomwoodTerrain
+  m_EditorClassIdentifier: Assembly-CSharp::TerrainTheme
+  soil: {fileID: 21300000, guid: 1cc56894aebaf8548893f48a94c7e77d, type: 3}
+  soilMaterial: {fileID: 2100000, guid: 3c8786fd531c6d848ab0d6cfd22720bc, type: 2}
+  roadMaterial: {fileID: 2100000, guid: 7a98dca33533e054db131647651894b8, type: 2}
+  groundCapMaterial: {fileID: 2100000, guid: 6163c803ab1c55d44abf674c7448da10, type: 2}
+  edges:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: d16aeab035f7c11498efbdcdea4a3fe3, type: 3}
+  - {fileID: 21300000, guid: db25b8a291a60b84b8166b3176823f4a, type: 3}
+  - {fileID: 21300000, guid: 27298fab55ac1eb46ba787d952bba3de, type: 3}
+  - {fileID: 21300000, guid: 28e8681f5314dea4e9eed602adb39acd, type: 3}
+  - {fileID: 21300000, guid: f9510dd31d73ea544886feca351b7463, type: 3}
+  - {fileID: 21300000, guid: d3c69dbdb46ffea4e813bd438d6e7d9f, type: 3}
+  - {fileID: 21300000, guid: 15109b9dcf1cf9c4f8b0977bd14ed401, type: 3}
+  - {fileID: 21300000, guid: 3ca3bbde7d710a94cba82fd87f40386c, type: 3}
+  - {fileID: 21300000, guid: 5953782fdf87eb541b2d4d2dd8d4b8e2, type: 3}
+  - {fileID: 21300000, guid: d00d3be7e30e2a544874412d424185d4, type: 3}
+  - {fileID: 21300000, guid: c83ba5e013f4a8745820d08f9b30ede3, type: 3}
+  - {fileID: 21300000, guid: 0ce6e77c78942ff479dc7cad437763f5, type: 3}
+  - {fileID: 21300000, guid: 50c287a81efb8c947a1ac89a3a984684, type: 3}
+  - {fileID: 21300000, guid: ca49baa1314a5d54a995df75d232f7bc, type: 3}
+  - {fileID: 21300000, guid: bffdf7534ba1f0c4da64652315ce0121, type: 3}
+  pillar: {fileID: 21300000, guid: f5f50083fb679294bb4de497af84eedc, type: 3}
+  strip: {fileID: 21300000, guid: 1016434579b4cac4bbca9983a06c10ed, type: 3}

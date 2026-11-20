@@ -5845,6 +5845,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5078679303918488260, guid: f7642fc560b184540b1c2620f2c1dd1f, type: 3}
+      propertyPath: launchSpeed
+      value: 24
+      objectReference: {fileID: 0}
     - target: {fileID: 5682636746771622051, guid: f7642fc560b184540b1c2620f2c1dd1f, type: 3}
       propertyPath: m_Name
       value: BouncePad

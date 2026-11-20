@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 
 // Enemy death: award XP, freeze and turn black, then evaporate into rising black particles and fade out.
+// Works for one sprite or a character built from many parts.
 [RequireComponent(typeof(Health))]
 public class EnemyDeath : MonoBehaviour
 {
@@ -11,18 +12,14 @@ public class EnemyDeath : MonoBehaviour
     // Particles that rise off the body while it fades (spawned per death, cleans itself up)
     [SerializeField] private ParticleSystem evaporatePrefab;
 
-    // Seconds to go from normal colour to black
-    [SerializeField] private float darkenTime = 0.25f;
+    // Look only, fixed in code: seconds to turn black, then seconds to fade out while evaporating
+    private const float darkenTime = 0.25f, fadeTime = 0.9f;
 
-    // Seconds to fade out while evaporating
-    [SerializeField] private float fadeTime = 0.9f;
-
-    private SpriteRenderer sr;
+    private SpriteRenderer[] parts;
     private Animator anim;
 
     private void Awake()
     {
-        sr = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
         GetComponent<Health>().Died += OnDied;
     }
@@ -41,18 +38,43 @@ public class EnemyDeath : MonoBehaviour
         // Hold whatever pose it died in
         if (anim != null) anim.speed = 0f;
 
-        Color start = sr.color;
+        // Everything that draws (an empty root renderer on a rigged character doesn't count).
+        // A part can vanish mid-fade (a wizard killed while charging: its half-made orb is destroyed a frame later),
+        // so every loop below skips parts that are gone
+        var found = new System.Collections.Generic.List<SpriteRenderer>();
+        foreach (var part in GetComponentsInChildren<SpriteRenderer>())
+            if (part.sprite != null) found.Add(part);
+        parts = found.ToArray();
+        if (parts.Length == 0)
+        {
+            Destroy(gameObject);
+            yield break;
+        }
+
+        var start = new Color[parts.Length];
+        for (int i = 0; i < parts.Length; i++) start[i] = parts[i].color;
         for (float t = 0f; t < darkenTime; t += Time.deltaTime)
         {
-            sr.color = Color.Lerp(start, Color.black, t / darkenTime);
+            for (int i = 0; i < parts.Length; i++)
+                if (parts[i] != null) parts[i].color = Color.Lerp(start[i], Color.black, t / darkenTime);
             yield return null;
         }
-        sr.color = Color.black;
+        SetColor(Color.black);
 
-        if (evaporatePrefab != null)
+        // Box covering the parts that are still there
+        Bounds body = default;
+        bool any = false;
+        foreach (var part in parts)
         {
-            // Emit from a box covering the body, for as long as the fade lasts
-            Bounds body = sr.bounds;
+            if (part == null) continue;
+            if (any) body.Encapsulate(part.bounds);
+            else body = part.bounds;
+            any = true;
+        }
+
+        if (evaporatePrefab != null && any)
+        {
+            // Emit from that box for as long as the fade lasts
             var fx = Instantiate(evaporatePrefab, body.center, Quaternion.identity);
             var main = fx.main;
             main.duration = fadeTime;
@@ -63,9 +85,15 @@ public class EnemyDeath : MonoBehaviour
 
         for (float t = 0f; t < fadeTime; t += Time.deltaTime)
         {
-            sr.color = new Color(0f, 0f, 0f, 1f - t / fadeTime);
+            SetColor(new Color(0f, 0f, 0f, 1f - t / fadeTime));
             yield return null;
         }
         Destroy(gameObject);
+    }
+
+    private void SetColor(Color color)
+    {
+        foreach (var part in parts)
+            if (part != null) part.color = color;
     }
 }

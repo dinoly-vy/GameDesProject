@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MonsterButcherUpper
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: MeatGolemPSB
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/Shoulder
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/LeftHand
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/Head
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/LeftLeg
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/Layer 4
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/RightLeg
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/RightHand
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneHead
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneLeftShoulder
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneLeftShoulder/BoneLeftHand
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneLeftShoulder/BoneLeftHand/BoneLeftWrist
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneRightShoulder
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneRightShoulder/BoneRightHand
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneNeck/BoneRightShoulder/BoneRightHand/BoneRightWrist
+    m_Weight: 1
+  - m_Path: MeatGolemPSB/BoneBody/BoneLeftLeg
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody/BoneLeftLeg/BoneLeftLeg2
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody/BoneLeftLeg/BoneLeftLeg2/BoneLeftFeet
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody/BoneRightLeg
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody/BoneRightLeg/BoneRightLeg2
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/BoneBody/BoneRightLeg/BoneRightLeg2/BoneRightFeet
+    m_Weight: 0
+  - m_Path: MeatGolemPSB/CleaveEffect
+    m_Weight: 0

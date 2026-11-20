@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ede01c843f0bcd344a16d9716b0b2906, type: 3}
+  m_Name: WhitewoodTerrain
+  m_EditorClassIdentifier: Assembly-CSharp::TerrainTheme
+  soil: {fileID: 21300000, guid: 18880604c969342439fd9e242f522970, type: 3}
+  soilMaterial: {fileID: 2100000, guid: bc36e43450fa42349af58ea3b162b79f, type: 2}
+  roadMaterial: {fileID: 2100000, guid: 1367b3b49c8e63e4cad485e07385de2d, type: 2}
+  groundCapMaterial: {fileID: 2100000, guid: 6125d074c9718ad48a34af13d8fd333a, type: 2}
+  edges:
+  - {fileID: 0}
+  - {fileID: 21300000, guid: d342d14a4cd930043a688e1287500673, type: 3}
+  - {fileID: 21300000, guid: 9f7561d82d59d0b42a198599bce675c0, type: 3}
+  - {fileID: 21300000, guid: e034d1209b528b74d9f6ff201bcf5386, type: 3}
+  - {fileID: 21300000, guid: 1d60625c5e7118440bf7b9c1f1ee1f8e, type: 3}
+  - {fileID: 21300000, guid: 62937307f7ef7c94094279f238b04497, type: 3}
+  - {fileID: 21300000, guid: 3b4ba4c19e85893488bb456e0685735f, type: 3}
+  - {fileID: 21300000, guid: 7e91914702b0e4b4898bd511a55485da, type: 3}
+  - {fileID: 21300000, guid: e40bb37451b56f248a9342b32c26dd2d, type: 3}
+  - {fileID: 21300000, guid: fdc02428b2d94d0429f91329ea3c3ac6, type: 3}
+  - {fileID: 21300000, guid: 04c220ab94bfee24caf4e8b3a4f971b8, type: 3}
+  - {fileID: 21300000, guid: 2fce5b890d7953b4a9942f2bece355a1, type: 3}
+  - {fileID: 21300000, guid: 7088c7b75ae6ec442902a3101ac89e5d, type: 3}
+  - {fileID: 21300000, guid: ebf6b00f1e0cc6e4e9f5e68b718eb4ab, type: 3}
+  - {fileID: 21300000, guid: 52301de4dec53fe4b9eb3731135ddfb3, type: 3}
+  - {fileID: 21300000, guid: e4942f0cd8f305241b792528b801f932, type: 3}
+  pillar: {fileID: 21300000, guid: 09efa3824cf7bb24bb9b743431452ecc, type: 3}
+  strip: {fileID: 21300000, guid: c7ce31e034326b948a14bf0b04dd8adf, type: 3}

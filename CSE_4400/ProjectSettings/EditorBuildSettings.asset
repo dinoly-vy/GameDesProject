@@ -6,11 +6,41 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 9bcb374905cd6cd42895934c2d9503eb
+  - enabled: 1
     path: Assets/Scenes/MossyLevel.unity
     guid: 1d7a5943fa46b4d48a761025843fd32b
   - enabled: 1
     path: Assets/Scenes/BossArena.unity
     guid: 6992134caaf284b4fb5c35de2522cf4e
+  - enabled: 1
+    path: Assets/Scenes/Whitewood_1.unity
+    guid: 52299f0a34a878341b0a95004aa5894d
+  - enabled: 1
+    path: Assets/Scenes/Gloomwood_1.unity
+    guid: f5418e408767c444ba864a868c07a4fa
+  - enabled: 1
+    path: Assets/Alex_CaveDraft/Scenes/level_1.1.unity
+    guid: 30cd8dbb03b02479c9bddf130de1ad34
+  - enabled: 1
+    path: Assets/Alex_CaveDraft/Scenes/level_1.2.unity
+    guid: dd9803e75d8bc4a24a75abeff9bbf6ce
+  - enabled: 1
+    path: Assets/Alex_CaveDraft/Scenes/level_1.3.unity
+    guid: 32ed4ebd91f9e4664a395e8f5ee0d6bf
+  - enabled: 1
+    path: Assets/Alex_CaveDraft/Scenes/level_1.4.unity
+    guid: bf3119d7c40c84604b7f895a9afdd7bd
+  - enabled: 1
+    path: Assets/Alex_CaveDraft/Scenes/level_1.5.unity
+    guid: 1d546edb5b8024d17a034497b8adb24f
+  - enabled: 1
+    path: Assets/Alex_CaveDraft/Scenes/level_1.6.unity
+    guid: da9d019cf741849e1a4a853cac292bf8
+  - enabled: 1
+    path: Assets/Xander_BossTests/Second Boss Test/Scenes/SecondBossTest.unity
+    guid: 16717a826a26d3d42bb430744b789752
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

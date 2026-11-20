@@ -1,0 +1,761 @@
+fileFormatVersion: 2
+guid: 7ba9413f138a86043a7a310fb7291f8c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3970589427392028295
+    second: ArchDemonBasicAtk001-Sheet_0
+  - first:
+      213: 1188886742568398702
+    second: ArchDemonBasicAtk001-Sheet_1
+  - first:
+      213: 482797791953838701
+    second: ArchDemonBasicAtk001-Sheet_2
+  - first:
+      213: -5744554377020702508
+    second: ArchDemonBasicAtk001-Sheet_3
+  - first:
+      213: -6006621870850466
+    second: ArchDemonBasicAtk001-Sheet_4
+  - first:
+      213: -7544396562254309787
+    second: ArchDemonBasicAtk001-Sheet_5
+  - first:
+      213: 8528477237256036597
+    second: ArchDemonBasicAtk001-Sheet_6
+  - first:
+      213: -8376795314478499838
+    second: ArchDemonBasicAtk001-Sheet_7
+  - first:
+      213: -811898465591105187
+    second: ArchDemonBasicAtk001-Sheet_8
+  - first:
+      213: -6361741082343469371
+    second: ArchDemonBasicAtk001-Sheet_9
+  - first:
+      213: -5739081026707015955
+    second: ArchDemonBasicAtk001-Sheet_10
+  - first:
+      213: 4231244313269118369
+    second: ArchDemonBasicAtk001-Sheet_11
+  - first:
+      213: 4344151244158979492
+    second: ArchDemonBasicAtk001-Sheet_12
+  - first:
+      213: 7483552688837789658
+    second: ArchDemonBasicAtk001-Sheet_13
+  - first:
+      213: -2630097841353598230
+    second: ArchDemonBasicAtk001-Sheet_14
+  - first:
+      213: -8533323726953872733
+    second: ArchDemonBasicAtk001-Sheet_15
+  - first:
+      213: -4744242367512151502
+    second: ArchDemonBasicAtk001-Sheet_16
+  - first:
+      213: 2059169498478239601
+    second: ArchDemonBasicAtk001-Sheet_17
+  - first:
+      213: 3165120008805079125
+    second: ArchDemonBasicAtk001-Sheet_18
+  - first:
+      213: 2000012696395373265
+    second: ArchDemonBasicAtk001-Sheet_19
+  - first:
+      213: 7725931538990721965
+    second: ArchDemonBasicAtk001-Sheet_20
+  - first:
+      213: -8694601853064295563
+    second: ArchDemonBasicAtk001-Sheet_21
+  - first:
+      213: -6280515551708210713
+    second: ArchDemonBasicAtk001-Sheet_22
+  - first:
+      213: -175817507333147376
+    second: ArchDemonBasicAtk001-Sheet_23
+  - first:
+      213: 4101262595908918167
+    second: ArchDemonBasicAtk001-Sheet_24
+  - first:
+      213: 3906155987040631856
+    second: ArchDemonBasicAtk001-Sheet_25
+  - first:
+      213: 4758886579876564594
+    second: ArchDemonBasicAtk001-Sheet_26
+  - first:
+      213: 6969032946581625607
+    second: ArchDemonBasicAtk001-Sheet_27
+  - first:
+      213: -3442594697941840775
+    second: ArchDemonBasicAtk001-Sheet_28
+  - first:
+      213: 3858740053873773798
+    second: ArchDemonBasicAtk001-Sheet_29
+  - first:
+      213: 3846528743843525872
+    second: ArchDemonBasicAtk001-Sheet_30
+  - first:
+      213: -3992399264991492348
+    second: ArchDemonBasicAtk001-Sheet_31
+  - first:
+      213: -1653630675152714288
+    second: ArchDemonBasicAtk001-Sheet_32
+  - first:
+      213: -5794778844162922957
+    second: ArchDemonBasicAtk001-Sheet_33
+  - first:
+      213: -6702793205231793216
+    second: ArchDemonBasicAtk001-Sheet_34
+  - first:
+      213: -3136960049706291577
+    second: ArchDemonBasicAtk001-Sheet_35
+  - first:
+      213: -2965378585658467778
+    second: ArchDemonBasicAtk001-Sheet_36
+  - first:
+      213: 2909195106019648101
+    second: ArchDemonBasicAtk001-Sheet_37
+  - first:
+      213: 8171258698096392394
+    second: ArchDemonBasicAtk001-Sheet_38
+  - first:
+      213: 3905538782424030409
+    second: ArchDemonBasicAtk001-Sheet_39
+  - first:
+      213: 1164402332332406185
+    second: ArchDemonBasicAtk001-Sheet_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 46
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971606fe3f1a5e8c0800000000000000
+      internalID: -3970589427392028295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 48
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fe5f08136cf7010800000000000000
+      internalID: 1188886742568398702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 48
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6260c7a80e33b600800000000000000
+      internalID: 482797791953838701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 48
+        width: 43
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d004c4ea3e3740b0800000000000000
+      internalID: -5744554377020702508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 46
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e761d5209aaeff0800000000000000
+      internalID: -6006621870850466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 46
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566572e6c4bec4790800000000000000
+      internalID: -7544396562254309787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 46
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0a6a98cdc3b5670800000000000000
+      internalID: 8528477237256036597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 48
+        width: 108
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2083a5c2b05afbb80800000000000000
+      internalID: -8376795314478499838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2090
+        y: 48
+        width: 45
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59e1cca5ae8bb4f0800000000000000
+      internalID: -811898465591105187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 54
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce88e9013e86b7a0800000000000000
+      internalID: -6361741082343469371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 48
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6b1f19630ba50b0800000000000000
+      internalID: -5739081026707015955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2422
+        y: 54
+        width: 56
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a52c4ae84668ba30800000000000000
+      internalID: 4231244313269118369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 48
+        width: 45
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adcaae4a86894c30800000000000000
+      internalID: 4344151244158979492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 54
+        width: 57
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7881c558bead760800000000000000
+      internalID: 7483552688837789658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2858
+        y: 48
+        width: 45
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aead899b2f3008bd0800000000000000
+      internalID: -2630097841353598230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2935
+        y: 74
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a28085284b839980800000000000000
+      internalID: -8533323726953872733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 2943
+        y: 71
+        width: 43
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a741ce3b0192eb0800000000000000
+      internalID: -4744242367512151502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 2950
+        y: 54
+        width: 42
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f5d19bfb3a39c10800000000000000
+      internalID: 2059169498478239601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 3113
+        y: 48
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558de44e0e3cceb20800000000000000
+      internalID: 3165120008805079125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 3370
+        y: 46
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dadaea63f871cb10800000000000000
+      internalID: 2000012696395373265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 3625
+        y: 46
+        width: 45
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab678c0dc5083b60800000000000000
+      internalID: 7725931538990721965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArchDemonBasicAtk001-Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2937
+        y: 57
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b46ac3ea1965780800000000000000
+      internalID: -8694601853064295563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fb01f63a804f9804aa73f02515ec563c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ArchDemonBasicAtk001-Sheet_0: -3970589427392028295
+      ArchDemonBasicAtk001-Sheet_1: 1188886742568398702
+      ArchDemonBasicAtk001-Sheet_10: -5739081026707015955
+      ArchDemonBasicAtk001-Sheet_11: 4231244313269118369
+      ArchDemonBasicAtk001-Sheet_12: 4344151244158979492
+      ArchDemonBasicAtk001-Sheet_13: 7483552688837789658
+      ArchDemonBasicAtk001-Sheet_14: -2630097841353598230
+      ArchDemonBasicAtk001-Sheet_15: -8533323726953872733
+      ArchDemonBasicAtk001-Sheet_16: -4744242367512151502
+      ArchDemonBasicAtk001-Sheet_17: 2059169498478239601
+      ArchDemonBasicAtk001-Sheet_18: 3165120008805079125
+      ArchDemonBasicAtk001-Sheet_19: 2000012696395373265
+      ArchDemonBasicAtk001-Sheet_2: 482797791953838701
+      ArchDemonBasicAtk001-Sheet_20: 7725931538990721965
+      ArchDemonBasicAtk001-Sheet_21: -8694601853064295563
+      ArchDemonBasicAtk001-Sheet_3: -5744554377020702508
+      ArchDemonBasicAtk001-Sheet_4: -6006621870850466
+      ArchDemonBasicAtk001-Sheet_5: -7544396562254309787
+      ArchDemonBasicAtk001-Sheet_6: 8528477237256036597
+      ArchDemonBasicAtk001-Sheet_7: -8376795314478499838
+      ArchDemonBasicAtk001-Sheet_8: -811898465591105187
+      ArchDemonBasicAtk001-Sheet_9: -6361741082343469371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

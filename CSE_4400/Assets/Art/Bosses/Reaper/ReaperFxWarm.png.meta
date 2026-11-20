@@ -1,0 +1,5191 @@
+fileFormatVersion: 2
+guid: 63f690fd7f3856d419ecc18066013200
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1815292270582518985
+    second: ReaperFxWarm_0
+  - first:
+      213: 2899145359624196603
+    second: ReaperFxWarm_1
+  - first:
+      213: 5621773655126979674
+    second: ReaperFxWarm_2
+  - first:
+      213: 4948776440830059775
+    second: ReaperFxWarm_3
+  - first:
+      213: -1885500152539126945
+    second: ReaperFxWarm_4
+  - first:
+      213: -262222028710818027
+    second: ReaperFxWarm_5
+  - first:
+      213: 1206648844057995159
+    second: ReaperFxWarm_6
+  - first:
+      213: 4665851954831391577
+    second: ReaperFxWarm_7
+  - first:
+      213: -2479837197081671701
+    second: ReaperFxWarm_8
+  - first:
+      213: 6686282891000076902
+    second: ReaperFxWarm_9
+  - first:
+      213: 3480696149169295187
+    second: ReaperFxWarm_10
+  - first:
+      213: -1163894406913317742
+    second: ReaperFxWarm_11
+  - first:
+      213: -7380346001324611183
+    second: ReaperFxWarm_12
+  - first:
+      213: -4407329442582648977
+    second: ReaperFxWarm_13
+  - first:
+      213: 8419382661056283054
+    second: ReaperFxWarm_14
+  - first:
+      213: -8159416232189606736
+    second: ReaperFxWarm_15
+  - first:
+      213: -1548856174400792974
+    second: ReaperFxWarm_16
+  - first:
+      213: -6354769814284694992
+    second: ReaperFxWarm_17
+  - first:
+      213: -5946139636174555710
+    second: ReaperFxWarm_18
+  - first:
+      213: 1611253278059816153
+    second: ReaperFxWarm_19
+  - first:
+      213: 2110296641323132964
+    second: ReaperFxWarm_20
+  - first:
+      213: 2970131845983869368
+    second: ReaperFxWarm_21
+  - first:
+      213: 8125371642211932732
+    second: ReaperFxWarm_22
+  - first:
+      213: 947839385166835593
+    second: ReaperFxWarm_23
+  - first:
+      213: 3589445381270833683
+    second: ReaperFxWarm_24
+  - first:
+      213: 984284562193263917
+    second: ReaperFxWarm_25
+  - first:
+      213: 637778748346829878
+    second: ReaperFxWarm_26
+  - first:
+      213: -5183585495911163326
+    second: ReaperFxWarm_27
+  - first:
+      213: 4310527063118031526
+    second: ReaperFxWarm_28
+  - first:
+      213: -2451604554866195909
+    second: ReaperFxWarm_29
+  - first:
+      213: 2502108470691430162
+    second: ReaperFxWarm_30
+  - first:
+      213: -9174207370615941008
+    second: ReaperFxWarm_31
+  - first:
+      213: 8601056038258692145
+    second: ReaperFxWarm_32
+  - first:
+      213: -8616118345168646827
+    second: ReaperFxWarm_33
+  - first:
+      213: -604981325553503545
+    second: ReaperFxWarm_34
+  - first:
+      213: -3511106395001689211
+    second: ReaperFxWarm_35
+  - first:
+      213: -6502055932957202211
+    second: ReaperFxWarm_36
+  - first:
+      213: -3580632602680861568
+    second: ReaperFxWarm_37
+  - first:
+      213: 5884598066191386839
+    second: ReaperFxWarm_38
+  - first:
+      213: -6987980716107223319
+    second: ReaperFxWarm_39
+  - first:
+      213: 3731115742172452698
+    second: ReaperFxWarm_40
+  - first:
+      213: -1232779713949729309
+    second: ReaperFxWarm_41
+  - first:
+      213: 9070396175514007568
+    second: ReaperFxWarm_42
+  - first:
+      213: -4099875831869217177
+    second: ReaperFxWarm_43
+  - first:
+      213: -1173268753110291762
+    second: ReaperFxWarm_44
+  - first:
+      213: -7077802247373830818
+    second: ReaperFxWarm_45
+  - first:
+      213: 3349635013247543718
+    second: ReaperFxWarm_46
+  - first:
+      213: -7943212670084005889
+    second: ReaperFxWarm_47
+  - first:
+      213: 4247044583159399040
+    second: ReaperFxWarm_48
+  - first:
+      213: 4768949481621653616
+    second: ReaperFxWarm_49
+  - first:
+      213: -5692743209661450440
+    second: ReaperFxWarm_50
+  - first:
+      213: 481590233302021134
+    second: ReaperFxWarm_51
+  - first:
+      213: 6802560115357390775
+    second: ReaperFxWarm_52
+  - first:
+      213: 1844633000391665151
+    second: ReaperFxWarm_53
+  - first:
+      213: -976879673919585196
+    second: ReaperFxWarm_54
+  - first:
+      213: -9086022362582502621
+    second: ReaperFxWarm_55
+  - first:
+      213: 4463247392394647357
+    second: ReaperFxWarm_56
+  - first:
+      213: -3941504712689543798
+    second: ReaperFxWarm_57
+  - first:
+      213: -1148418113181030262
+    second: ReaperFxWarm_58
+  - first:
+      213: 657872754262419841
+    second: ReaperFxWarm_59
+  - first:
+      213: 5662690712355398841
+    second: ReaperFxWarm_60
+  - first:
+      213: 6465419531501250141
+    second: ReaperFxWarm_61
+  - first:
+      213: 1338746372559156101
+    second: ReaperFxWarm_62
+  - first:
+      213: 7671332796712409242
+    second: ReaperFxWarm_63
+  - first:
+      213: -7257750660101364042
+    second: ReaperFxWarm_64
+  - first:
+      213: -7545849783277615685
+    second: ReaperFxWarm_65
+  - first:
+      213: 5542601941759327041
+    second: ReaperFxWarm_66
+  - first:
+      213: -4860653030607157770
+    second: ReaperFxWarm_67
+  - first:
+      213: 1511931784333440644
+    second: ReaperFxWarm_68
+  - first:
+      213: 851776551566330000
+    second: ReaperFxWarm_69
+  - first:
+      213: 7440112263733457415
+    second: ReaperFxWarm_70
+  - first:
+      213: 410827286946779242
+    second: ReaperFxWarm_71
+  - first:
+      213: 6398850017445981122
+    second: ReaperFxWarm_72
+  - first:
+      213: 6298568453350843060
+    second: ReaperFxWarm_73
+  - first:
+      213: -8666959890127107344
+    second: ReaperFxWarm_74
+  - first:
+      213: 1367375508659721542
+    second: ReaperFxWarm_75
+  - first:
+      213: 1929446731306761501
+    second: ReaperFxWarm_76
+  - first:
+      213: 731627841381617477
+    second: ReaperFxWarm_77
+  - first:
+      213: -8801953532237548831
+    second: ReaperFxWarm_78
+  - first:
+      213: -2961584433909144453
+    second: ReaperFxWarm_79
+  - first:
+      213: 973246142341225735
+    second: ReaperFxWarm_80
+  - first:
+      213: -8282447083749686652
+    second: ReaperFxWarm_81
+  - first:
+      213: -2245150036243089057
+    second: ReaperFxWarm_82
+  - first:
+      213: -7689603092892805094
+    second: ReaperFxWarm_83
+  - first:
+      213: -3621982615476709380
+    second: ReaperFxWarm_84
+  - first:
+      213: -834784988447179151
+    second: ReaperFxWarm_85
+  - first:
+      213: 8749893486213958223
+    second: ReaperFxWarm_86
+  - first:
+      213: -7329246478845679591
+    second: ReaperFxWarm_87
+  - first:
+      213: 6213258609318010277
+    second: ReaperFxWarm_88
+  - first:
+      213: 5674849703167244552
+    second: ReaperFxWarm_89
+  - first:
+      213: -5897969040440540794
+    second: ReaperFxWarm_90
+  - first:
+      213: 1052555488475064983
+    second: ReaperFxWarm_91
+  - first:
+      213: -7559221417915084929
+    second: ReaperFxWarm_92
+  - first:
+      213: 4795749775525437497
+    second: ReaperFxWarm_93
+  - first:
+      213: -5391961087820754439
+    second: ReaperFxWarm_94
+  - first:
+      213: 7527223656175150892
+    second: ReaperFxWarm_95
+  - first:
+      213: 2035818183489118250
+    second: ReaperFxWarm_96
+  - first:
+      213: 8404695969251994560
+    second: ReaperFxWarm_97
+  - first:
+      213: -4088023543847967617
+    second: ReaperFxWarm_98
+  - first:
+      213: -2961901451808602628
+    second: ReaperFxWarm_99
+  - first:
+      213: 96750340510375779
+    second: ReaperFxWarm_100
+  - first:
+      213: 2092735186804123663
+    second: ReaperFxWarm_101
+  - first:
+      213: -3088792951298837895
+    second: ReaperFxWarm_102
+  - first:
+      213: -1562339584075263293
+    second: ReaperFxWarm_103
+  - first:
+      213: -6465080568391626902
+    second: ReaperFxWarm_104
+  - first:
+      213: -3265380213518724729
+    second: ReaperFxWarm_105
+  - first:
+      213: -5075832251127972421
+    second: ReaperFxWarm_106
+  - first:
+      213: 1362537068893473221
+    second: ReaperFxWarm_107
+  - first:
+      213: 7100568315612236840
+    second: ReaperFxWarm_108
+  - first:
+      213: -8794272557483043886
+    second: ReaperFxWarm_109
+  - first:
+      213: -5208364669872279999
+    second: ReaperFxWarm_110
+  - first:
+      213: 1412567573678749909
+    second: ReaperFxWarm_111
+  - first:
+      213: 7075435882603767650
+    second: ReaperFxWarm_112
+  - first:
+      213: 521038768965923994
+    second: ReaperFxWarm_113
+  - first:
+      213: 8823645220047897593
+    second: ReaperFxWarm_114
+  - first:
+      213: -1857139333356078261
+    second: ReaperFxWarm_115
+  - first:
+      213: -4543476235499137845
+    second: ReaperFxWarm_116
+  - first:
+      213: 1104748847840710930
+    second: ReaperFxWarm_117
+  - first:
+      213: 7643405093619116440
+    second: ReaperFxWarm_118
+  - first:
+      213: -2704852093722341632
+    second: ReaperFxWarm_119
+  - first:
+      213: 4897729112826949959
+    second: ReaperFxWarm_120
+  - first:
+      213: -3893414435631823234
+    second: ReaperFxWarm_121
+  - first:
+      213: -2212534710946091447
+    second: ReaperFxWarm_122
+  - first:
+      213: -65599444206986539
+    second: ReaperFxWarm_123
+  - first:
+      213: -5316225687031286163
+    second: ReaperFxWarm_124
+  - first:
+      213: 1725649592941150223
+    second: ReaperFxWarm_125
+  - first:
+      213: -5145129400081569710
+    second: ReaperFxWarm_126
+  - first:
+      213: 1710167103714904666
+    second: ReaperFxWarm_127
+  - first:
+      213: 7311226362790755671
+    second: ReaperFxWarm_128
+  - first:
+      213: -5628633406626649626
+    second: ReaperFxWarm_129
+  - first:
+      213: -958669538882864356
+    second: ReaperFxWarm_130
+  - first:
+      213: 711762118490056857
+    second: ReaperFxWarm_131
+  - first:
+      213: 4365182388511540012
+    second: ReaperFxWarm_132
+  - first:
+      213: 3468359937657395215
+    second: ReaperFxWarm_133
+  - first:
+      213: 1249545404480932848
+    second: ReaperFxWarm_134
+  - first:
+      213: -5171191633404641689
+    second: ReaperFxWarm_135
+  - first:
+      213: 8944711584951031919
+    second: ReaperFxWarm_136
+  - first:
+      213: 2256069798269272132
+    second: ReaperFxWarm_137
+  - first:
+      213: 7562327987775485180
+    second: ReaperFxWarm_138
+  - first:
+      213: -3251050376304412813
+    second: ReaperFxWarm_139
+  - first:
+      213: 3934496951456374164
+    second: ReaperFxWarm_140
+  - first:
+      213: -7880179758805751671
+    second: ReaperFxWarm_141
+  - first:
+      213: 9087895155757054142
+    second: ReaperFxWarm_142
+  - first:
+      213: 7584803608382131176
+    second: ReaperFxWarm_143
+  - first:
+      213: -3314206697138695487
+    second: ReaperFxWarm_144
+  - first:
+      213: -1071498007345187719
+    second: ReaperFxWarm_145
+  - first:
+      213: -8197893079807517628
+    second: ReaperFxWarm_146
+  - first:
+      213: 9118447043267947570
+    second: ReaperFxWarm_147
+  - first:
+      213: -779793884656668258
+    second: ReaperFxWarm_148
+  - first:
+      213: 8802292171010706852
+    second: ReaperFxWarm_149
+  - first:
+      213: 8360261057759863618
+    second: ReaperFxWarm_150
+  - first:
+      213: -5835648900849835587
+    second: ReaperFxWarm_151
+  - first:
+      213: 2864856875044585502
+    second: ReaperFxWarm_152
+  - first:
+      213: -5916089957338887042
+    second: ReaperFxWarm_153
+  - first:
+      213: 3266492580101959935
+    second: ReaperFxWarm_154
+  - first:
+      213: 8270914999936031457
+    second: ReaperFxWarm_155
+  - first:
+      213: -5629115657559906325
+    second: ReaperFxWarm_156
+  - first:
+      213: 533483228085756940
+    second: ReaperFxWarm_157
+  - first:
+      213: -1723573794175045667
+    second: ReaperFxWarm_158
+  - first:
+      213: -6439537700565591572
+    second: ReaperFxWarm_159
+  - first:
+      213: 5558940853768570838
+    second: ReaperFxWarm_160
+  - first:
+      213: -4061337493386472281
+    second: ReaperFxWarm_161
+  - first:
+      213: 8677940169802142478
+    second: ReaperFxWarm_162
+  - first:
+      213: -4745115889967287430
+    second: ReaperFxWarm_163
+  - first:
+      213: 6670713650019615556
+    second: ReaperFxWarm_164
+  - first:
+      213: -4620009303835514873
+    second: ReaperFxWarm_165
+  - first:
+      213: 1332939976701029441
+    second: ReaperFxWarm_166
+  - first:
+      213: 3230272622992955346
+    second: ReaperFxWarm_167
+  - first:
+      213: 2041269458907400159
+    second: ReaperFxWarm_168
+  - first:
+      213: 2971685226750129041
+    second: ReaperFxWarm_169
+  - first:
+      213: -7217645630562294473
+    second: ReaperFxWarm_170
+  - first:
+      213: 1512912439347101382
+    second: ReaperFxWarm_171
+  - first:
+      213: 5555295683644852819
+    second: ReaperFxWarm_172
+  - first:
+      213: -3469877112626834781
+    second: ReaperFxWarm_173
+  - first:
+      213: 3369550739664450498
+    second: ReaperFxWarm_174
+  - first:
+      213: 2864399755942335378
+    second: ReaperFxWarm_175
+  - first:
+      213: -4877526766024506970
+    second: ReaperFxWarm_176
+  - first:
+      213: -9051236070429924453
+    second: ReaperFxWarm_177
+  - first:
+      213: -5915069468004793761
+    second: ReaperFxWarm_178
+  - first:
+      213: 2106059593340420129
+    second: ReaperFxWarm_179
+  - first:
+      213: -3458951365336334504
+    second: ReaperFxWarm_180
+  - first:
+      213: 414389080366013584
+    second: ReaperFxWarm_181
+  - first:
+      213: -7950132586569916180
+    second: ReaperFxWarm_182
+  - first:
+      213: -6414462249451060989
+    second: ReaperFxWarm_183
+  - first:
+      213: -7481677562220644504
+    second: ReaperFxWarm_184
+  - first:
+      213: -5915346850030230018
+    second: ReaperFxWarm_185
+  - first:
+      213: 3355178075707171065
+    second: ReaperFxWarm_186
+  - first:
+      213: 4383083982206240550
+    second: ReaperFxWarm_187
+  - first:
+      213: -9218065176880081510
+    second: ReaperFxWarm_188
+  - first:
+      213: -8747664775422163116
+    second: ReaperFxWarm_189
+  - first:
+      213: 397018929960743031
+    second: ReaperFxWarm_190
+  - first:
+      213: 8818599710741073514
+    second: ReaperFxWarm_191
+  - first:
+      213: -2348127556260692009
+    second: ReaperFxWarm_192
+  - first:
+      213: 2512034319117686203
+    second: ReaperFxWarm_193
+  - first:
+      213: 6645139674695118305
+    second: ReaperFxWarm_194
+  - first:
+      213: -9184537428578745279
+    second: ReaperFxWarm_195
+  - first:
+      213: -6136913450629519655
+    second: ReaperFxWarm_196
+  - first:
+      213: 7808143520940263262
+    second: ReaperFxWarm_197
+  - first:
+      213: -449299822129851076
+    second: ReaperFxWarm_198
+  - first:
+      213: -5682540787066011899
+    second: ReaperFxWarm_199
+  - first:
+      213: -5547481910359692025
+    second: ReaperFxWarm_200
+  - first:
+      213: -5149824948859170522
+    second: ReaperFxWarm_201
+  - first:
+      213: 1005042697923542208
+    second: ReaperFxWarm_202
+  - first:
+      213: 4217556869660430756
+    second: ReaperFxWarm_203
+  - first:
+      213: -1263434206553744909
+    second: ReaperFxWarm_204
+  - first:
+      213: 8294717198830881850
+    second: ReaperFxWarm_205
+  - first:
+      213: -7079721716874605635
+    second: ReaperFxWarm_206
+  - first:
+      213: -1117180880101770407
+    second: ReaperFxWarm_207
+  - first:
+      213: -5157009922014214809
+    second: ReaperFxWarm_208
+  - first:
+      213: -6204813791420443235
+    second: ReaperFxWarm_209
+  - first:
+      213: -1721362383385632206
+    second: ReaperFxWarm_210
+  - first:
+      213: 1224958898834061442
+    second: ReaperFxWarm_211
+  - first:
+      213: 3157068211379329263
+    second: ReaperFxWarm_212
+  - first:
+      213: -3663703369332395950
+    second: ReaperFxWarm_213
+  - first:
+      213: 8816553820098603412
+    second: ReaperFxWarm_214
+  - first:
+      213: 6901047210958175384
+    second: ReaperFxWarm_215
+  - first:
+      213: -9205010131767284025
+    second: ReaperFxWarm_216
+  - first:
+      213: 6887861235692508608
+    second: ReaperFxWarm_217
+  - first:
+      213: -5816529229188111375
+    second: ReaperFxWarm_218
+  - first:
+      213: -8411075907311304379
+    second: ReaperFxWarm_219
+  - first:
+      213: 4481342273369297064
+    second: ReaperFxWarm_220
+  - first:
+      213: 6273374449886866008
+    second: ReaperFxWarm_221
+  - first:
+      213: 2125912346581560465
+    second: ReaperFxWarm_222
+  - first:
+      213: -3246716712968267227
+    second: ReaperFxWarm_223
+  - first:
+      213: 29803105682950888
+    second: ReaperFxWarm_224
+  - first:
+      213: -4743244835438186259
+    second: ReaperFxWarm_225
+  - first:
+      213: -8996984731663921470
+    second: ReaperFxWarm_226
+  - first:
+      213: -764188569956014333
+    second: ReaperFxWarm_227
+  - first:
+      213: -1159440168366901331
+    second: ReaperFxWarm_228
+  - first:
+      213: 4911261629088194587
+    second: ReaperFxWarm_229
+  - first:
+      213: -3047334784498196110
+    second: ReaperFxWarm_230
+  - first:
+      213: -1709534338601266727
+    second: ReaperFxWarm_231
+  - first:
+      213: 2063019738947891022
+    second: ReaperFxWarm_232
+  - first:
+      213: -1218901392850923407
+    second: ReaperFxWarm_233
+  - first:
+      213: -8610830822707150061
+    second: ReaperFxWarm_234
+  - first:
+      213: 7600629703244203614
+    second: ReaperFxWarm_235
+  - first:
+      213: 6821980608271275889
+    second: ReaperFxWarm_236
+  - first:
+      213: 8537386638643378069
+    second: ReaperFxWarm_237
+  - first:
+      213: 4420671498155433785
+    second: ReaperFxWarm_238
+  - first:
+      213: 6341079324317155072
+    second: ReaperFxWarm_239
+  - first:
+      213: -5459145461060588694
+    second: ReaperFxWarm_240
+  - first:
+      213: 6962518977444120454
+    second: ReaperFxWarm_241
+  - first:
+      213: -5340422432654868650
+    second: ReaperFxWarm_242
+  - first:
+      213: 4585081734857515555
+    second: ReaperFxWarm_243
+  - first:
+      213: 1430048169319010162
+    second: ReaperFxWarm_244
+  - first:
+      213: -6484121024190137692
+    second: ReaperFxWarm_245
+  - first:
+      213: -1420237415623639139
+    second: ReaperFxWarm_246
+  - first:
+      213: -2871092388475997583
+    second: ReaperFxWarm_247
+  - first:
+      213: -3197491301862942238
+    second: ReaperFxWarm_248
+  - first:
+      213: -7256596241185145339
+    second: ReaperFxWarm_249
+  - first:
+      213: -6763682994493888905
+    second: ReaperFxWarm_250
+  - first:
+      213: -6507049876662984131
+    second: ReaperFxWarm_251
+  - first:
+      213: -2634329783620223232
+    second: ReaperFxWarm_252
+  - first:
+      213: -8799346186694860496
+    second: ReaperFxWarm_253
+  - first:
+      213: -3381647054670499122
+    second: ReaperFxWarm_254
+  - first:
+      213: 2976570914643181554
+    second: ReaperFxWarm_255
+  - first:
+      213: 3542948981741327612
+    second: ReaperFxWarm_256
+  - first:
+      213: -6774432202699886881
+    second: ReaperFxWarm_257
+  - first:
+      213: 665875498945109243
+    second: ReaperFxWarm_258
+  - first:
+      213: -7790340282118188885
+    second: ReaperFxWarm_259
+  - first:
+      213: -4370655497340627990
+    second: ReaperFxWarm_260
+  - first:
+      213: -2788245200644727480
+    second: ReaperFxWarm_261
+  - first:
+      213: 1798813421931139164
+    second: ReaperFxWarm_262
+  - first:
+      213: 4798685141856102723
+    second: ReaperFxWarm_263
+  - first:
+      213: -264093794119302743
+    second: ReaperFxWarm_264
+  - first:
+      213: -3450051223736246447
+    second: ReaperFxWarm_265
+  - first:
+      213: -3395001199115894307
+    second: ReaperFxWarm_266
+  - first:
+      213: 8433606613526664865
+    second: ReaperFxWarm_267
+  - first:
+      213: 2627474893457644394
+    second: ReaperFxWarm_268
+  - first:
+      213: 3257195662217773553
+    second: ReaperFxWarm_269
+  - first:
+      213: -7395382396212238436
+    second: ReaperFxWarm_270
+  - first:
+      213: -2682459019215961557
+    second: ReaperFxWarm_271
+  - first:
+      213: -5608213302930593818
+    second: ReaperFxWarm_272
+  - first:
+      213: -6599577066061453598
+    second: ReaperFxWarm_273
+  - first:
+      213: -6858584838994559167
+    second: ReaperFxWarm_274
+  - first:
+      213: 7268889932440626324
+    second: ReaperFxWarm_275
+  - first:
+      213: 4973244392443044166
+    second: ReaperFxWarm_276
+  - first:
+      213: -2330132395741387637
+    second: ReaperFxWarm_277
+  - first:
+      213: 8853585687066719711
+    second: ReaperFxWarm_278
+  - first:
+      213: -227919853969238346
+    second: ReaperFxWarm_279
+  - first:
+      213: -5387022429636164412
+    second: ReaperFxWarm_280
+  - first:
+      213: -7062215383352075933
+    second: ReaperFxWarm_281
+  - first:
+      213: 5569012300641296952
+    second: ReaperFxWarm_282
+  - first:
+      213: -1025171426184087265
+    second: ReaperFxWarm_283
+  - first:
+      213: -1415778145223956609
+    second: ReaperFxWarm_284
+  - first:
+      213: -8406106877498832205
+    second: ReaperFxWarm_285
+  - first:
+      213: -7289199296996214090
+    second: ReaperFxWarm_286
+  - first:
+      213: -4967596947183062100
+    second: ReaperFxWarm_287
+  - first:
+      213: -4866945735501116243
+    second: ReaperFxWarm_288
+  - first:
+      213: 24117164220375965
+    second: ReaperFxWarm_289
+  - first:
+      213: 3068618021069544180
+    second: ReaperFxWarm_290
+  - first:
+      213: 2859598674567064340
+    second: ReaperFxWarm_291
+  - first:
+      213: 808470205512850067
+    second: ReaperFxWarm_292
+  - first:
+      213: -7977688428267822945
+    second: ReaperFxWarm_293
+  - first:
+      213: -3819223944370221284
+    second: ReaperFxWarm_294
+  - first:
+      213: -4229742598019865891
+    second: ReaperFxWarm_295
+  - first:
+      213: 1637992669382528544
+    second: ReaperFxWarm_296
+  - first:
+      213: -5688634249767131413
+    second: ReaperFxWarm_297
+  - first:
+      213: 5994641264675502198
+    second: ReaperFxWarm_298
+  - first:
+      213: -3651581447565283692
+    second: ReaperFxWarm_299
+  - first:
+      213: -6438602865594445816
+    second: ReaperFxWarm_300
+  - first:
+      213: 2411210798305071136
+    second: ReaperFxWarm_301
+  - first:
+      213: 5840500600142868697
+    second: ReaperFxWarm_302
+  - first:
+      213: -349885202994644723
+    second: ReaperFxWarm_303
+  - first:
+      213: 5619297508351610113
+    second: ReaperFxWarm_304
+  - first:
+      213: -7565588835882882099
+    second: ReaperFxWarm_305
+  - first:
+      213: 2864573946377205563
+    second: ReaperFxWarm_306
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ReaperFxWarm_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73baa683c49cec6e0800000000000000
+      internalID: -1815292270582518985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf15f902855db3820800000000000000
+      internalID: 2899145359624196603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a543e799a5d840e40800000000000000
+      internalID: 5621773655126979674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff46f7404f59da440800000000000000
+      internalID: 4948776440830059775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53e5ffd99b55d5e0800000000000000
+      internalID: -1885500152539126945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fc86644766c5cf0800000000000000
+      internalID: -262222028710818027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79766b60bb0eeb010800000000000000
+      internalID: 1206648844057995159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b7946d1af60c040800000000000000
+      internalID: 4665851954831391577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7852f3539d59dd0800000000000000
+      internalID: -2479837197081671701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ad4d92dd27acc50800000000000000
+      internalID: 6686282891000076902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f4e46c4baed4030800000000000000
+      internalID: 3480696149169295187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2942ed7143409dfe0800000000000000
+      internalID: -1163894406913317742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199629f1a6eb39990800000000000000
+      internalID: -7380346001324611183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67adb6193506d2c0800000000000000
+      internalID: -4407329442582648977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1c7542ce7a7d470800000000000000
+      internalID: 8419382661056283054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_15
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b448c1da2ee3ce80800000000000000
+      internalID: -8159416232189606736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2769bacf38b518ae0800000000000000
+      internalID: -1548856174400792974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_17
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a8f2ed5825fc7a0800000000000000
+      internalID: -6354769814284694992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5f1f041811b7da0800000000000000
+      internalID: -5946139636174555710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d460f1d1525c5610800000000000000
+      internalID: 1611253278059816153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428e3cc4d97494d10800000000000000
+      internalID: 2110296641323132964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b991ff6d27083920800000000000000
+      internalID: 2970131845983869368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a1312657e13c070800000000000000
+      internalID: 8125371642211932732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f6ef026e6672d00800000000000000
+      internalID: 947839385166835593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31a805b7e8540d130800000000000000
+      internalID: 3589445381270833683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d2e672891e8ad00800000000000000
+      internalID: 984284562193263917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c818c7468d9d800800000000000000
+      internalID: 637778748346829878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a195d84743018b0800000000000000
+      internalID: -5183585495911163326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaabd7968112db30800000000000000
+      internalID: 4310527063118031526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b32887185a62afdd0800000000000000
+      internalID: -2451604554866195909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ffe09b56649b220800000000000000
+      internalID: 2502108470691430162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0789aa2e00baea080800000000000000
+      internalID: -9174207370615941008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13053ad75e61d5770800000000000000
+      internalID: 8601056038258692145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_33
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d0f75e3066d6880800000000000000
+      internalID: -8616118345168646827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c273a290bcaa97f0800000000000000
+      internalID: -604981325553503545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_35
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b625d165b064fc0800000000000000
+      internalID: -3511106395001689211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_36
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd86d5e049e04c5a0800000000000000
+      internalID: -6502055932957202211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_37
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c560e6e990f4ec0800000000000000
+      internalID: -3580632602680861568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_38
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8c94563ca4aa150800000000000000
+      internalID: 5884598066191386839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_39
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee26270094b50f90800000000000000
+      internalID: -6987980716107223319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a579e0ccff597c330800000000000000
+      internalID: 3731115742172452698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_41
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edf7b7b16944eee0800000000000000
+      internalID: -1232779713949729309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_42
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018f29db34580ed70800000000000000
+      internalID: 9070396175514007568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_43
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766e93a27a05a17c0800000000000000
+      internalID: -4099875831869217177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_44
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaabc80946b7bfe0800000000000000
+      internalID: -1173268753110291762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_45
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5542d61b5896cd90800000000000000
+      internalID: -7077802247373830818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9a4d32c4b4c7e20800000000000000
+      internalID: 3349635013247543718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_47
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffb248592a04c190800000000000000
+      internalID: -7943212670084005889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_48
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082867ceb8880fa30800000000000000
+      internalID: 4247044583159399040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_49
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07887db5946be2240800000000000000
+      internalID: 4768949481621653616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837bc9656305ff0b0800000000000000
+      internalID: -5692743209661450440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04b34ff3c3fea600800000000000000
+      internalID: 481590233302021134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_52
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b71e17226c876e50800000000000000
+      internalID: 6802560115357390775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_53
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5ee49c0f3799910800000000000000
+      internalID: 1844633000391665151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_54
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45449bfbc1d6172f0800000000000000
+      internalID: -976879673919585196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_55
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b3011dc6f7e180800000000000000
+      internalID: -9086022362582502621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_56
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d371f582bd3a0fd30800000000000000
+      internalID: 4463247392394647357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_57
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a859c97c856fc49c0800000000000000
+      internalID: -3941504712689543798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_58
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8868368fcfff00f0800000000000000
+      internalID: -1148418113181030262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_59
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1892831d8cb312900800000000000000
+      internalID: 657872754262419841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4e8de533be59e40800000000000000
+      internalID: 5662690712355398841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_61
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5621030fc8c9b950800000000000000
+      internalID: 6465419531501250141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_62
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5833bbc9bbe249210800000000000000
+      internalID: 1338746372559156101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_63
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98d8ddb88c067a60800000000000000
+      internalID: 7671332796712409242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_64
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b62d445a3a474b90800000000000000
+      internalID: -7257750660101364042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_65
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5874b0a91c74790800000000000000
+      internalID: -7545849783277615685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_66
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b74fd99174bec40800000000000000
+      internalID: 5542601941759327041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_67
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f50c3e42dd7b8cb0800000000000000
+      internalID: -4860653030607157770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_68
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48631d182f57bf410800000000000000
+      internalID: 1511931784333440644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_69
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0984e10c24e12db00800000000000000
+      internalID: 851776551566330000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7023cd83fa6904760800000000000000
+      internalID: 7440112263733457415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_71
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a601086ad3d83b500800000000000000
+      internalID: 410827286946779242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_72
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbaed430384dc850800000000000000
+      internalID: 6398850017445981122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_73
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2657713a2096750800000000000000
+      internalID: 6298568453350843060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_74
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa4a6246e5c8b780800000000000000
+      internalID: -8666959890127107344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_75
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6455b3cc7c4e9f210800000000000000
+      internalID: 1367375508659721542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_76
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1df3985495c6ca10800000000000000
+      internalID: 1929446731306761501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_77
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f465935a3472a00800000000000000
+      internalID: 731627841381617477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_78
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e27c7da5ed29d580800000000000000
+      internalID: -8801953532237548831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_79
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74e48406a656e6d0800000000000000
+      internalID: -2961584433909144453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d9441c53aa18d00800000000000000
+      internalID: 973246142341225735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_81
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48241267246de0d80800000000000000
+      internalID: -8282447083749686652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_82
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f597646ffef97d0e0800000000000000
+      internalID: -2245150036243089057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_83
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1811607aba094590800000000000000
+      internalID: -7689603092892805094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_84
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7ded550022cbdc0800000000000000
+      internalID: -3621982615476709380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_85
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ef6c3d97f3a64f0800000000000000
+      internalID: -834784988447179151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_86
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a894c44cddd6970800000000000000
+      internalID: 8749893486213958223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_87
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918ee15d829494a90800000000000000
+      internalID: -7329246478845679591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_88
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad990239cde93650800000000000000
+      internalID: 6213258609318010277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_89
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809b3070dbd11ce40800000000000000
+      internalID: 5674849703167244552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6814a401864362ea0800000000000000
+      internalID: -5897969040440540794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_91
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aa1fcd3ad6b9e00800000000000000
+      internalID: 1052555488475064983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_92
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f85aebb20481790800000000000000
+      internalID: -7559221417915084929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_93
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9306ad9030ded8240800000000000000
+      internalID: 4795749775525437497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_94
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f117bd55f7eb25b0800000000000000
+      internalID: -5391961087820754439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_95
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27ac3bc802167860800000000000000
+      internalID: 7527223656175150892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_96
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2066260adda04c10800000000000000
+      internalID: 2035818183489118250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_97
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb2c6c347a73a470800000000000000
+      internalID: 8404695969251994560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_98
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7422830f3c6447c0800000000000000
+      internalID: -4088023543847967617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_99
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf50c39825635e6d0800000000000000
+      internalID: -2961901451808602628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fd40e0ce9b75100800000000000000
+      internalID: 96750340510375779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_101
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08ab6a8093ea0d10800000000000000
+      internalID: 2092735186804123663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_102
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9723a190d276225d0800000000000000
+      internalID: -3088792951298837895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_103
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c299a80d64715ae0800000000000000
+      internalID: -1562339584075263293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f8cbcf97b6746a0800000000000000
+      internalID: -6465080568391626902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_105
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78190ac1ff90fa2d0800000000000000
+      internalID: -3265380213518724729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_106
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdbb04e5750f89b0800000000000000
+      internalID: -5075832251127972421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_107
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c982b0ce34b8e210800000000000000
+      internalID: 1362537068893473221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_108
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c067b33494a8260800000000000000
+      internalID: 7100568315612236840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_109
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3d149f3b774f580800000000000000
+      internalID: -8794272557483043886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e61978deb28b7b0800000000000000
+      internalID: -5208364669872279999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_111
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d87b5269b27a9310800000000000000
+      internalID: 1412567573678749909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_112
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26766ada27ff03260800000000000000
+      internalID: 7075435882603767650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_113
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94bb62fff91b3700800000000000000
+      internalID: 521038768965923994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_114
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f34705f392e37a70800000000000000
+      internalID: 8823645220047897593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_115
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bb7e8ad9d1a36e0800000000000000
+      internalID: -1857139333356078261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_116
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc415a9af6452f0c0800000000000000
+      internalID: -4543476235499137845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_117
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2115191593bd45f00800000000000000
+      internalID: 1104748847840710930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_118
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8992497af64d21a60800000000000000
+      internalID: 7643405093619116440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_119
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f45b70a5f667ad0800000000000000
+      internalID: -2704852093722341632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741b328cdaa38f340800000000000000
+      internalID: 4897729112826949959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_121
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7689c0f230d7f9c0800000000000000
+      internalID: -3893414435631823234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_122
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e26d4276f7b41e0800000000000000
+      internalID: -2212534710946091447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_123
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da549e27a1f61ff0800000000000000
+      internalID: -65599444206986539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_124
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6671ba77e8f836b0800000000000000
+      internalID: -5316225687031286163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_125
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f000e02792db2f710800000000000000
+      internalID: 1725649592941150223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_126
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25828b81214d898b0800000000000000
+      internalID: -5145129400081569710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_127
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a4c738bebbbb710800000000000000
+      internalID: 1710167103714904666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_128
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d3d92f3a1b67560800000000000000
+      internalID: 7311226362790755671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_129
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e92f1b0db313e1b0800000000000000
+      internalID: -5628633406626649626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b36e5322f12b2f0800000000000000
+      internalID: -958669538882864356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_131
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998ed2d20efa0e900800000000000000
+      internalID: 711762118490056857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_132
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23850f214e349c30800000000000000
+      internalID: 4365182388511540012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_133
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08d345bcf6122030800000000000000
+      internalID: 3468359937657395215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_134
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbcecccce6475110800000000000000
+      internalID: 1249545404480932848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_135
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76eb1798b9c3c38b0800000000000000
+      internalID: -5171191633404641689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_136
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68d35f9bcff12c70800000000000000
+      internalID: 8944711584951031919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_137
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440c352478b2f4f10800000000000000
+      internalID: 2256069798269272132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_138
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf43a5aec39c2f860800000000000000
+      internalID: 7562327987775485180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_139
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377b97558e2f1e2d0800000000000000
+      internalID: -3251050376304412813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d1a69a1242a9630800000000000000
+      internalID: 3934496951456374164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_141
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988e826a24af3a290800000000000000
+      internalID: -7880179758805751671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_142
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb874e29e70be1e70800000000000000
+      internalID: 9087895155757054142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_143
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebc7b022b2a24960800000000000000
+      internalID: 7584803608382131176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_144
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2d3d081929102d0800000000000000
+      internalID: -3314206697138695487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_145
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974b6a64d364121f0800000000000000
+      internalID: -1071498007345187719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_146
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c907f9dab3b3e80800000000000000
+      internalID: -8197893079807517628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_147
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c6235364b3b8e70800000000000000
+      internalID: 9118447043267947570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_148
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91740be79d9d25f0800000000000000
+      internalID: -779793884656668258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_149
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad8b4ec716082a70800000000000000
+      internalID: 8802292171010706852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_150
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243ee41332d950470800000000000000
+      internalID: 8360261057759863618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_151
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db162f64e3c930fa0800000000000000
+      internalID: -5835648900849835587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_152
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e104e51362402c720800000000000000
+      internalID: 2864856875044585502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_153
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c4f815783d5eda0800000000000000
+      internalID: -5916089957338887042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_154
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff03d6ae1b9e45d20800000000000000
+      internalID: 3266492580101959935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_155
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea13aa0f5138c270800000000000000
+      internalID: 8270914999936031457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_156
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be76d8f322d51e1b0800000000000000
+      internalID: -5629115657559906325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_157
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c042eaf5b20576700800000000000000
+      internalID: 533483228085756940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_158
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddf260e14c2a418e0800000000000000
+      internalID: -1723573794175045667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_159
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce95d08549a22a6a0800000000000000
+      internalID: -6439537700565591572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d748440143552d40800000000000000
+      internalID: 5558940853768570838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_161
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a459b1511b33a7c0800000000000000
+      internalID: -4061337493386472281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_162
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0356235b9c3e6870800000000000000
+      internalID: 8677940169802142478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_163
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7330702d36f52eb0800000000000000
+      internalID: -4745115889967287430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_164
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443c4c3c8b2239c50800000000000000
+      internalID: 6670713650019615556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_165
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70862e9140e62efb0800000000000000
+      internalID: -4620009303835514873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_166
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cae2ab8dd8f7210800000000000000
+      internalID: 1332939976701029441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_167
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d71a2df5db34dc20800000000000000
+      internalID: 3230272622992955346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_168
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7870df1cb045c10800000000000000
+      internalID: 2041269458907400159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_169
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193b7b418fb8d3920800000000000000
+      internalID: 2971685226750129041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_170
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7352fab2a85c5db90800000000000000
+      internalID: -7217645630562294473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_171
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cebd8b09d1fef410800000000000000
+      internalID: 1512912439347101382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_172
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a89e5bdff581d40800000000000000
+      internalID: 5555295683644852819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_173
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a29e97762588dfc0800000000000000
+      internalID: -3469877112626834781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_174
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3ba5a8b8c03ce20800000000000000
+      internalID: 3369550739664450498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_175
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29398abd66460c720800000000000000
+      internalID: 2864399755942335378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_176
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a146a0af3b8f4cb0800000000000000
+      internalID: -4877526766024506970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_177
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9362dbdfbc836280800000000000000
+      internalID: -9051236070429924453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_178
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52c0d188a379eda0800000000000000
+      internalID: -5915069468004793761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxWarm_179
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1200cd0ba0a3a3d10800000000000000
+      internalID: 2106059593340420129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3487d9534a15d894abdf47c5283246f7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ReaperFxWarm_0: -1815292270582518985
+      ReaperFxWarm_1: 2899145359624196603
+      ReaperFxWarm_10: 3480696149169295187
+      ReaperFxWarm_100: 96750340510375779
+      ReaperFxWarm_101: 2092735186804123663
+      ReaperFxWarm_102: -3088792951298837895
+      ReaperFxWarm_103: -1562339584075263293
+      ReaperFxWarm_104: -6465080568391626902
+      ReaperFxWarm_105: -3265380213518724729
+      ReaperFxWarm_106: -5075832251127972421
+      ReaperFxWarm_107: 1362537068893473221
+      ReaperFxWarm_108: 7100568315612236840
+      ReaperFxWarm_109: -8794272557483043886
+      ReaperFxWarm_11: -1163894406913317742
+      ReaperFxWarm_110: -5208364669872279999
+      ReaperFxWarm_111: 1412567573678749909
+      ReaperFxWarm_112: 7075435882603767650
+      ReaperFxWarm_113: 521038768965923994
+      ReaperFxWarm_114: 8823645220047897593
+      ReaperFxWarm_115: -1857139333356078261
+      ReaperFxWarm_116: -4543476235499137845
+      ReaperFxWarm_117: 1104748847840710930
+      ReaperFxWarm_118: 7643405093619116440
+      ReaperFxWarm_119: -2704852093722341632
+      ReaperFxWarm_12: -7380346001324611183
+      ReaperFxWarm_120: 4897729112826949959
+      ReaperFxWarm_121: -3893414435631823234
+      ReaperFxWarm_122: -2212534710946091447
+      ReaperFxWarm_123: -65599444206986539
+      ReaperFxWarm_124: -5316225687031286163
+      ReaperFxWarm_125: 1725649592941150223
+      ReaperFxWarm_126: -5145129400081569710
+      ReaperFxWarm_127: 1710167103714904666
+      ReaperFxWarm_128: 7311226362790755671
+      ReaperFxWarm_129: -5628633406626649626
+      ReaperFxWarm_13: -4407329442582648977
+      ReaperFxWarm_130: -958669538882864356
+      ReaperFxWarm_131: 711762118490056857
+      ReaperFxWarm_132: 4365182388511540012
+      ReaperFxWarm_133: 3468359937657395215
+      ReaperFxWarm_134: 1249545404480932848
+      ReaperFxWarm_135: -5171191633404641689
+      ReaperFxWarm_136: 8944711584951031919
+      ReaperFxWarm_137: 2256069798269272132
+      ReaperFxWarm_138: 7562327987775485180
+      ReaperFxWarm_139: -3251050376304412813
+      ReaperFxWarm_14: 8419382661056283054
+      ReaperFxWarm_140: 3934496951456374164
+      ReaperFxWarm_141: -7880179758805751671
+      ReaperFxWarm_142: 9087895155757054142
+      ReaperFxWarm_143: 7584803608382131176
+      ReaperFxWarm_144: -3314206697138695487
+      ReaperFxWarm_145: -1071498007345187719
+      ReaperFxWarm_146: -8197893079807517628
+      ReaperFxWarm_147: 9118447043267947570
+      ReaperFxWarm_148: -779793884656668258
+      ReaperFxWarm_149: 8802292171010706852
+      ReaperFxWarm_15: -8159416232189606736
+      ReaperFxWarm_150: 8360261057759863618
+      ReaperFxWarm_151: -5835648900849835587
+      ReaperFxWarm_152: 2864856875044585502
+      ReaperFxWarm_153: -5916089957338887042
+      ReaperFxWarm_154: 3266492580101959935
+      ReaperFxWarm_155: 8270914999936031457
+      ReaperFxWarm_156: -5629115657559906325
+      ReaperFxWarm_157: 533483228085756940
+      ReaperFxWarm_158: -1723573794175045667
+      ReaperFxWarm_159: -6439537700565591572
+      ReaperFxWarm_16: -1548856174400792974
+      ReaperFxWarm_160: 5558940853768570838
+      ReaperFxWarm_161: -4061337493386472281
+      ReaperFxWarm_162: 8677940169802142478
+      ReaperFxWarm_163: -4745115889967287430
+      ReaperFxWarm_164: 6670713650019615556
+      ReaperFxWarm_165: -4620009303835514873
+      ReaperFxWarm_166: 1332939976701029441
+      ReaperFxWarm_167: 3230272622992955346
+      ReaperFxWarm_168: 2041269458907400159
+      ReaperFxWarm_169: 2971685226750129041
+      ReaperFxWarm_17: -6354769814284694992
+      ReaperFxWarm_170: -7217645630562294473
+      ReaperFxWarm_171: 1512912439347101382
+      ReaperFxWarm_172: 5555295683644852819
+      ReaperFxWarm_173: -3469877112626834781
+      ReaperFxWarm_174: 3369550739664450498
+      ReaperFxWarm_175: 2864399755942335378
+      ReaperFxWarm_176: -4877526766024506970
+      ReaperFxWarm_177: -9051236070429924453
+      ReaperFxWarm_178: -5915069468004793761
+      ReaperFxWarm_179: 2106059593340420129
+      ReaperFxWarm_18: -5946139636174555710
+      ReaperFxWarm_19: 1611253278059816153
+      ReaperFxWarm_2: 5621773655126979674
+      ReaperFxWarm_20: 2110296641323132964
+      ReaperFxWarm_21: 2970131845983869368
+      ReaperFxWarm_22: 8125371642211932732
+      ReaperFxWarm_23: 947839385166835593
+      ReaperFxWarm_24: 3589445381270833683
+      ReaperFxWarm_25: 984284562193263917
+      ReaperFxWarm_26: 637778748346829878
+      ReaperFxWarm_27: -5183585495911163326
+      ReaperFxWarm_28: 4310527063118031526
+      ReaperFxWarm_29: -2451604554866195909
+      ReaperFxWarm_3: 4948776440830059775
+      ReaperFxWarm_30: 2502108470691430162
+      ReaperFxWarm_31: -9174207370615941008
+      ReaperFxWarm_32: 8601056038258692145
+      ReaperFxWarm_33: -8616118345168646827
+      ReaperFxWarm_34: -604981325553503545
+      ReaperFxWarm_35: -3511106395001689211
+      ReaperFxWarm_36: -6502055932957202211
+      ReaperFxWarm_37: -3580632602680861568
+      ReaperFxWarm_38: 5884598066191386839
+      ReaperFxWarm_39: -6987980716107223319
+      ReaperFxWarm_4: -1885500152539126945
+      ReaperFxWarm_40: 3731115742172452698
+      ReaperFxWarm_41: -1232779713949729309
+      ReaperFxWarm_42: 9070396175514007568
+      ReaperFxWarm_43: -4099875831869217177
+      ReaperFxWarm_44: -1173268753110291762
+      ReaperFxWarm_45: -7077802247373830818
+      ReaperFxWarm_46: 3349635013247543718
+      ReaperFxWarm_47: -7943212670084005889
+      ReaperFxWarm_48: 4247044583159399040
+      ReaperFxWarm_49: 4768949481621653616
+      ReaperFxWarm_5: -262222028710818027
+      ReaperFxWarm_50: -5692743209661450440
+      ReaperFxWarm_51: 481590233302021134
+      ReaperFxWarm_52: 6802560115357390775
+      ReaperFxWarm_53: 1844633000391665151
+      ReaperFxWarm_54: -976879673919585196
+      ReaperFxWarm_55: -9086022362582502621
+      ReaperFxWarm_56: 4463247392394647357
+      ReaperFxWarm_57: -3941504712689543798
+      ReaperFxWarm_58: -1148418113181030262
+      ReaperFxWarm_59: 657872754262419841
+      ReaperFxWarm_6: 1206648844057995159
+      ReaperFxWarm_60: 5662690712355398841
+      ReaperFxWarm_61: 6465419531501250141
+      ReaperFxWarm_62: 1338746372559156101
+      ReaperFxWarm_63: 7671332796712409242
+      ReaperFxWarm_64: -7257750660101364042
+      ReaperFxWarm_65: -7545849783277615685
+      ReaperFxWarm_66: 5542601941759327041
+      ReaperFxWarm_67: -4860653030607157770
+      ReaperFxWarm_68: 1511931784333440644
+      ReaperFxWarm_69: 851776551566330000
+      ReaperFxWarm_7: 4665851954831391577
+      ReaperFxWarm_70: 7440112263733457415
+      ReaperFxWarm_71: 410827286946779242
+      ReaperFxWarm_72: 6398850017445981122
+      ReaperFxWarm_73: 6298568453350843060
+      ReaperFxWarm_74: -8666959890127107344
+      ReaperFxWarm_75: 1367375508659721542
+      ReaperFxWarm_76: 1929446731306761501
+      ReaperFxWarm_77: 731627841381617477
+      ReaperFxWarm_78: -8801953532237548831
+      ReaperFxWarm_79: -2961584433909144453
+      ReaperFxWarm_8: -2479837197081671701
+      ReaperFxWarm_80: 973246142341225735
+      ReaperFxWarm_81: -8282447083749686652
+      ReaperFxWarm_82: -2245150036243089057
+      ReaperFxWarm_83: -7689603092892805094
+      ReaperFxWarm_84: -3621982615476709380
+      ReaperFxWarm_85: -834784988447179151
+      ReaperFxWarm_86: 8749893486213958223
+      ReaperFxWarm_87: -7329246478845679591
+      ReaperFxWarm_88: 6213258609318010277
+      ReaperFxWarm_89: 5674849703167244552
+      ReaperFxWarm_9: 6686282891000076902
+      ReaperFxWarm_90: -5897969040440540794
+      ReaperFxWarm_91: 1052555488475064983
+      ReaperFxWarm_92: -7559221417915084929
+      ReaperFxWarm_93: 4795749775525437497
+      ReaperFxWarm_94: -5391961087820754439
+      ReaperFxWarm_95: 7527223656175150892
+      ReaperFxWarm_96: 2035818183489118250
+      ReaperFxWarm_97: 8404695969251994560
+      ReaperFxWarm_98: -4088023543847967617
+      ReaperFxWarm_99: -2961901451808602628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

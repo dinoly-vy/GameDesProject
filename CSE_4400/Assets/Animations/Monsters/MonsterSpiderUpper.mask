@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MonsterSpiderUpper
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: SpiderMonsterPSB
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_2
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_4
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_5
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_6
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_7
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Body
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_8
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_9
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_10
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_11
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_12
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_13
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_14
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/Leg_15
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneBody
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1/BoneL2
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1/BoneL2/BoneL3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_1/BoneL2_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_1/BoneL2_1/BoneL3_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_2
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_2/BoneL2_2
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_2/BoneL2_2/BoneL3_2
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_3/BoneL2_3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneL1_3/BoneL2_3/BoneL3_3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1/BoneR2
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1/BoneR2/BoneR3
+    m_Weight: 1
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_1/BoneR2_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_1/BoneR2_1/BoneR3_1
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_2
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_2/BoneR2_2
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_2/BoneR2_2/BoneR3_2
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_3/BoneR2_3
+    m_Weight: 0
+  - m_Path: SpiderMonsterPSB/BoneBodyBack/BoneBody2/BoneR1_3/BoneR2_3/BoneR13
+    m_Weight: 0

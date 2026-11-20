@@ -1,0 +1,5191 @@
+fileFormatVersion: 2
+guid: eb13897c702bb9945b52fe82bd642f1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8896389118932031283
+    second: ReaperFxViolet_0
+  - first:
+      213: 2945298644929223172
+    second: ReaperFxViolet_1
+  - first:
+      213: 3214108437663502892
+    second: ReaperFxViolet_2
+  - first:
+      213: 6483355988566981040
+    second: ReaperFxViolet_3
+  - first:
+      213: 6346221058556702834
+    second: ReaperFxViolet_4
+  - first:
+      213: 4626054971677382807
+    second: ReaperFxViolet_5
+  - first:
+      213: 772680650438901200
+    second: ReaperFxViolet_6
+  - first:
+      213: 3634853556165648221
+    second: ReaperFxViolet_7
+  - first:
+      213: -7960989252650395748
+    second: ReaperFxViolet_8
+  - first:
+      213: -533268048799669271
+    second: ReaperFxViolet_9
+  - first:
+      213: -3929951041615753420
+    second: ReaperFxViolet_10
+  - first:
+      213: 1492000108277424613
+    second: ReaperFxViolet_11
+  - first:
+      213: 7807473982193885602
+    second: ReaperFxViolet_12
+  - first:
+      213: -8582025026799130651
+    second: ReaperFxViolet_13
+  - first:
+      213: -1476128129478682920
+    second: ReaperFxViolet_14
+  - first:
+      213: 7991006573651497012
+    second: ReaperFxViolet_15
+  - first:
+      213: 4523782424404797014
+    second: ReaperFxViolet_16
+  - first:
+      213: 2323798655792714549
+    second: ReaperFxViolet_17
+  - first:
+      213: -2880475383976604258
+    second: ReaperFxViolet_18
+  - first:
+      213: -3200705310951715670
+    second: ReaperFxViolet_19
+  - first:
+      213: -6238535250658743646
+    second: ReaperFxViolet_20
+  - first:
+      213: -5094627963688983484
+    second: ReaperFxViolet_21
+  - first:
+      213: -7215812570829729223
+    second: ReaperFxViolet_22
+  - first:
+      213: -1973791285016154146
+    second: ReaperFxViolet_23
+  - first:
+      213: 7715169223895182767
+    second: ReaperFxViolet_24
+  - first:
+      213: -6299235993487925072
+    second: ReaperFxViolet_25
+  - first:
+      213: -249879994670719156
+    second: ReaperFxViolet_26
+  - first:
+      213: 2644636932573493482
+    second: ReaperFxViolet_27
+  - first:
+      213: 2159373182777825147
+    second: ReaperFxViolet_28
+  - first:
+      213: 5387391855640505892
+    second: ReaperFxViolet_29
+  - first:
+      213: 1703534798385148841
+    second: ReaperFxViolet_30
+  - first:
+      213: -7654875282770673534
+    second: ReaperFxViolet_31
+  - first:
+      213: -3158424888118444792
+    second: ReaperFxViolet_32
+  - first:
+      213: 8096800064744294922
+    second: ReaperFxViolet_33
+  - first:
+      213: 9019995688615656688
+    second: ReaperFxViolet_34
+  - first:
+      213: 1057042248781712857
+    second: ReaperFxViolet_35
+  - first:
+      213: -159769030331069974
+    second: ReaperFxViolet_36
+  - first:
+      213: -3077569697830539322
+    second: ReaperFxViolet_37
+  - first:
+      213: -8891921974820825049
+    second: ReaperFxViolet_38
+  - first:
+      213: -1782310008902556047
+    second: ReaperFxViolet_39
+  - first:
+      213: -9114667212530427646
+    second: ReaperFxViolet_40
+  - first:
+      213: -476986150546978812
+    second: ReaperFxViolet_41
+  - first:
+      213: -2952685688615644241
+    second: ReaperFxViolet_42
+  - first:
+      213: 2183999705379700308
+    second: ReaperFxViolet_43
+  - first:
+      213: 2119298819990788100
+    second: ReaperFxViolet_44
+  - first:
+      213: 6065049296202829595
+    second: ReaperFxViolet_45
+  - first:
+      213: 4103905203322872007
+    second: ReaperFxViolet_46
+  - first:
+      213: 5002459560674760121
+    second: ReaperFxViolet_47
+  - first:
+      213: 4256872269166313062
+    second: ReaperFxViolet_48
+  - first:
+      213: -1415646344216593198
+    second: ReaperFxViolet_49
+  - first:
+      213: -8238778388897944558
+    second: ReaperFxViolet_50
+  - first:
+      213: -2289265733291070046
+    second: ReaperFxViolet_51
+  - first:
+      213: 4235289146459539232
+    second: ReaperFxViolet_52
+  - first:
+      213: -3412106605658575691
+    second: ReaperFxViolet_53
+  - first:
+      213: -2872620979899280196
+    second: ReaperFxViolet_54
+  - first:
+      213: -6658317824135308769
+    second: ReaperFxViolet_55
+  - first:
+      213: -801779869261483723
+    second: ReaperFxViolet_56
+  - first:
+      213: -1414469932546990610
+    second: ReaperFxViolet_57
+  - first:
+      213: -5118878088828113247
+    second: ReaperFxViolet_58
+  - first:
+      213: 2546204783148013963
+    second: ReaperFxViolet_59
+  - first:
+      213: -5001962845390927129
+    second: ReaperFxViolet_60
+  - first:
+      213: 6900247314910881125
+    second: ReaperFxViolet_61
+  - first:
+      213: -1457390281257207825
+    second: ReaperFxViolet_62
+  - first:
+      213: -5183276178157332405
+    second: ReaperFxViolet_63
+  - first:
+      213: 6466499403980749321
+    second: ReaperFxViolet_64
+  - first:
+      213: 4633225780301464329
+    second: ReaperFxViolet_65
+  - first:
+      213: -995890777370898496
+    second: ReaperFxViolet_66
+  - first:
+      213: -3203441706930530697
+    second: ReaperFxViolet_67
+  - first:
+      213: 2843524472285243341
+    second: ReaperFxViolet_68
+  - first:
+      213: 5377591446599375514
+    second: ReaperFxViolet_69
+  - first:
+      213: 4178480896696626896
+    second: ReaperFxViolet_70
+  - first:
+      213: -429391156957711364
+    second: ReaperFxViolet_71
+  - first:
+      213: -7899086229292162640
+    second: ReaperFxViolet_72
+  - first:
+      213: -3269239081008041677
+    second: ReaperFxViolet_73
+  - first:
+      213: -1156280641547110828
+    second: ReaperFxViolet_74
+  - first:
+      213: 5350922459021175747
+    second: ReaperFxViolet_75
+  - first:
+      213: 5961423961192201230
+    second: ReaperFxViolet_76
+  - first:
+      213: -4898122271544401330
+    second: ReaperFxViolet_77
+  - first:
+      213: -1611508205253993870
+    second: ReaperFxViolet_78
+  - first:
+      213: -3684730378199037085
+    second: ReaperFxViolet_79
+  - first:
+      213: -3856204486700607495
+    second: ReaperFxViolet_80
+  - first:
+      213: -977301648556940773
+    second: ReaperFxViolet_81
+  - first:
+      213: 7763785921446076862
+    second: ReaperFxViolet_82
+  - first:
+      213: 6496501214146057229
+    second: ReaperFxViolet_83
+  - first:
+      213: 8599075469028482607
+    second: ReaperFxViolet_84
+  - first:
+      213: -3929223651855823467
+    second: ReaperFxViolet_85
+  - first:
+      213: 5621820222828063558
+    second: ReaperFxViolet_86
+  - first:
+      213: 105401846061755237
+    second: ReaperFxViolet_87
+  - first:
+      213: -5605139208118018111
+    second: ReaperFxViolet_88
+  - first:
+      213: -4304952189080984418
+    second: ReaperFxViolet_89
+  - first:
+      213: -2634289687889746488
+    second: ReaperFxViolet_90
+  - first:
+      213: 6729329954763632777
+    second: ReaperFxViolet_91
+  - first:
+      213: 4525832769754462690
+    second: ReaperFxViolet_92
+  - first:
+      213: -7660278877415717626
+    second: ReaperFxViolet_93
+  - first:
+      213: -2220495567988684856
+    second: ReaperFxViolet_94
+  - first:
+      213: 3938933691237756426
+    second: ReaperFxViolet_95
+  - first:
+      213: -2411715543249087007
+    second: ReaperFxViolet_96
+  - first:
+      213: -5607132308333964092
+    second: ReaperFxViolet_97
+  - first:
+      213: -6360609128165241553
+    second: ReaperFxViolet_98
+  - first:
+      213: 5087400630365778458
+    second: ReaperFxViolet_99
+  - first:
+      213: -3859049482399007393
+    second: ReaperFxViolet_100
+  - first:
+      213: -2998603482432271094
+    second: ReaperFxViolet_101
+  - first:
+      213: 254564217643579534
+    second: ReaperFxViolet_102
+  - first:
+      213: 3580939319850139973
+    second: ReaperFxViolet_103
+  - first:
+      213: -7539335940493646076
+    second: ReaperFxViolet_104
+  - first:
+      213: -5464287216380089109
+    second: ReaperFxViolet_105
+  - first:
+      213: 3301672935714480349
+    second: ReaperFxViolet_106
+  - first:
+      213: 876058338752149104
+    second: ReaperFxViolet_107
+  - first:
+      213: 1858038002128965523
+    second: ReaperFxViolet_108
+  - first:
+      213: -6769884107514136778
+    second: ReaperFxViolet_109
+  - first:
+      213: 8707336233464521389
+    second: ReaperFxViolet_110
+  - first:
+      213: 925815137122146515
+    second: ReaperFxViolet_111
+  - first:
+      213: -1843180243724769025
+    second: ReaperFxViolet_112
+  - first:
+      213: -1774927147905981780
+    second: ReaperFxViolet_113
+  - first:
+      213: -878721387122745273
+    second: ReaperFxViolet_114
+  - first:
+      213: 6506959089090547944
+    second: ReaperFxViolet_115
+  - first:
+      213: 5387342648325238413
+    second: ReaperFxViolet_116
+  - first:
+      213: 5134134456564358536
+    second: ReaperFxViolet_117
+  - first:
+      213: -8306497198556003874
+    second: ReaperFxViolet_118
+  - first:
+      213: -6275675385039738175
+    second: ReaperFxViolet_119
+  - first:
+      213: 8846422383881025568
+    second: ReaperFxViolet_120
+  - first:
+      213: -8951890563644274125
+    second: ReaperFxViolet_121
+  - first:
+      213: -3714796524654551222
+    second: ReaperFxViolet_122
+  - first:
+      213: -5228646267558763851
+    second: ReaperFxViolet_123
+  - first:
+      213: 1113277346200455635
+    second: ReaperFxViolet_124
+  - first:
+      213: -7938357596891514009
+    second: ReaperFxViolet_125
+  - first:
+      213: -3003809909939290538
+    second: ReaperFxViolet_126
+  - first:
+      213: 8047171236215002591
+    second: ReaperFxViolet_127
+  - first:
+      213: 734515724441766134
+    second: ReaperFxViolet_128
+  - first:
+      213: 4244860786536275329
+    second: ReaperFxViolet_129
+  - first:
+      213: -2410552979919989067
+    second: ReaperFxViolet_130
+  - first:
+      213: -7278549995993301658
+    second: ReaperFxViolet_131
+  - first:
+      213: 2418243916330179957
+    second: ReaperFxViolet_132
+  - first:
+      213: -1085821893673073600
+    second: ReaperFxViolet_133
+  - first:
+      213: -3187314274966829134
+    second: ReaperFxViolet_134
+  - first:
+      213: -6949790832391359914
+    second: ReaperFxViolet_135
+  - first:
+      213: 3565581269993893202
+    second: ReaperFxViolet_136
+  - first:
+      213: -7208586614200655072
+    second: ReaperFxViolet_137
+  - first:
+      213: 3743214347517263221
+    second: ReaperFxViolet_138
+  - first:
+      213: 541724058220944458
+    second: ReaperFxViolet_139
+  - first:
+      213: 7406116174821136277
+    second: ReaperFxViolet_140
+  - first:
+      213: 5077174479566515820
+    second: ReaperFxViolet_141
+  - first:
+      213: 7613648225037183791
+    second: ReaperFxViolet_142
+  - first:
+      213: 4728077048384290406
+    second: ReaperFxViolet_143
+  - first:
+      213: -1354460624088073661
+    second: ReaperFxViolet_144
+  - first:
+      213: -8280382197251179428
+    second: ReaperFxViolet_145
+  - first:
+      213: 7304200614193775731
+    second: ReaperFxViolet_146
+  - first:
+      213: 8262449675377708419
+    second: ReaperFxViolet_147
+  - first:
+      213: 4571778917525234857
+    second: ReaperFxViolet_148
+  - first:
+      213: 5724258237550359466
+    second: ReaperFxViolet_149
+  - first:
+      213: -2339702607742182207
+    second: ReaperFxViolet_150
+  - first:
+      213: -7052554591898944478
+    second: ReaperFxViolet_151
+  - first:
+      213: -7234413480345419563
+    second: ReaperFxViolet_152
+  - first:
+      213: -2748168364283403957
+    second: ReaperFxViolet_153
+  - first:
+      213: 6866883598723836782
+    second: ReaperFxViolet_154
+  - first:
+      213: -1596193475531222612
+    second: ReaperFxViolet_155
+  - first:
+      213: 7539055531463846417
+    second: ReaperFxViolet_156
+  - first:
+      213: 5627716939806101668
+    second: ReaperFxViolet_157
+  - first:
+      213: 8679681644495163458
+    second: ReaperFxViolet_158
+  - first:
+      213: -3215918507375733836
+    second: ReaperFxViolet_159
+  - first:
+      213: -7875580646653497267
+    second: ReaperFxViolet_160
+  - first:
+      213: -6420739935425927624
+    second: ReaperFxViolet_161
+  - first:
+      213: -1057140002009264453
+    second: ReaperFxViolet_162
+  - first:
+      213: 4800235465010777886
+    second: ReaperFxViolet_163
+  - first:
+      213: 5122191291606103071
+    second: ReaperFxViolet_164
+  - first:
+      213: 6813818066844808793
+    second: ReaperFxViolet_165
+  - first:
+      213: -3201821716560729956
+    second: ReaperFxViolet_166
+  - first:
+      213: -4624581855777620004
+    second: ReaperFxViolet_167
+  - first:
+      213: 5918234495042461197
+    second: ReaperFxViolet_168
+  - first:
+      213: 4179418841127883053
+    second: ReaperFxViolet_169
+  - first:
+      213: 5012940190024505924
+    second: ReaperFxViolet_170
+  - first:
+      213: 2123022155796088545
+    second: ReaperFxViolet_171
+  - first:
+      213: 6691901367688315976
+    second: ReaperFxViolet_172
+  - first:
+      213: -5177093052573015491
+    second: ReaperFxViolet_173
+  - first:
+      213: -723674001586424619
+    second: ReaperFxViolet_174
+  - first:
+      213: 535900793637922225
+    second: ReaperFxViolet_175
+  - first:
+      213: 8401161413548240184
+    second: ReaperFxViolet_176
+  - first:
+      213: -711122522912884682
+    second: ReaperFxViolet_177
+  - first:
+      213: 7023074715748860142
+    second: ReaperFxViolet_178
+  - first:
+      213: -5883406117398306985
+    second: ReaperFxViolet_179
+  - first:
+      213: -8643936099225931446
+    second: ReaperFxViolet_180
+  - first:
+      213: -594880716749516341
+    second: ReaperFxViolet_181
+  - first:
+      213: -1348068765308676575
+    second: ReaperFxViolet_182
+  - first:
+      213: 63985781617721256
+    second: ReaperFxViolet_183
+  - first:
+      213: 6267109314649715705
+    second: ReaperFxViolet_184
+  - first:
+      213: -1568889100585136331
+    second: ReaperFxViolet_185
+  - first:
+      213: -8657195283749530361
+    second: ReaperFxViolet_186
+  - first:
+      213: 3992246067953726427
+    second: ReaperFxViolet_187
+  - first:
+      213: -7005137467243394182
+    second: ReaperFxViolet_188
+  - first:
+      213: 6098735975978051228
+    second: ReaperFxViolet_189
+  - first:
+      213: 7633122012131167350
+    second: ReaperFxViolet_190
+  - first:
+      213: 8023138207802510703
+    second: ReaperFxViolet_191
+  - first:
+      213: 8911099063285794939
+    second: ReaperFxViolet_192
+  - first:
+      213: 9163733028677018457
+    second: ReaperFxViolet_193
+  - first:
+      213: 7991960565945453885
+    second: ReaperFxViolet_194
+  - first:
+      213: -2440259594794008595
+    second: ReaperFxViolet_195
+  - first:
+      213: -1075326386350413498
+    second: ReaperFxViolet_196
+  - first:
+      213: 937895960982653081
+    second: ReaperFxViolet_197
+  - first:
+      213: -8817258137693503484
+    second: ReaperFxViolet_198
+  - first:
+      213: 3441297218484428591
+    second: ReaperFxViolet_199
+  - first:
+      213: -1553571671370023164
+    second: ReaperFxViolet_200
+  - first:
+      213: -6867987836606297273
+    second: ReaperFxViolet_201
+  - first:
+      213: 754244878818636532
+    second: ReaperFxViolet_202
+  - first:
+      213: 730798673264916944
+    second: ReaperFxViolet_203
+  - first:
+      213: 3058394663320390991
+    second: ReaperFxViolet_204
+  - first:
+      213: 8215036783301727617
+    second: ReaperFxViolet_205
+  - first:
+      213: 2071109329146027555
+    second: ReaperFxViolet_206
+  - first:
+      213: -4206396831420783744
+    second: ReaperFxViolet_207
+  - first:
+      213: 3489868134866931700
+    second: ReaperFxViolet_208
+  - first:
+      213: -5813076984830197021
+    second: ReaperFxViolet_209
+  - first:
+      213: -1068906404789210836
+    second: ReaperFxViolet_210
+  - first:
+      213: -1210972676829547279
+    second: ReaperFxViolet_211
+  - first:
+      213: -8434729043193412907
+    second: ReaperFxViolet_212
+  - first:
+      213: -3402993104252543232
+    second: ReaperFxViolet_213
+  - first:
+      213: 3587394221761565185
+    second: ReaperFxViolet_214
+  - first:
+      213: 1722960208065832494
+    second: ReaperFxViolet_215
+  - first:
+      213: 957809244878782573
+    second: ReaperFxViolet_216
+  - first:
+      213: 6134318233049774219
+    second: ReaperFxViolet_217
+  - first:
+      213: 435896049020654442
+    second: ReaperFxViolet_218
+  - first:
+      213: 3299990785247487360
+    second: ReaperFxViolet_219
+  - first:
+      213: -8066089828632873588
+    second: ReaperFxViolet_220
+  - first:
+      213: 7606346721742121394
+    second: ReaperFxViolet_221
+  - first:
+      213: -5446697046922779174
+    second: ReaperFxViolet_222
+  - first:
+      213: -1628358401633806607
+    second: ReaperFxViolet_223
+  - first:
+      213: -5844747289412358684
+    second: ReaperFxViolet_224
+  - first:
+      213: -2596881754028932627
+    second: ReaperFxViolet_225
+  - first:
+      213: 5952137977271413700
+    second: ReaperFxViolet_226
+  - first:
+      213: 785262144198982191
+    second: ReaperFxViolet_227
+  - first:
+      213: -11034977012332118
+    second: ReaperFxViolet_228
+  - first:
+      213: -363800751806800084
+    second: ReaperFxViolet_229
+  - first:
+      213: -8877785226951241326
+    second: ReaperFxViolet_230
+  - first:
+      213: -1290596384033104466
+    second: ReaperFxViolet_231
+  - first:
+      213: 3405168001479069035
+    second: ReaperFxViolet_232
+  - first:
+      213: -4390336882812676029
+    second: ReaperFxViolet_233
+  - first:
+      213: 3414380992623482664
+    second: ReaperFxViolet_234
+  - first:
+      213: -797043629504109686
+    second: ReaperFxViolet_235
+  - first:
+      213: 4537438470555448700
+    second: ReaperFxViolet_236
+  - first:
+      213: -5151479024612800826
+    second: ReaperFxViolet_237
+  - first:
+      213: -9086483915295367984
+    second: ReaperFxViolet_238
+  - first:
+      213: 1596477870575358470
+    second: ReaperFxViolet_239
+  - first:
+      213: -5198782765331075266
+    second: ReaperFxViolet_240
+  - first:
+      213: -8261480569138377882
+    second: ReaperFxViolet_241
+  - first:
+      213: 1406391882730742399
+    second: ReaperFxViolet_242
+  - first:
+      213: -1063926252212381533
+    second: ReaperFxViolet_243
+  - first:
+      213: 2925049277579917027
+    second: ReaperFxViolet_244
+  - first:
+      213: -7912598007263961435
+    second: ReaperFxViolet_245
+  - first:
+      213: -1802030839895734810
+    second: ReaperFxViolet_246
+  - first:
+      213: -5217646619381167219
+    second: ReaperFxViolet_247
+  - first:
+      213: -4752583105160120278
+    second: ReaperFxViolet_248
+  - first:
+      213: 7341179803690577042
+    second: ReaperFxViolet_249
+  - first:
+      213: -1673376145008498636
+    second: ReaperFxViolet_250
+  - first:
+      213: -1856778932513084853
+    second: ReaperFxViolet_251
+  - first:
+      213: 1337880970001138637
+    second: ReaperFxViolet_252
+  - first:
+      213: -4289295101991716200
+    second: ReaperFxViolet_253
+  - first:
+      213: -7682738546715448348
+    second: ReaperFxViolet_254
+  - first:
+      213: -5552455628115272098
+    second: ReaperFxViolet_255
+  - first:
+      213: 612268714097932317
+    second: ReaperFxViolet_256
+  - first:
+      213: 3630932221456481628
+    second: ReaperFxViolet_257
+  - first:
+      213: -9137844237680843743
+    second: ReaperFxViolet_258
+  - first:
+      213: 736813980572339812
+    second: ReaperFxViolet_259
+  - first:
+      213: -7321110502934710541
+    second: ReaperFxViolet_260
+  - first:
+      213: -7437759670218115387
+    second: ReaperFxViolet_261
+  - first:
+      213: -2256095553496397620
+    second: ReaperFxViolet_262
+  - first:
+      213: -5834093721881925548
+    second: ReaperFxViolet_263
+  - first:
+      213: -6838797398395001642
+    second: ReaperFxViolet_264
+  - first:
+      213: -811564086786050767
+    second: ReaperFxViolet_265
+  - first:
+      213: -4139150367522965592
+    second: ReaperFxViolet_266
+  - first:
+      213: 3573478566083338562
+    second: ReaperFxViolet_267
+  - first:
+      213: 6554753964305264348
+    second: ReaperFxViolet_268
+  - first:
+      213: 204999563607674788
+    second: ReaperFxViolet_269
+  - first:
+      213: 7432947483847990144
+    second: ReaperFxViolet_270
+  - first:
+      213: 2073799274664948384
+    second: ReaperFxViolet_271
+  - first:
+      213: -7824681258217047179
+    second: ReaperFxViolet_272
+  - first:
+      213: 2105968578153473107
+    second: ReaperFxViolet_273
+  - first:
+      213: -7630404243344067348
+    second: ReaperFxViolet_274
+  - first:
+      213: -4748122089901976515
+    second: ReaperFxViolet_275
+  - first:
+      213: 1146895138553822728
+    second: ReaperFxViolet_276
+  - first:
+      213: -931317997326358891
+    second: ReaperFxViolet_277
+  - first:
+      213: 1256674222022422804
+    second: ReaperFxViolet_278
+  - first:
+      213: -6107746858445618647
+    second: ReaperFxViolet_279
+  - first:
+      213: 209289514415427787
+    second: ReaperFxViolet_280
+  - first:
+      213: -5574026567222178570
+    second: ReaperFxViolet_281
+  - first:
+      213: -4357383244051330799
+    second: ReaperFxViolet_282
+  - first:
+      213: -125156599352609329
+    second: ReaperFxViolet_283
+  - first:
+      213: 934142526392917162
+    second: ReaperFxViolet_284
+  - first:
+      213: 9191463685253091990
+    second: ReaperFxViolet_285
+  - first:
+      213: 3231641378344717129
+    second: ReaperFxViolet_286
+  - first:
+      213: -6123466845164123973
+    second: ReaperFxViolet_287
+  - first:
+      213: -8403055972023433144
+    second: ReaperFxViolet_288
+  - first:
+      213: -3784303781776412092
+    second: ReaperFxViolet_289
+  - first:
+      213: -512531109348883123
+    second: ReaperFxViolet_290
+  - first:
+      213: 4616801077592029675
+    second: ReaperFxViolet_291
+  - first:
+      213: -6447704580186875687
+    second: ReaperFxViolet_292
+  - first:
+      213: -7099253693227125807
+    second: ReaperFxViolet_293
+  - first:
+      213: -6417650696389049291
+    second: ReaperFxViolet_294
+  - first:
+      213: -1906712504182719271
+    second: ReaperFxViolet_295
+  - first:
+      213: -6695820996192754069
+    second: ReaperFxViolet_296
+  - first:
+      213: 5919876213161442853
+    second: ReaperFxViolet_297
+  - first:
+      213: -3245973542745434284
+    second: ReaperFxViolet_298
+  - first:
+      213: -3461157335999386723
+    second: ReaperFxViolet_299
+  - first:
+      213: 6368445336879188864
+    second: ReaperFxViolet_300
+  - first:
+      213: -1396560781931079613
+    second: ReaperFxViolet_301
+  - first:
+      213: -8318355492353927706
+    second: ReaperFxViolet_302
+  - first:
+      213: 2874965191157256927
+    second: ReaperFxViolet_303
+  - first:
+      213: -793563337375169653
+    second: ReaperFxViolet_304
+  - first:
+      213: -1934872952257533750
+    second: ReaperFxViolet_305
+  - first:
+      213: -6821484672808054500
+    second: ReaperFxViolet_306
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ReaperFxViolet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8e76e3b3da98480800000000000000
+      internalID: -8896389118932031283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a1270438dcfd820800000000000000
+      internalID: 2945298644929223172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22d480589eca9c20800000000000000
+      internalID: 3214108437663502892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9bfeadbe189f950800000000000000
+      internalID: 6483355988566981040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2703065dd6e421850800000000000000
+      internalID: 6346221058556702834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7989242ac7c033040800000000000000
+      internalID: 4626054971677382807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd7a3e25fc19ba00800000000000000
+      internalID: 772680650438901200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f91d11d08917230800000000000000
+      internalID: 3634853556165648221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97121f2472e48190800000000000000
+      internalID: -7960989252650395748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3ea35f8837998f0800000000000000
+      internalID: -533268048799669271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f01d379520679c0800000000000000
+      internalID: -3929951041615753420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e168ba8136a4b410800000000000000
+      internalID: 1492000108277424613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a165c59838b95c60800000000000000
+      internalID: 7807473982193885602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7202825b586e880800000000000000
+      internalID: -8582025026799130651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6167f794db38be0800000000000000
+      internalID: -1476128129478682920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_15
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4301f4cf322c5ee60800000000000000
+      internalID: 7991006573651497012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656adcf9524b7ce30800000000000000
+      internalID: 4523782424404797014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_17
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5331e00c09acf3020800000000000000
+      internalID: 2323798655792714549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d41d156ee7608d0800000000000000
+      internalID: -2880475383976604258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac440e4a7fc493d0800000000000000
+      internalID: -3200705310951715670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aaabb12e354c69a0800000000000000
+      internalID: -6238535250658743646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444eb890cde3c49b0800000000000000
+      internalID: -5094627963688983484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93255e5a2b84cdb90800000000000000
+      internalID: -7215812570829729223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfa9dba84fab94e0800000000000000
+      internalID: -1973791285016154146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fad6c4c4889c11b60800000000000000
+      internalID: 7715169223895182767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b02ccb1d3e9498a0800000000000000
+      internalID: -6299235993487925072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fdc21087f388cf0800000000000000
+      internalID: -249879994670719156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8fbed3743a3b420800000000000000
+      internalID: 2644636932573493482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b771af80872a7fd10800000000000000
+      internalID: 2159373182777825147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ee84d595cd3ca40800000000000000
+      internalID: 5387391855640505892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a373489fdb24a710800000000000000
+      internalID: 1703534798385148841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2804982dc7b64c590800000000000000
+      internalID: -7654875282770673534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d72fd5c450b24d0800000000000000
+      internalID: -3158424888118444792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_33
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a817c92cc9d5070800000000000000
+      internalID: 8096800064744294922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcbd7fe9467d2d70800000000000000
+      internalID: 9019995688615656688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_35
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddc637235e5bae00800000000000000
+      internalID: 1057042248781712857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_36
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae90205d9e268cdf0800000000000000
+      internalID: -159769030331069974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_37
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfed4d5aa64a45d0800000000000000
+      internalID: -3077569697830539322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_38
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7289058431c899480800000000000000
+      internalID: -8891921974820825049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_39
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1766dbf6d76f347e0800000000000000
+      internalID: -1782310008902556047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20959373672328180800000000000000
+      internalID: -9114667212530427646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_41
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408cddd8f976169f0800000000000000
+      internalID: -476986150546978812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_42
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa35fac9204f507d0800000000000000
+      internalID: -2952685688615644241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_43
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ef6b429202f4e10800000000000000
+      internalID: 2183999705379700308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_44
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408947a5c03496d10800000000000000
+      internalID: 2119298819990788100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_45
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f076d63326b2450800000000000000
+      internalID: 6065049296202829595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0efebf90004f830800000000000000
+      internalID: 4103905203322872007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_47
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5964d577e4c6540800000000000000
+      internalID: 5002459560674760121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_48
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e7ed166c2731b30800000000000000
+      internalID: 4256872269166313062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_49
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcb36d762d9a5ce0800000000000000
+      internalID: -1415646344216593198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ca29ac4baf9ad80800000000000000
+      internalID: -8238778388897944558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad26b2d1f4ea30e0800000000000000
+      internalID: -2289265733291070046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_52
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027c9c70a05c6ca30800000000000000
+      internalID: 4235289146459539232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_53
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bce4f9ce13c5a0d0800000000000000
+      internalID: -3412106605658575691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_54
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4d4c640766228d0800000000000000
+      internalID: -2872620979899280196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_55
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a53ca5737e893a0800000000000000
+      internalID: -6658317824135308769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_56
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5313c98f4718fd4f0800000000000000
+      internalID: -801779869261483723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_57
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedd01d271bce5ce0800000000000000
+      internalID: -1414469932546990610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_58
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeaedacf7716f8b0800000000000000
+      internalID: -5118878088828113247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_59
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8910f882cfe55320800000000000000
+      internalID: 2546204783148013963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea85cc2b45759ab0800000000000000
+      internalID: -5001962845390927129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_61
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5652b93bf5a92cf50800000000000000
+      internalID: 6900247314910881125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_62
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7be82c24f46cbe0800000000000000
+      internalID: -1457390281257207825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_63
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48103437cd4118b0800000000000000
+      internalID: -5183276178157332405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_64
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a3c8a62fe9db950800000000000000
+      internalID: 6466499403980749321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_65
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9030d0f9c468c4040800000000000000
+      internalID: 4633225780301464329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_66
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf48bb4d92ed22f0800000000000000
+      internalID: -995890777370898496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_67
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7761cb77db61b83d0800000000000000
+      internalID: -3203441706930530697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_68
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc721b0217a367720800000000000000
+      internalID: 2843524472285243341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_69
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a1cb1ddea01aa40800000000000000
+      internalID: 5377591446599375514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deab5cac32fcf930800000000000000
+      internalID: 4178480896696626896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_71
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf377db840f7a0af0800000000000000
+      internalID: -429391156957711364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_72
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b16cd4fceec06290800000000000000
+      internalID: -7899086229292162640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_73
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331f0b2806451a2d0800000000000000
+      internalID: -3269239081008041677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_74
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4567cebf1e014ffe0800000000000000
+      internalID: -1156280641547110828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_75
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbed9640ab424a40800000000000000
+      internalID: 5350922459021175747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_76
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cfc5af18b3bb250800000000000000
+      internalID: 5961423961192201230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_77
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42aa22debf560cb0800000000000000
+      internalID: -4898122271544401330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_78
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a553153d5c2a9e0800000000000000
+      internalID: -1611508205253993870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_79
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b0b5a5e353ddcc0800000000000000
+      internalID: -3684730378199037085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f751fc43720c7ac0800000000000000
+      internalID: -3856204486700607495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_81
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b122c5f145def62f0800000000000000
+      internalID: -977301648556940773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_82
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1e8f749228ebb60800000000000000
+      internalID: 7763785921446076862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_83
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04d1103f65382a50800000000000000
+      internalID: 6496501214146057229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_84
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ed738449d065770800000000000000
+      internalID: 8599075469028482607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_85
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d021418e79879c0800000000000000
+      internalID: -3929223651855823467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_86
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b26ccf4b7b40e40800000000000000
+      internalID: 5621820222828063558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_87
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b6e29ab66767100800000000000000
+      internalID: 105401846061755237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_88
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfd287669b8632b0800000000000000
+      internalID: -5605139208118018111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_89
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94a9caeaccb144c0800000000000000
+      internalID: -4304952189080984418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c56bd56c7f117bd0800000000000000
+      internalID: -2634289687889746488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_91
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980f41ab0f1636d50800000000000000
+      internalID: 6729329954763632777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_92
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9790adcecfece30800000000000000
+      internalID: 4525832769754462690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_93
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605453762f831b590800000000000000
+      internalID: -7660278877415717626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_94
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c784bcab073f21e0800000000000000
+      internalID: -2220495567988684856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_95
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e6b04a257e9a630800000000000000
+      internalID: 3938933691237756426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_96
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e59951cd7dd78ed0800000000000000
+      internalID: -2411715543249087007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_97
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c453299fd67f22b0800000000000000
+      internalID: -5607132308333964092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_98
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d8a98a2b39ab7a0800000000000000
+      internalID: -6360609128165241553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_99
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12fc0b4be31a9640800000000000000
+      internalID: 5087400630365778458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5db3fe11f6e17ac0800000000000000
+      internalID: -3859049482399007393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_101
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d006f1502d266d0800000000000000
+      internalID: -2998603482432271094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_102
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88bb25aec4688300800000000000000
+      internalID: 254564217643579534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_103
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54185e9b65d02b130800000000000000
+      internalID: 3580939319850139973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4076a8048e5ee5790800000000000000
+      internalID: -7539335940493646076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_105
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bece4fc4ab3fa24b0800000000000000
+      internalID: -5464287216380089109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_106
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd068c1ca06e1dd20800000000000000
+      internalID: 3301672935714480349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_107
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07637d3ea62682c00800000000000000
+      internalID: 876058338752149104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_108
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fc218f7b319c910800000000000000
+      internalID: 1858038002128965523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_109
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637be09c54a8c02a0800000000000000
+      internalID: -6769884107514136778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da26a8fbb2ca6d870800000000000000
+      internalID: 8707336233464521389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_111
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d858d746f729dc00800000000000000
+      internalID: 925815137122146515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_112
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff864cb7555bb66e0800000000000000
+      internalID: -1843180243724769025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_113
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2edd6b9213e57e0800000000000000
+      internalID: -1774927147905981780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_114
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740a208dd872ec3f0800000000000000
+      internalID: -878721387122745273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_115
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0dd31f0dc5d4a50800000000000000
+      internalID: 6506959089090547944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_116
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8eecb4689fa3ca40800000000000000
+      internalID: 5387342648325238413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_117
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d9c90261c104740800000000000000
+      internalID: 5134134456564358536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_118
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1ca40cec469bc80800000000000000
+      internalID: -8306497198556003874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_119
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca2b0dbc7258e8a0800000000000000
+      internalID: -6275675385039738175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028fa4ca94ec4ca70800000000000000
+      internalID: 8846422383881025568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_121
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33acfc526fe74c380800000000000000
+      internalID: -8951890563644274125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_122
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f1c1f1e34627cc0800000000000000
+      internalID: -3714796524654551222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_123
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2ecf51ced1077b0800000000000000
+      internalID: -5228646267558763851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_124
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d984c419d7237f00800000000000000
+      internalID: 1113277346200455635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_125
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bf14923d945d190800000000000000
+      internalID: -7938357596891514009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_126
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e35414dc25056d0800000000000000
+      internalID: -3003809909939290538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_127
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd516558a9b4daf60800000000000000
+      internalID: 8047171236215002591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_128
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f84a45e826813a00800000000000000
+      internalID: 734515724441766134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_129
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18dda762566c8ea30800000000000000
+      internalID: 4244860786536275329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b61c9f16defb8ed0800000000000000
+      internalID: -2410552979919989067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_131
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66df5e097556dfa90800000000000000
+      internalID: -7278549995993301658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_132
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d1c1d87045f8120800000000000000
+      internalID: 2418243916330179957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_133
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044464a9db26ee0f0800000000000000
+      internalID: -1085821893673073600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_134
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b70215dd8264c3d0800000000000000
+      internalID: -3187314274966829134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_135
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652fb0c3f026d8f90800000000000000
+      internalID: -6949790832391359914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_136
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25da5c7164d7b7130800000000000000
+      internalID: 3565581269993893202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_137
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0232fe7caa4f5fb90800000000000000
+      internalID: -7208586614200655072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_138
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d79eddd9192f330800000000000000
+      internalID: 3743214347517263221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_139
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cda882927948700800000000000000
+      internalID: 541724058220944458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5971d75fb6fc7c660800000000000000
+      internalID: 7406116174821136277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_141
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ead350a4fb57640800000000000000
+      internalID: 5077174479566515820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_142
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bef1ac8bc19a960800000000000000
+      internalID: 7613648225037183791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_143
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e7f9b66018d9140800000000000000
+      internalID: 4728077048384290406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_144
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34af9f61d3df33de0800000000000000
+      internalID: -1354460624088073661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_145
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cff50534c261d80800000000000000
+      internalID: -8280382197251179428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_146
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374c53162cbbd5560800000000000000
+      internalID: 7304200614193775731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_147
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d0e63143e1aa270800000000000000
+      internalID: 8262449675377708419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_148
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a426b204b8327f30800000000000000
+      internalID: 4571778917525234857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_149
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3fac3e986a07f40800000000000000
+      internalID: 5724258237550359466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_150
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccd871efd4b78fd0800000000000000
+      internalID: -2339702607742182207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_151
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c30d6f6fa402e90800000000000000
+      internalID: -7052554591898944478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_152
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0c6b9e4433a9b90800000000000000
+      internalID: -7234413480345419563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_153
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41ebefde6b8cd9d0800000000000000
+      internalID: -2748168364283403957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_154
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6be3ef20421c4f50800000000000000
+      internalID: 6866883598723836782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_155
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca15a22bd7e29d9e0800000000000000
+      internalID: -1596193475531222612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_156
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11aa8deef0b10a860800000000000000
+      internalID: 7539055531463846417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_157
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a057956dbaa91e40800000000000000
+      internalID: 5627716939806101668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_158
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240dc9ff77c647870800000000000000
+      internalID: 8679681644495163458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_159
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3d34df723ce53d0800000000000000
+      internalID: -3215918507375733836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40f644e02154b290800000000000000
+      internalID: -7875580646653497267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_161
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836e5c91c03f4e6a0800000000000000
+      internalID: -6420739935425927624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_162
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbec166e4c84451f0800000000000000
+      internalID: -1057140002009264453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_163
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f033209bcdd9240800000000000000
+      internalID: 4800235465010777886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_164
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14f7c757dda51740800000000000000
+      internalID: 5122191291606103071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_165
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9567c6e3e6b8f8e50800000000000000
+      internalID: 6813818066844808793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_166
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98244edc18d093d0800000000000000
+      internalID: -3201821716560729956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_167
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf78a3ed4f22dfb0800000000000000
+      internalID: -4624581855777620004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_168
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e1876caeac12250800000000000000
+      internalID: 5918234495042461197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_169
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d219001ea47400a30800000000000000
+      internalID: 4179418841127883053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_170
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a90ba0b8a819540800000000000000
+      internalID: 5012940190024505924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_171
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e68286076d767d10800000000000000
+      internalID: 2123022155796088545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_172
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8444305b6d86edc50800000000000000
+      internalID: 6691901367688315976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_173
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d322e305c454728b0800000000000000
+      internalID: -5177093052573015491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_174
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4714a645ef4f5f0800000000000000
+      internalID: -723674001586424619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_175
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b563a7bee6ef6700800000000000000
+      internalID: 535900793637922225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_176
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83de24b5bcbe69470800000000000000
+      internalID: 8401161413548240184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_177
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6387ff545d59126f0800000000000000
+      internalID: -711122522912884682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_178
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee00d3f7e39f67160800000000000000
+      internalID: 7023074715748860142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxViolet_179
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f1d1fce41f95ea0800000000000000
+      internalID: -5883406117398306985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1b2b4a2178bcbf34292f8eca2a20b1b1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ReaperFxViolet_0: -8896389118932031283
+      ReaperFxViolet_1: 2945298644929223172
+      ReaperFxViolet_10: -3929951041615753420
+      ReaperFxViolet_100: -3859049482399007393
+      ReaperFxViolet_101: -2998603482432271094
+      ReaperFxViolet_102: 254564217643579534
+      ReaperFxViolet_103: 3580939319850139973
+      ReaperFxViolet_104: -7539335940493646076
+      ReaperFxViolet_105: -5464287216380089109
+      ReaperFxViolet_106: 3301672935714480349
+      ReaperFxViolet_107: 876058338752149104
+      ReaperFxViolet_108: 1858038002128965523
+      ReaperFxViolet_109: -6769884107514136778
+      ReaperFxViolet_11: 1492000108277424613
+      ReaperFxViolet_110: 8707336233464521389
+      ReaperFxViolet_111: 925815137122146515
+      ReaperFxViolet_112: -1843180243724769025
+      ReaperFxViolet_113: -1774927147905981780
+      ReaperFxViolet_114: -878721387122745273
+      ReaperFxViolet_115: 6506959089090547944
+      ReaperFxViolet_116: 5387342648325238413
+      ReaperFxViolet_117: 5134134456564358536
+      ReaperFxViolet_118: -8306497198556003874
+      ReaperFxViolet_119: -6275675385039738175
+      ReaperFxViolet_12: 7807473982193885602
+      ReaperFxViolet_120: 8846422383881025568
+      ReaperFxViolet_121: -8951890563644274125
+      ReaperFxViolet_122: -3714796524654551222
+      ReaperFxViolet_123: -5228646267558763851
+      ReaperFxViolet_124: 1113277346200455635
+      ReaperFxViolet_125: -7938357596891514009
+      ReaperFxViolet_126: -3003809909939290538
+      ReaperFxViolet_127: 8047171236215002591
+      ReaperFxViolet_128: 734515724441766134
+      ReaperFxViolet_129: 4244860786536275329
+      ReaperFxViolet_13: -8582025026799130651
+      ReaperFxViolet_130: -2410552979919989067
+      ReaperFxViolet_131: -7278549995993301658
+      ReaperFxViolet_132: 2418243916330179957
+      ReaperFxViolet_133: -1085821893673073600
+      ReaperFxViolet_134: -3187314274966829134
+      ReaperFxViolet_135: -6949790832391359914
+      ReaperFxViolet_136: 3565581269993893202
+      ReaperFxViolet_137: -7208586614200655072
+      ReaperFxViolet_138: 3743214347517263221
+      ReaperFxViolet_139: 541724058220944458
+      ReaperFxViolet_14: -1476128129478682920
+      ReaperFxViolet_140: 7406116174821136277
+      ReaperFxViolet_141: 5077174479566515820
+      ReaperFxViolet_142: 7613648225037183791
+      ReaperFxViolet_143: 4728077048384290406
+      ReaperFxViolet_144: -1354460624088073661
+      ReaperFxViolet_145: -8280382197251179428
+      ReaperFxViolet_146: 7304200614193775731
+      ReaperFxViolet_147: 8262449675377708419
+      ReaperFxViolet_148: 4571778917525234857
+      ReaperFxViolet_149: 5724258237550359466
+      ReaperFxViolet_15: 7991006573651497012
+      ReaperFxViolet_150: -2339702607742182207
+      ReaperFxViolet_151: -7052554591898944478
+      ReaperFxViolet_152: -7234413480345419563
+      ReaperFxViolet_153: -2748168364283403957
+      ReaperFxViolet_154: 6866883598723836782
+      ReaperFxViolet_155: -1596193475531222612
+      ReaperFxViolet_156: 7539055531463846417
+      ReaperFxViolet_157: 5627716939806101668
+      ReaperFxViolet_158: 8679681644495163458
+      ReaperFxViolet_159: -3215918507375733836
+      ReaperFxViolet_16: 4523782424404797014
+      ReaperFxViolet_160: -7875580646653497267
+      ReaperFxViolet_161: -6420739935425927624
+      ReaperFxViolet_162: -1057140002009264453
+      ReaperFxViolet_163: 4800235465010777886
+      ReaperFxViolet_164: 5122191291606103071
+      ReaperFxViolet_165: 6813818066844808793
+      ReaperFxViolet_166: -3201821716560729956
+      ReaperFxViolet_167: -4624581855777620004
+      ReaperFxViolet_168: 5918234495042461197
+      ReaperFxViolet_169: 4179418841127883053
+      ReaperFxViolet_17: 2323798655792714549
+      ReaperFxViolet_170: 5012940190024505924
+      ReaperFxViolet_171: 2123022155796088545
+      ReaperFxViolet_172: 6691901367688315976
+      ReaperFxViolet_173: -5177093052573015491
+      ReaperFxViolet_174: -723674001586424619
+      ReaperFxViolet_175: 535900793637922225
+      ReaperFxViolet_176: 8401161413548240184
+      ReaperFxViolet_177: -711122522912884682
+      ReaperFxViolet_178: 7023074715748860142
+      ReaperFxViolet_179: -5883406117398306985
+      ReaperFxViolet_18: -2880475383976604258
+      ReaperFxViolet_19: -3200705310951715670
+      ReaperFxViolet_2: 3214108437663502892
+      ReaperFxViolet_20: -6238535250658743646
+      ReaperFxViolet_21: -5094627963688983484
+      ReaperFxViolet_22: -7215812570829729223
+      ReaperFxViolet_23: -1973791285016154146
+      ReaperFxViolet_24: 7715169223895182767
+      ReaperFxViolet_25: -6299235993487925072
+      ReaperFxViolet_26: -249879994670719156
+      ReaperFxViolet_27: 2644636932573493482
+      ReaperFxViolet_28: 2159373182777825147
+      ReaperFxViolet_29: 5387391855640505892
+      ReaperFxViolet_3: 6483355988566981040
+      ReaperFxViolet_30: 1703534798385148841
+      ReaperFxViolet_31: -7654875282770673534
+      ReaperFxViolet_32: -3158424888118444792
+      ReaperFxViolet_33: 8096800064744294922
+      ReaperFxViolet_34: 9019995688615656688
+      ReaperFxViolet_35: 1057042248781712857
+      ReaperFxViolet_36: -159769030331069974
+      ReaperFxViolet_37: -3077569697830539322
+      ReaperFxViolet_38: -8891921974820825049
+      ReaperFxViolet_39: -1782310008902556047
+      ReaperFxViolet_4: 6346221058556702834
+      ReaperFxViolet_40: -9114667212530427646
+      ReaperFxViolet_41: -476986150546978812
+      ReaperFxViolet_42: -2952685688615644241
+      ReaperFxViolet_43: 2183999705379700308
+      ReaperFxViolet_44: 2119298819990788100
+      ReaperFxViolet_45: 6065049296202829595
+      ReaperFxViolet_46: 4103905203322872007
+      ReaperFxViolet_47: 5002459560674760121
+      ReaperFxViolet_48: 4256872269166313062
+      ReaperFxViolet_49: -1415646344216593198
+      ReaperFxViolet_5: 4626054971677382807
+      ReaperFxViolet_50: -8238778388897944558
+      ReaperFxViolet_51: -2289265733291070046
+      ReaperFxViolet_52: 4235289146459539232
+      ReaperFxViolet_53: -3412106605658575691
+      ReaperFxViolet_54: -2872620979899280196
+      ReaperFxViolet_55: -6658317824135308769
+      ReaperFxViolet_56: -801779869261483723
+      ReaperFxViolet_57: -1414469932546990610
+      ReaperFxViolet_58: -5118878088828113247
+      ReaperFxViolet_59: 2546204783148013963
+      ReaperFxViolet_6: 772680650438901200
+      ReaperFxViolet_60: -5001962845390927129
+      ReaperFxViolet_61: 6900247314910881125
+      ReaperFxViolet_62: -1457390281257207825
+      ReaperFxViolet_63: -5183276178157332405
+      ReaperFxViolet_64: 6466499403980749321
+      ReaperFxViolet_65: 4633225780301464329
+      ReaperFxViolet_66: -995890777370898496
+      ReaperFxViolet_67: -3203441706930530697
+      ReaperFxViolet_68: 2843524472285243341
+      ReaperFxViolet_69: 5377591446599375514
+      ReaperFxViolet_7: 3634853556165648221
+      ReaperFxViolet_70: 4178480896696626896
+      ReaperFxViolet_71: -429391156957711364
+      ReaperFxViolet_72: -7899086229292162640
+      ReaperFxViolet_73: -3269239081008041677
+      ReaperFxViolet_74: -1156280641547110828
+      ReaperFxViolet_75: 5350922459021175747
+      ReaperFxViolet_76: 5961423961192201230
+      ReaperFxViolet_77: -4898122271544401330
+      ReaperFxViolet_78: -1611508205253993870
+      ReaperFxViolet_79: -3684730378199037085
+      ReaperFxViolet_8: -7960989252650395748
+      ReaperFxViolet_80: -3856204486700607495
+      ReaperFxViolet_81: -977301648556940773
+      ReaperFxViolet_82: 7763785921446076862
+      ReaperFxViolet_83: 6496501214146057229
+      ReaperFxViolet_84: 8599075469028482607
+      ReaperFxViolet_85: -3929223651855823467
+      ReaperFxViolet_86: 5621820222828063558
+      ReaperFxViolet_87: 105401846061755237
+      ReaperFxViolet_88: -5605139208118018111
+      ReaperFxViolet_89: -4304952189080984418
+      ReaperFxViolet_9: -533268048799669271
+      ReaperFxViolet_90: -2634289687889746488
+      ReaperFxViolet_91: 6729329954763632777
+      ReaperFxViolet_92: 4525832769754462690
+      ReaperFxViolet_93: -7660278877415717626
+      ReaperFxViolet_94: -2220495567988684856
+      ReaperFxViolet_95: 3938933691237756426
+      ReaperFxViolet_96: -2411715543249087007
+      ReaperFxViolet_97: -5607132308333964092
+      ReaperFxViolet_98: -6360609128165241553
+      ReaperFxViolet_99: 5087400630365778458
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

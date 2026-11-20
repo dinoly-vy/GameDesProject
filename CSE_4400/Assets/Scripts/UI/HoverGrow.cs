@@ -5,14 +5,12 @@ using UnityEngine.UI;
 // Button hover (or keyboard selection): grows a little and fades in a glow over a fraction of a second.
 public class HoverGrow : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, ISelectHandler, IDeselectHandler
 {
-    [SerializeField] private float hoverScale = 1.08f;
-
-    // Seconds to go fully in or out
-    [SerializeField] private float duration = 0.12f;
 
     // Soft highlight behind the button
     [SerializeField] private Graphic glow;
-    [SerializeField] private float glowAlpha = 0.75f;
+
+    // Look only, fixed in code: how much bigger it gets, seconds to grow, and the glow's strength when selected
+    private const float hoverScale = 1.08f, duration = 0.12f, glowAlpha = 0.75f;
 
     private bool hovered, selected;
     private float t;

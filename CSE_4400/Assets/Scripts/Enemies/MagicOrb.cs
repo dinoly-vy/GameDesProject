@@ -31,6 +31,10 @@ public class MagicOrb : MonoBehaviour
     // Turn the sprite to point where it flies (for drawn bolts; art must point right)
     [SerializeField] private bool faceVelocity;
 
+    // 0 = a round hit area. Above 0: the hit area is this long across the flight direction (a capsule of radius
+    // `radius`), for tall shapes like the Reaper's crescent
+    [SerializeField] private float hitLength;
+
     private Vector2 velocity;
     private bool flying;
     private float age;
@@ -125,19 +129,36 @@ public class MagicOrb : MonoBehaviour
             var enemy = hit != null ? hit.GetComponentInParent<Health>() : null;
             if (enemy != null && !enemy.IsDead)
             {
-                enemy.TakeDamage(damage, transform.position);
+                if (enemy.TakeDamage(damage, transform.position) && enemy.TryGetComponent(out IPostureTarget posture))
+                    posture.TakePosture(PostureHit.Reflect);
                 Pop();
             }
             return;
         }
 
-        if (playerCollider != null && playerCollider.enabled &&
-            Vector2.Distance(playerCollider.ClosestPoint(transform.position), transform.position) <= radius)
+        if (playerCollider != null && playerCollider.enabled && TouchesPlayer())
         {
             var health = playerCollider.GetComponentInParent<Health>();
             if (health != null) health.TakeDamage(damage, transform.position);
             Pop();
         }
+    }
+
+    // Round hit area, or a capsule across the flight direction (checked as circles along its length)
+    private bool TouchesPlayer()
+    {
+        Vector2 pos = transform.position;
+        if (hitLength <= 0f || velocity == Vector2.zero)
+            return Vector2.Distance(playerCollider.ClosestPoint(pos), pos) <= radius;
+
+        Vector2 across = new Vector2(-velocity.y, velocity.x).normalized;
+        int samples = Mathf.Max(2, Mathf.CeilToInt(hitLength / radius) + 1);
+        for (int i = 0; i < samples; i++)
+        {
+            Vector2 p = pos + across * Mathf.Lerp(-hitLength * 0.5f, hitLength * 0.5f, i / (samples - 1f));
+            if (Vector2.Distance(playerCollider.ClosestPoint(p), p) <= radius) return true;
+        }
+        return false;
     }
 
     public void Pop()

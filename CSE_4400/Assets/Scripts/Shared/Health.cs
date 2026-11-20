@@ -22,6 +22,12 @@ public class Health : MonoBehaviour
     // Set by the owner to ignore all damage for a while (boss phase changes, teleporting), no blinking
     public bool Immune { get; set; }
 
+    // Dodge i-frames (the player's roll): blocks hits like the post-hit invulnerability, but no blinking
+    public bool Dodging { get; set; }
+
+    // Every hit is multiplied by this (set by the owner, e.g. while a boss's posture is broken)
+    public float DamageTakenMultiplier { get; set; } = 1f;
+
     // Fired on a hit that didn't kill: (damage, direction the hit pushes)
     public event Action<int, Vector2> Damaged;
 
@@ -55,8 +61,10 @@ public class Health : MonoBehaviour
     // ignoreInvulnerable lets scripted multi-hit attacks (the boss grab) land every hit
     public bool TakeDamage(int amount, Vector2 fromPosition, bool ignoreInvulnerable = false)
     {
-        if (IsDead || (IsInvulnerable && !ignoreInvulnerable) || Immune) return false;
+        if (IsDead || ((IsInvulnerable || Dodging) && !ignoreInvulnerable) || Immune) return false;
 
+        // A boss with a broken posture takes extra damage (1 = normal)
+        if (amount > 0 && DamageTakenMultiplier != 1f) amount = Mathf.Max(1, Mathf.RoundToInt(amount * DamageTakenMultiplier));
         Current = Mathf.Max(0, Current - amount);
 
         // Push away from whatever hit us
@@ -80,6 +88,15 @@ public class Health : MonoBehaviour
     {
         maxHealth += amount;
         if (!IsDead) Current += amount;
+    }
+
+    // Restore hit points, never past max and never for the dead; returns how many it really gave back
+    public int Heal(int amount)
+    {
+        if (IsDead || amount <= 0) return 0;
+        int before = Current;
+        Current = Mathf.Min(maxHealth, Current + amount);
+        return Current - before;
     }
 
     // Back to full health, visible, no invulnerability

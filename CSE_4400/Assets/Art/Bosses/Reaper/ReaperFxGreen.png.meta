@@ -1,0 +1,5191 @@
+fileFormatVersion: 2
+guid: b6fe4811776979c4c8f186d9d268ab87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6834168568462558140
+    second: ReaperFxGreen_0
+  - first:
+      213: -6374672984115931073
+    second: ReaperFxGreen_1
+  - first:
+      213: 7074633709622000893
+    second: ReaperFxGreen_2
+  - first:
+      213: -832354032729733040
+    second: ReaperFxGreen_3
+  - first:
+      213: 4035544791736861651
+    second: ReaperFxGreen_4
+  - first:
+      213: 2088998432976611176
+    second: ReaperFxGreen_5
+  - first:
+      213: -4293330933811959060
+    second: ReaperFxGreen_6
+  - first:
+      213: 2143383653896361331
+    second: ReaperFxGreen_7
+  - first:
+      213: -5024798710696910155
+    second: ReaperFxGreen_8
+  - first:
+      213: -3101030099705197965
+    second: ReaperFxGreen_9
+  - first:
+      213: 2387708755496666234
+    second: ReaperFxGreen_10
+  - first:
+      213: -1104158591768934806
+    second: ReaperFxGreen_11
+  - first:
+      213: -7439805385612225491
+    second: ReaperFxGreen_12
+  - first:
+      213: -6040594957272749419
+    second: ReaperFxGreen_13
+  - first:
+      213: -2670440620153256776
+    second: ReaperFxGreen_14
+  - first:
+      213: -5612263178564478793
+    second: ReaperFxGreen_15
+  - first:
+      213: 2372948185629038604
+    second: ReaperFxGreen_16
+  - first:
+      213: -6254915236404024316
+    second: ReaperFxGreen_17
+  - first:
+      213: 3840893447574830482
+    second: ReaperFxGreen_18
+  - first:
+      213: 8556883070855198094
+    second: ReaperFxGreen_19
+  - first:
+      213: -8757546543817751357
+    second: ReaperFxGreen_20
+  - first:
+      213: 7133073097455945469
+    second: ReaperFxGreen_21
+  - first:
+      213: 1244838482686840407
+    second: ReaperFxGreen_22
+  - first:
+      213: -7484581902968590944
+    second: ReaperFxGreen_23
+  - first:
+      213: 529713017345578456
+    second: ReaperFxGreen_24
+  - first:
+      213: 370122824051293395
+    second: ReaperFxGreen_25
+  - first:
+      213: -7201217017168572598
+    second: ReaperFxGreen_26
+  - first:
+      213: -444563607792690910
+    second: ReaperFxGreen_27
+  - first:
+      213: 6835134720607290433
+    second: ReaperFxGreen_28
+  - first:
+      213: -4173426499698122870
+    second: ReaperFxGreen_29
+  - first:
+      213: 444334069192282474
+    second: ReaperFxGreen_30
+  - first:
+      213: 2448939886882446839
+    second: ReaperFxGreen_31
+  - first:
+      213: 6489345536266864552
+    second: ReaperFxGreen_32
+  - first:
+      213: 6425420581783466568
+    second: ReaperFxGreen_33
+  - first:
+      213: 184996472915281238
+    second: ReaperFxGreen_34
+  - first:
+      213: 8638749413994057392
+    second: ReaperFxGreen_35
+  - first:
+      213: 1657088048439853902
+    second: ReaperFxGreen_36
+  - first:
+      213: -7286511012358093813
+    second: ReaperFxGreen_37
+  - first:
+      213: -2365608347154735222
+    second: ReaperFxGreen_38
+  - first:
+      213: -3120791612418595870
+    second: ReaperFxGreen_39
+  - first:
+      213: -4234105342300949340
+    second: ReaperFxGreen_40
+  - first:
+      213: -1463727123716537828
+    second: ReaperFxGreen_41
+  - first:
+      213: 1833447313541862356
+    second: ReaperFxGreen_42
+  - first:
+      213: 8239811883133575858
+    second: ReaperFxGreen_43
+  - first:
+      213: -7820068642009372821
+    second: ReaperFxGreen_44
+  - first:
+      213: -2169400515847464791
+    second: ReaperFxGreen_45
+  - first:
+      213: -2094743918120095818
+    second: ReaperFxGreen_46
+  - first:
+      213: -6742068731669898116
+    second: ReaperFxGreen_47
+  - first:
+      213: 7263269939119399446
+    second: ReaperFxGreen_48
+  - first:
+      213: -6126641850724568869
+    second: ReaperFxGreen_49
+  - first:
+      213: 6765011744041599145
+    second: ReaperFxGreen_50
+  - first:
+      213: 8209670456072963109
+    second: ReaperFxGreen_51
+  - first:
+      213: 5728001855868423981
+    second: ReaperFxGreen_52
+  - first:
+      213: -1020090417004307638
+    second: ReaperFxGreen_53
+  - first:
+      213: 3740413697164946685
+    second: ReaperFxGreen_54
+  - first:
+      213: 756612234645017110
+    second: ReaperFxGreen_55
+  - first:
+      213: 3339562600861712786
+    second: ReaperFxGreen_56
+  - first:
+      213: 3855289656469619279
+    second: ReaperFxGreen_57
+  - first:
+      213: -8811578725942945459
+    second: ReaperFxGreen_58
+  - first:
+      213: 764436347976522779
+    second: ReaperFxGreen_59
+  - first:
+      213: -1954034344485184993
+    second: ReaperFxGreen_60
+  - first:
+      213: -3571008954828568667
+    second: ReaperFxGreen_61
+  - first:
+      213: -3970470834518600428
+    second: ReaperFxGreen_62
+  - first:
+      213: 8827628086868416426
+    second: ReaperFxGreen_63
+  - first:
+      213: -4828172582796812381
+    second: ReaperFxGreen_64
+  - first:
+      213: -6657744349753195663
+    second: ReaperFxGreen_65
+  - first:
+      213: -8552262545904242693
+    second: ReaperFxGreen_66
+  - first:
+      213: 4348573232124011454
+    second: ReaperFxGreen_67
+  - first:
+      213: -3030915167690179752
+    second: ReaperFxGreen_68
+  - first:
+      213: 2842023942243831846
+    second: ReaperFxGreen_69
+  - first:
+      213: 5989815096524124087
+    second: ReaperFxGreen_70
+  - first:
+      213: -4412844254357180571
+    second: ReaperFxGreen_71
+  - first:
+      213: -7609859624154372640
+    second: ReaperFxGreen_72
+  - first:
+      213: 5108265770926535384
+    second: ReaperFxGreen_73
+  - first:
+      213: 7714530908127347817
+    second: ReaperFxGreen_74
+  - first:
+      213: 2937974011483672380
+    second: ReaperFxGreen_75
+  - first:
+      213: -3059564044085557688
+    second: ReaperFxGreen_76
+  - first:
+      213: 5319525862689868457
+    second: ReaperFxGreen_77
+  - first:
+      213: 8912873360657963148
+    second: ReaperFxGreen_78
+  - first:
+      213: -4240932990570462874
+    second: ReaperFxGreen_79
+  - first:
+      213: -7821244482703524922
+    second: ReaperFxGreen_80
+  - first:
+      213: -4823476680620069583
+    second: ReaperFxGreen_81
+  - first:
+      213: 821494818986542403
+    second: ReaperFxGreen_82
+  - first:
+      213: 5227218978064536492
+    second: ReaperFxGreen_83
+  - first:
+      213: -488781348317898958
+    second: ReaperFxGreen_84
+  - first:
+      213: 7124309653820579119
+    second: ReaperFxGreen_85
+  - first:
+      213: 7731510727569158599
+    second: ReaperFxGreen_86
+  - first:
+      213: 5728853576747683508
+    second: ReaperFxGreen_87
+  - first:
+      213: -7429948661324046004
+    second: ReaperFxGreen_88
+  - first:
+      213: -7940684033453670595
+    second: ReaperFxGreen_89
+  - first:
+      213: 1384183063356410542
+    second: ReaperFxGreen_90
+  - first:
+      213: -8246556519238036614
+    second: ReaperFxGreen_91
+  - first:
+      213: -2092952135558800766
+    second: ReaperFxGreen_92
+  - first:
+      213: -7729512509781542816
+    second: ReaperFxGreen_93
+  - first:
+      213: -3070802406450007591
+    second: ReaperFxGreen_94
+  - first:
+      213: 2861063598404260902
+    second: ReaperFxGreen_95
+  - first:
+      213: -1664426234315645626
+    second: ReaperFxGreen_96
+  - first:
+      213: -6767446508007012243
+    second: ReaperFxGreen_97
+  - first:
+      213: -7833299594980744971
+    second: ReaperFxGreen_98
+  - first:
+      213: -1866709459100003673
+    second: ReaperFxGreen_99
+  - first:
+      213: 690842867933304838
+    second: ReaperFxGreen_100
+  - first:
+      213: 7842456119221443237
+    second: ReaperFxGreen_101
+  - first:
+      213: 5917153623494235472
+    second: ReaperFxGreen_102
+  - first:
+      213: -3710757558886976838
+    second: ReaperFxGreen_103
+  - first:
+      213: -142870793998895784
+    second: ReaperFxGreen_104
+  - first:
+      213: 9083169362090662860
+    second: ReaperFxGreen_105
+  - first:
+      213: 11281297350598250
+    second: ReaperFxGreen_106
+  - first:
+      213: 7660924891396411978
+    second: ReaperFxGreen_107
+  - first:
+      213: 587215102105076524
+    second: ReaperFxGreen_108
+  - first:
+      213: -8506592267830267757
+    second: ReaperFxGreen_109
+  - first:
+      213: -6908815747253700446
+    second: ReaperFxGreen_110
+  - first:
+      213: 4245631905688334086
+    second: ReaperFxGreen_111
+  - first:
+      213: -7265235045875866109
+    second: ReaperFxGreen_112
+  - first:
+      213: -5195743051042718860
+    second: ReaperFxGreen_113
+  - first:
+      213: 3563901505423959291
+    second: ReaperFxGreen_114
+  - first:
+      213: -4872513719297422
+    second: ReaperFxGreen_115
+  - first:
+      213: 6392655546722705676
+    second: ReaperFxGreen_116
+  - first:
+      213: -3202786096434719328
+    second: ReaperFxGreen_117
+  - first:
+      213: -7722614466045138278
+    second: ReaperFxGreen_118
+  - first:
+      213: -1873904292929319749
+    second: ReaperFxGreen_119
+  - first:
+      213: -298112832445538811
+    second: ReaperFxGreen_120
+  - first:
+      213: 8041015925677649622
+    second: ReaperFxGreen_121
+  - first:
+      213: -3560630810486354230
+    second: ReaperFxGreen_122
+  - first:
+      213: 1004906251615524984
+    second: ReaperFxGreen_123
+  - first:
+      213: 1183814249134890216
+    second: ReaperFxGreen_124
+  - first:
+      213: -6584558590379067024
+    second: ReaperFxGreen_125
+  - first:
+      213: -1235197490443771413
+    second: ReaperFxGreen_126
+  - first:
+      213: 865593264296969990
+    second: ReaperFxGreen_127
+  - first:
+      213: -3223304419538885023
+    second: ReaperFxGreen_128
+  - first:
+      213: -784903877911847889
+    second: ReaperFxGreen_129
+  - first:
+      213: 7198832685124657231
+    second: ReaperFxGreen_130
+  - first:
+      213: -3972050245093505248
+    second: ReaperFxGreen_131
+  - first:
+      213: 7897735429823237404
+    second: ReaperFxGreen_132
+  - first:
+      213: 5339941397572532616
+    second: ReaperFxGreen_133
+  - first:
+      213: 3093450445288442780
+    second: ReaperFxGreen_134
+  - first:
+      213: -3674055972789614166
+    second: ReaperFxGreen_135
+  - first:
+      213: 972613518831616126
+    second: ReaperFxGreen_136
+  - first:
+      213: -7686339304371424805
+    second: ReaperFxGreen_137
+  - first:
+      213: 8209193602738840346
+    second: ReaperFxGreen_138
+  - first:
+      213: 5124177362341595036
+    second: ReaperFxGreen_139
+  - first:
+      213: 6819138749373647213
+    second: ReaperFxGreen_140
+  - first:
+      213: 6093181960956107509
+    second: ReaperFxGreen_141
+  - first:
+      213: -3113394068045612121
+    second: ReaperFxGreen_142
+  - first:
+      213: 4135370597504058636
+    second: ReaperFxGreen_143
+  - first:
+      213: -408779190731945817
+    second: ReaperFxGreen_144
+  - first:
+      213: -5494414492101922157
+    second: ReaperFxGreen_145
+  - first:
+      213: 5151916994208190900
+    second: ReaperFxGreen_146
+  - first:
+      213: -2533813900712199893
+    second: ReaperFxGreen_147
+  - first:
+      213: -8467280321700071174
+    second: ReaperFxGreen_148
+  - first:
+      213: 3738873351889789989
+    second: ReaperFxGreen_149
+  - first:
+      213: -8764078429091162608
+    second: ReaperFxGreen_150
+  - first:
+      213: 7481466823951069919
+    second: ReaperFxGreen_151
+  - first:
+      213: -4705727682427335999
+    second: ReaperFxGreen_152
+  - first:
+      213: -4901478521497902877
+    second: ReaperFxGreen_153
+  - first:
+      213: -7232846161853016219
+    second: ReaperFxGreen_154
+  - first:
+      213: 3287175329837475797
+    second: ReaperFxGreen_155
+  - first:
+      213: -6335125140700032996
+    second: ReaperFxGreen_156
+  - first:
+      213: 4570471295356888629
+    second: ReaperFxGreen_157
+  - first:
+      213: 6263452830621247485
+    second: ReaperFxGreen_158
+  - first:
+      213: -3072872115649107201
+    second: ReaperFxGreen_159
+  - first:
+      213: 8723340354366493502
+    second: ReaperFxGreen_160
+  - first:
+      213: -8241337480063335854
+    second: ReaperFxGreen_161
+  - first:
+      213: 5660272966092505226
+    second: ReaperFxGreen_162
+  - first:
+      213: -8603044875613229933
+    second: ReaperFxGreen_163
+  - first:
+      213: -6756806325365001148
+    second: ReaperFxGreen_164
+  - first:
+      213: -6207440900757037109
+    second: ReaperFxGreen_165
+  - first:
+      213: -206372685278055551
+    second: ReaperFxGreen_166
+  - first:
+      213: -1710305870242019894
+    second: ReaperFxGreen_167
+  - first:
+      213: -8685691988018247691
+    second: ReaperFxGreen_168
+  - first:
+      213: 5656669691042037975
+    second: ReaperFxGreen_169
+  - first:
+      213: 6113812773508608464
+    second: ReaperFxGreen_170
+  - first:
+      213: -4830901023533930031
+    second: ReaperFxGreen_171
+  - first:
+      213: -4958185846190551648
+    second: ReaperFxGreen_172
+  - first:
+      213: -4083178784130550701
+    second: ReaperFxGreen_173
+  - first:
+      213: -3400093400611254318
+    second: ReaperFxGreen_174
+  - first:
+      213: 924256338041782644
+    second: ReaperFxGreen_175
+  - first:
+      213: -5833091997698222428
+    second: ReaperFxGreen_176
+  - first:
+      213: -6955865835736933574
+    second: ReaperFxGreen_177
+  - first:
+      213: -977809702708135954
+    second: ReaperFxGreen_178
+  - first:
+      213: -2552214428042218376
+    second: ReaperFxGreen_179
+  - first:
+      213: -8804550250836801123
+    second: ReaperFxGreen_180
+  - first:
+      213: 8632466491792471449
+    second: ReaperFxGreen_181
+  - first:
+      213: -9182856336705077465
+    second: ReaperFxGreen_182
+  - first:
+      213: 3156085454233635329
+    second: ReaperFxGreen_183
+  - first:
+      213: -2394897399203332279
+    second: ReaperFxGreen_184
+  - first:
+      213: 697627902004285062
+    second: ReaperFxGreen_185
+  - first:
+      213: 3926113500165877435
+    second: ReaperFxGreen_186
+  - first:
+      213: -7590283099218211925
+    second: ReaperFxGreen_187
+  - first:
+      213: -2538853307652307196
+    second: ReaperFxGreen_188
+  - first:
+      213: 7598618846257376385
+    second: ReaperFxGreen_189
+  - first:
+      213: -6693531322395854794
+    second: ReaperFxGreen_190
+  - first:
+      213: -1483930947213731017
+    second: ReaperFxGreen_191
+  - first:
+      213: 8344934786828697282
+    second: ReaperFxGreen_192
+  - first:
+      213: -9106591054520639702
+    second: ReaperFxGreen_193
+  - first:
+      213: 1371742419477209582
+    second: ReaperFxGreen_194
+  - first:
+      213: 6387432396279927410
+    second: ReaperFxGreen_195
+  - first:
+      213: 3748682645940594444
+    second: ReaperFxGreen_196
+  - first:
+      213: -1178906544711000688
+    second: ReaperFxGreen_197
+  - first:
+      213: -2126016298907519969
+    second: ReaperFxGreen_198
+  - first:
+      213: -7298106497589189887
+    second: ReaperFxGreen_199
+  - first:
+      213: -3307950794016624089
+    second: ReaperFxGreen_200
+  - first:
+      213: 2319068138615818211
+    second: ReaperFxGreen_201
+  - first:
+      213: 3316763817458956861
+    second: ReaperFxGreen_202
+  - first:
+      213: -5733706818989089235
+    second: ReaperFxGreen_203
+  - first:
+      213: 5976033652058618541
+    second: ReaperFxGreen_204
+  - first:
+      213: -3738964644441579868
+    second: ReaperFxGreen_205
+  - first:
+      213: -3864677650849042447
+    second: ReaperFxGreen_206
+  - first:
+      213: 8596810796711586889
+    second: ReaperFxGreen_207
+  - first:
+      213: 2057757759398225954
+    second: ReaperFxGreen_208
+  - first:
+      213: 6324548360049456048
+    second: ReaperFxGreen_209
+  - first:
+      213: -4223010321732630564
+    second: ReaperFxGreen_210
+  - first:
+      213: -5970285162089056914
+    second: ReaperFxGreen_211
+  - first:
+      213: -2224935627888270874
+    second: ReaperFxGreen_212
+  - first:
+      213: 4538500641497966074
+    second: ReaperFxGreen_213
+  - first:
+      213: -784958034936805112
+    second: ReaperFxGreen_214
+  - first:
+      213: -652110057038602841
+    second: ReaperFxGreen_215
+  - first:
+      213: -4142123820219979608
+    second: ReaperFxGreen_216
+  - first:
+      213: -8510196304843171897
+    second: ReaperFxGreen_217
+  - first:
+      213: 6466829802014377670
+    second: ReaperFxGreen_218
+  - first:
+      213: -416470367698720150
+    second: ReaperFxGreen_219
+  - first:
+      213: 7919868689090180889
+    second: ReaperFxGreen_220
+  - first:
+      213: -5600272284216841191
+    second: ReaperFxGreen_221
+  - first:
+      213: -4799390543407961244
+    second: ReaperFxGreen_222
+  - first:
+      213: -7276147009587115876
+    second: ReaperFxGreen_223
+  - first:
+      213: 3534336541608496414
+    second: ReaperFxGreen_224
+  - first:
+      213: -5347481595969573625
+    second: ReaperFxGreen_225
+  - first:
+      213: 8071764429664168247
+    second: ReaperFxGreen_226
+  - first:
+      213: -111242055287132435
+    second: ReaperFxGreen_227
+  - first:
+      213: -5349753351170776008
+    second: ReaperFxGreen_228
+  - first:
+      213: -9022925159866684045
+    second: ReaperFxGreen_229
+  - first:
+      213: 3399817340386309090
+    second: ReaperFxGreen_230
+  - first:
+      213: -8182157391303973831
+    second: ReaperFxGreen_231
+  - first:
+      213: 7486314013785543768
+    second: ReaperFxGreen_232
+  - first:
+      213: 4399039884526342411
+    second: ReaperFxGreen_233
+  - first:
+      213: -4783058827523875483
+    second: ReaperFxGreen_234
+  - first:
+      213: 7387139587298750023
+    second: ReaperFxGreen_235
+  - first:
+      213: -2850219810245300554
+    second: ReaperFxGreen_236
+  - first:
+      213: -3468130832384013106
+    second: ReaperFxGreen_237
+  - first:
+      213: -5066630656016739699
+    second: ReaperFxGreen_238
+  - first:
+      213: 8696777966146271706
+    second: ReaperFxGreen_239
+  - first:
+      213: 7742306265174524596
+    second: ReaperFxGreen_240
+  - first:
+      213: 3279876336276894942
+    second: ReaperFxGreen_241
+  - first:
+      213: 723343518512747198
+    second: ReaperFxGreen_242
+  - first:
+      213: -1651176255722425419
+    second: ReaperFxGreen_243
+  - first:
+      213: 3042136030776548573
+    second: ReaperFxGreen_244
+  - first:
+      213: -5465094486033522387
+    second: ReaperFxGreen_245
+  - first:
+      213: 4999354974384226191
+    second: ReaperFxGreen_246
+  - first:
+      213: 4226694575327088835
+    second: ReaperFxGreen_247
+  - first:
+      213: 7734338023805045046
+    second: ReaperFxGreen_248
+  - first:
+      213: 7805856096577509540
+    second: ReaperFxGreen_249
+  - first:
+      213: 8482521553681140137
+    second: ReaperFxGreen_250
+  - first:
+      213: -2852954759782887549
+    second: ReaperFxGreen_251
+  - first:
+      213: -5199575793343960611
+    second: ReaperFxGreen_252
+  - first:
+      213: -4361828265580888104
+    second: ReaperFxGreen_253
+  - first:
+      213: -1329616795049228160
+    second: ReaperFxGreen_254
+  - first:
+      213: -8260489719718671107
+    second: ReaperFxGreen_255
+  - first:
+      213: 4739824141284146610
+    second: ReaperFxGreen_256
+  - first:
+      213: 8648598414959146910
+    second: ReaperFxGreen_257
+  - first:
+      213: -1809569923711516058
+    second: ReaperFxGreen_258
+  - first:
+      213: 3622903953182553988
+    second: ReaperFxGreen_259
+  - first:
+      213: 5687098545651856024
+    second: ReaperFxGreen_260
+  - first:
+      213: 4975030188086936341
+    second: ReaperFxGreen_261
+  - first:
+      213: 8121074078635737209
+    second: ReaperFxGreen_262
+  - first:
+      213: 5900795422277072888
+    second: ReaperFxGreen_263
+  - first:
+      213: -6583708596680317793
+    second: ReaperFxGreen_264
+  - first:
+      213: -3895710374932422076
+    second: ReaperFxGreen_265
+  - first:
+      213: 5347808194847735122
+    second: ReaperFxGreen_266
+  - first:
+      213: -6429587915045563360
+    second: ReaperFxGreen_267
+  - first:
+      213: 4132147080801209649
+    second: ReaperFxGreen_268
+  - first:
+      213: 2304203622922203956
+    second: ReaperFxGreen_269
+  - first:
+      213: -8215649770328619467
+    second: ReaperFxGreen_270
+  - first:
+      213: -8801968121210928753
+    second: ReaperFxGreen_271
+  - first:
+      213: -6483165307115020191
+    second: ReaperFxGreen_272
+  - first:
+      213: -880582633295798938
+    second: ReaperFxGreen_273
+  - first:
+      213: 128734889381920222
+    second: ReaperFxGreen_274
+  - first:
+      213: -7048642418847659127
+    second: ReaperFxGreen_275
+  - first:
+      213: -2950735578259948641
+    second: ReaperFxGreen_276
+  - first:
+      213: -2129158845929954867
+    second: ReaperFxGreen_277
+  - first:
+      213: 6590745890859359567
+    second: ReaperFxGreen_278
+  - first:
+      213: -6600982493425416797
+    second: ReaperFxGreen_279
+  - first:
+      213: -1107911295046037844
+    second: ReaperFxGreen_280
+  - first:
+      213: -4976895841397732540
+    second: ReaperFxGreen_281
+  - first:
+      213: -123654763686161375
+    second: ReaperFxGreen_282
+  - first:
+      213: -157049425628465299
+    second: ReaperFxGreen_283
+  - first:
+      213: 6645886356956839365
+    second: ReaperFxGreen_284
+  - first:
+      213: -3482267109540226842
+    second: ReaperFxGreen_285
+  - first:
+      213: 1127804199191621702
+    second: ReaperFxGreen_286
+  - first:
+      213: -3976433503765163014
+    second: ReaperFxGreen_287
+  - first:
+      213: -8122809192966121030
+    second: ReaperFxGreen_288
+  - first:
+      213: 8334593595552627824
+    second: ReaperFxGreen_289
+  - first:
+      213: -5711071749598739667
+    second: ReaperFxGreen_290
+  - first:
+      213: -250253472528133535
+    second: ReaperFxGreen_291
+  - first:
+      213: -8942439739663017809
+    second: ReaperFxGreen_292
+  - first:
+      213: 6931678130181970309
+    second: ReaperFxGreen_293
+  - first:
+      213: -2801157720737440917
+    second: ReaperFxGreen_294
+  - first:
+      213: 4144101790543247556
+    second: ReaperFxGreen_295
+  - first:
+      213: -5684049658340064144
+    second: ReaperFxGreen_296
+  - first:
+      213: -9204341571174011928
+    second: ReaperFxGreen_297
+  - first:
+      213: -5924415664206426006
+    second: ReaperFxGreen_298
+  - first:
+      213: -1601418420335581291
+    second: ReaperFxGreen_299
+  - first:
+      213: 7245152304433335645
+    second: ReaperFxGreen_300
+  - first:
+      213: -1714102086830740326
+    second: ReaperFxGreen_301
+  - first:
+      213: -8030162661236770371
+    second: ReaperFxGreen_302
+  - first:
+      213: 5133025293784332050
+    second: ReaperFxGreen_303
+  - first:
+      213: -2838261948544959051
+    second: ReaperFxGreen_304
+  - first:
+      213: -6591207754863263235
+    second: ReaperFxGreen_305
+  - first:
+      213: -4371946984747690388
+    second: ReaperFxGreen_306
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ReaperFxGreen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb3c952aa18d7de50800000000000000
+      internalID: 6834168568462558140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f389d7602bc9887a0800000000000000
+      internalID: -6374672984115931073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcf50a30e52e2260800000000000000
+      internalID: 7074633709622000893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058c7cfca62e274f0800000000000000
+      internalID: -832354032729733040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d347aa5b92210830800000000000000
+      internalID: 4035544791736861651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8672bedb10d9dfc10800000000000000
+      internalID: 2088998432976611176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea21f243460b64c0800000000000000
+      internalID: -4293330933811959060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3751fdbb314debd10800000000000000
+      internalID: 2143383653896361331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2e115f134544ab0800000000000000
+      internalID: -5024798710696910155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1088
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a0745ed8de6f4d0800000000000000
+      internalID: -3101030099705197965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7408766678d22120800000000000000
+      internalID: 2387708755496666234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a66cae16c9d3da0f0800000000000000
+      internalID: -1104158591768934806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d249b886b6080c890800000000000000
+      internalID: -7439805385612225491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aedbb04ee7b2ca0800000000000000
+      internalID: -6040594957272749419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4cdf19760b0fad0800000000000000
+      internalID: -2670440620153256776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_15
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8d8a7cf5c3d12b0800000000000000
+      internalID: -5612263178564478793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_16
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0893da6dc76ee020800000000000000
+      internalID: 2372948185629038604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_17
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ca5f18bb31239a0800000000000000
+      internalID: -6254915236404024316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_18
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29db2da9d389d4530800000000000000
+      internalID: 3840893447574830482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_19
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1024
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85b0ee01d720c670800000000000000
+      internalID: 8556883070855198094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c40bcf51d1f67680800000000000000
+      internalID: -8757546543817751357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df6c1c28034cdf260800000000000000
+      internalID: 7133073097455945469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e094b210e864110800000000000000
+      internalID: 1244838482686840407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad6d3d0a6c612890800000000000000
+      internalID: -7484581902968590944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d598c7ce2be95700800000000000000
+      internalID: 529713017345578456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc77da5fb0f22500800000000000000
+      internalID: 370122824051293395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f4b2dc643201c90800000000000000
+      internalID: -7201217017168572598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229537d01c794d9f0800000000000000
+      internalID: -444563607792690910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1448cb570d64bde50800000000000000
+      internalID: 6835134720607290433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f9a45d5b20516c0800000000000000
+      internalID: -4173426499698122870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a615fc35b779a2600800000000000000
+      internalID: 444334069192282474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdd9e12ad16cf120800000000000000
+      internalID: 2448939886882446839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a704f91269ce0a50800000000000000
+      internalID: 6489345536266864552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_33
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842ffadc9fdab2950800000000000000
+      internalID: 6425420581783466568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655c0dcdf4d319200800000000000000
+      internalID: 184996472915281238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_35
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0becabc62d003e770800000000000000
+      internalID: 8638749413994057392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_36
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e438dc8ecc82ff610800000000000000
+      internalID: 1657088048439853902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_37
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b048c6007dc11ea90800000000000000
+      internalID: -7286511012358093813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_38
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f9426edbbab2fd0800000000000000
+      internalID: -2365608347154735222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_39
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 896
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e365cb2098b0b4d0800000000000000
+      internalID: -3120791612418595870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4719adf9f6d35c0800000000000000
+      internalID: -4234105342300949340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_41
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1285c6afebcfabe0800000000000000
+      internalID: -1463727123716537828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_42
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d39e0e1e96b17910800000000000000
+      internalID: 1833447313541862356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_43
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b228365041b95270800000000000000
+      internalID: 8239811883133575858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_44
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b672cd9a009897390800000000000000
+      internalID: -7820068642009372821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_45
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8dc5d89bdb4e1e0800000000000000
+      internalID: -2169400515847464791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_46
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfaa014189fde2e0800000000000000
+      internalID: -2094743918120095818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_47
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c1c85a53c5f62a0800000000000000
+      internalID: -6742068731669898116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_48
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6122cf4f6815cc460800000000000000
+      internalID: 7263269939119399446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_49
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0358572bbc9faa0800000000000000
+      internalID: -6126641850724568869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a002f0b65622ed50800000000000000
+      internalID: 6765011744041599145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_51
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5248f3978cb9ee170800000000000000
+      internalID: 8209670456072963109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_52
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fc0d3f653fd7f40800000000000000
+      internalID: 5728001855868423981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_53
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b9daf9b29e7d1f0800000000000000
+      internalID: -1020090417004307638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_54
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfca584a07e98e330800000000000000
+      internalID: 3740413697164946685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_55
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6121bb691d6008a00800000000000000
+      internalID: 756612234645017110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_56
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291ca81ed72885e20800000000000000
+      internalID: 3339562600861712786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_57
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f420c10348db08530800000000000000
+      internalID: 3855289656469619279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_58
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4918c1a5dbf6b580800000000000000
+      internalID: -8811578725942945459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_59
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 768
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c998eeec2db9a00800000000000000
+      internalID: 764436347976522779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_60
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a1c0add10e1e4e0800000000000000
+      internalID: -1954034344485184993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_61
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a744bd864a317ec0800000000000000
+      internalID: -3571008954828568667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_62
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415587dffcd06e8c0800000000000000
+      internalID: -3970470834518600428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_63
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa79d0769f8028a70800000000000000
+      internalID: 8827628086868416426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_64
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af9d10ed92eefcb0800000000000000
+      internalID: -4828172582796812381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_65
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173c893c9c0fa93a0800000000000000
+      internalID: -6657744349753195663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_66
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffef7db682405980800000000000000
+      internalID: -8552262545904242693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_67
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3268c905c395c30800000000000000
+      internalID: 4348573232124011454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_68
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bbb75a6b600f5d0800000000000000
+      internalID: -3030915167690179752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_69
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 704
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6205990c7b5e07720800000000000000
+      internalID: 2842023942243831846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_70
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfa79a4819102350800000000000000
+      internalID: 5989815096524124087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_71
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56faae9e78d62c2c0800000000000000
+      internalID: -4412844254357180571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_72
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5e0b79df8546690800000000000000
+      internalID: -7609859624154372640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_73
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2fc5667a434e640800000000000000
+      internalID: 5108265770926535384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_74
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964c3b3dcf48f0b60800000000000000
+      internalID: 7714530908127347817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_75
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f40d12cc7c5c820800000000000000
+      internalID: 2937974011483672380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_76
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84609b056be3a85d0800000000000000
+      internalID: -3059564044085557688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_77
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa022b8690c2d940800000000000000
+      internalID: 5319525862689868457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_78
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c885f0e5913e0bb70800000000000000
+      internalID: 8912873360657963148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_79
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 640
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66100dc1aed2525c0800000000000000
+      internalID: -4240932990570462874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbf8fae49b557390800000000000000
+      internalID: -7821244482703524922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_81
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13da24dc3819f0db0800000000000000
+      internalID: -4823476680620069583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_82
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34544867f29866b00800000000000000
+      internalID: 821494818986542403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_83
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca397be27ffca8840800000000000000
+      internalID: 5227218978064536492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_84
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237dca014ff7739f0800000000000000
+      internalID: -488781348317898958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_85
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d9cd942e1aed260800000000000000
+      internalID: 7124309653820579119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_86
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1b1ed1b08db4b60800000000000000
+      internalID: 7731510727569158599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_87
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be854ca9f9f08f40800000000000000
+      internalID: 5728853576747683508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_88
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41246ede0583e890800000000000000
+      internalID: -7429948661324046004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_89
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3fb06071f50dc190800000000000000
+      internalID: -7940684033453670595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa8873992b953310800000000000000
+      internalID: 1384183063356410542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_91
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7392a2b9885e8d80800000000000000
+      internalID: -8246556519238036614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_92
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a5f142f1754f2e0800000000000000
+      internalID: -2092952135558800766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_93
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068788733514bb490800000000000000
+      internalID: -7729512509781542816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_94
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1f12c2b715265d0800000000000000
+      internalID: -3070802406450007591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_95
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624dfa62f2a84b720800000000000000
+      internalID: 2861063598404260902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_96
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d56cc8825c6e8e0800000000000000
+      internalID: -1664426234315645626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_97
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68c8c5a1433512a0800000000000000
+      internalID: -6767446508007012243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_98
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f026fd55878a4390800000000000000
+      internalID: -7833299594980744971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_99
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 512
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a29b7f13ad1816e0800000000000000
+      internalID: -1866709459100003673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608d6ca9ded569900800000000000000
+      internalID: 690842867933304838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_101
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa58c01a4006dc60800000000000000
+      internalID: 7842456119221443237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_102
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0551ac1ced3fd1250800000000000000
+      internalID: 5917153623494235472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_103
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab232fe19adb08cc0800000000000000
+      internalID: -3710757558886976838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855fae215cb640ef0800000000000000
+      internalID: -142870793998895784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_105
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb102ef866ed0e70800000000000000
+      internalID: 9083169362090662860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_106
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e1039b744182000800000000000000
+      internalID: 11281297350598250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_107
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4291a27992115a60800000000000000
+      internalID: 7660924891396411978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_108
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23c7bf2605362800800000000000000
+      internalID: 587215102105076524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_109
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39074eaf66382f980800000000000000
+      internalID: -8506592267830267757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a8715eaea4fe10a0800000000000000
+      internalID: -6908815747253700446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_111
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f2e9159b38bea30800000000000000
+      internalID: 4245631905688334086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_112
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306a9d8f733bc2b90800000000000000
+      internalID: -7265235045875866109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_113
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bf46a293305e7b0800000000000000
+      internalID: -5195743051042718860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_114
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4664d6985857130800000000000000
+      internalID: 3563901505423959291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_115
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a199e7970beeff0800000000000000
+      internalID: -4872513719297422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_116
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0166d9995647b850800000000000000
+      internalID: 6392655546722705676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_117
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5d27ea30b6d83d0800000000000000
+      internalID: -3202786096434719328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_118
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a261e2f03c3d490800000000000000
+      internalID: -7722614466045138278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_119
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc4ed459fd8ef5e0800000000000000
+      internalID: -1873904292929319749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e191755f3ecdbf0800000000000000
+      internalID: -298112832445538811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_121
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de664b916d679f60800000000000000
+      internalID: 8041015925677649622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_122
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace46a49429169ec0800000000000000
+      internalID: -3560630810486354230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_123
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878dc1069e422fd00800000000000000
+      internalID: 1004906251615524984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_124
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec1bb799c0cd6010800000000000000
+      internalID: 1183814249134890216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_125
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07975b939d2fe94a0800000000000000
+      internalID: -6584558590379067024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_126
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be125a24d62bbdee0800000000000000
+      internalID: -1235197490443771413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_127
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607446edc74330c00800000000000000
+      internalID: 865593264296969990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_128
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166207e45b58443d0800000000000000
+      internalID: -3223304419538885023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_129
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2cdc36e4167b15f0800000000000000
+      internalID: -784903877911847889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_130
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40a352af2467e360800000000000000
+      internalID: 7198832685124657231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_131
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027c23fc85170e8c0800000000000000
+      internalID: -3972050245093505248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_132
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d81a887846a9d60800000000000000
+      internalID: 7897735429823237404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_133
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889b6bba8684b1a40800000000000000
+      internalID: 5339941397572532616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_134
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b01b94ac42eea20800000000000000
+      internalID: 3093450445288442780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_135
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa909f80f81230dc0800000000000000
+      internalID: -3674055972789614166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_136
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7083bd97da6f7d00800000000000000
+      internalID: 972613518831616126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_137
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd171db6023a45590800000000000000
+      internalID: -7686339304371424805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_138
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1368a7661aece170800000000000000
+      internalID: 8209193602738840346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_139
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c970878792cbc1740800000000000000
+      internalID: 5124177362341595036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69848e209272ae50800000000000000
+      internalID: 6819138749373647213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_141
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa5b9ed5b45f8450800000000000000
+      internalID: 6093181960956107509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_142
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab355037900bc4d0800000000000000
+      internalID: -3113394068045612121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_143
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0503d6f5a9c36930800000000000000
+      internalID: 4135370597504058636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_144
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8c9d8ed79b35af0800000000000000
+      internalID: -408779190731945817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_145
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392b18d412befb3b0800000000000000
+      internalID: -5494414492101922157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_146
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1d310d5394f7740800000000000000
+      internalID: 5151916994208190900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_147
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b293a199ea516dcd0800000000000000
+      internalID: -2533813900712199893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_148
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af87963b86d2e7a80800000000000000
+      internalID: -8467280321700071174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_149
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524a09f018523e330800000000000000
+      internalID: 3738873351889789989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_150
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0169b525a1dbf5680800000000000000
+      internalID: -8764078429091162608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_151
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd23978107283d760800000000000000
+      internalID: 7481466823951069919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_152
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca4237da95e1beb0800000000000000
+      internalID: -4705727682427335999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_153
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e029ebf0437afbb0800000000000000
+      internalID: -4901478521497902877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_154
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56714bfacb4cf9b90800000000000000
+      internalID: -7232846161853016219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_155
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7e369db846e9d20800000000000000
+      internalID: 3287175329837475797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_156
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c109decdf3d1518a0800000000000000
+      internalID: -6335125140700032996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_157
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536eddf7d639d6f30800000000000000
+      internalID: 4570471295356888629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_158
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7289c0a214ce650800000000000000
+      internalID: 6263452830621247485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_159
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa28827717fa55d0800000000000000
+      internalID: -3072872115649107201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_160
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3358d485d78f0970800000000000000
+      internalID: 8723340354366493502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_161
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25246b2f933e0ad80800000000000000
+      internalID: -8241337480063335854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_162
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80c0b3f5445d8e40800000000000000
+      internalID: 5660272966092505226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_163
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c245a3448db9880800000000000000
+      internalID: -8603044875613229933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_164
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444b18832700b32a0800000000000000
+      internalID: -6756806325365001148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_165
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf5522a36dbad9a0800000000000000
+      internalID: -6207440900757037109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_166
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18378aad221d22df0800000000000000
+      internalID: -206372685278055551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_167
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac585f26fd5c348e0800000000000000
+      internalID: -1710305870242019894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_168
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f747b9d729367780800000000000000
+      internalID: -8685691988018247691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_169
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0874a1d17808e40800000000000000
+      internalID: 5656669691042037975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_170
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1f93c3350a8d450800000000000000
+      internalID: 6113812773508608464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_171
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d960334d1135fcb0800000000000000
+      internalID: -4830901023533930031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_172
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad41731e3cf03bb0800000000000000
+      internalID: -4958185846190551648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_173
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354bc798782a557c0800000000000000
+      internalID: -4083178784130550701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_174
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df8a6d011170d0d0800000000000000
+      internalID: -3400093400611254318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_175
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47142661e3e93dc00800000000000000
+      internalID: 924256338041782644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_176
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6160fabb1bc0fa0800000000000000
+      internalID: -5833091997698222428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_177
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bdf9b40ecc77f90800000000000000
+      internalID: -6955865835736933574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_178
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7b62c814f1e62f0800000000000000
+      internalID: -977809702708135954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReaperFxGreen_179
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874bae9ff76b49cd0800000000000000
+      internalID: -2552214428042218376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0bc43a97404b79347b77b81b0fe2832a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ReaperFxGreen_0: 6834168568462558140
+      ReaperFxGreen_1: -6374672984115931073
+      ReaperFxGreen_10: 2387708755496666234
+      ReaperFxGreen_100: 690842867933304838
+      ReaperFxGreen_101: 7842456119221443237
+      ReaperFxGreen_102: 5917153623494235472
+      ReaperFxGreen_103: -3710757558886976838
+      ReaperFxGreen_104: -142870793998895784
+      ReaperFxGreen_105: 9083169362090662860
+      ReaperFxGreen_106: 11281297350598250
+      ReaperFxGreen_107: 7660924891396411978
+      ReaperFxGreen_108: 587215102105076524
+      ReaperFxGreen_109: -8506592267830267757
+      ReaperFxGreen_11: -1104158591768934806
+      ReaperFxGreen_110: -6908815747253700446
+      ReaperFxGreen_111: 4245631905688334086
+      ReaperFxGreen_112: -7265235045875866109
+      ReaperFxGreen_113: -5195743051042718860
+      ReaperFxGreen_114: 3563901505423959291
+      ReaperFxGreen_115: -4872513719297422
+      ReaperFxGreen_116: 6392655546722705676
+      ReaperFxGreen_117: -3202786096434719328
+      ReaperFxGreen_118: -7722614466045138278
+      ReaperFxGreen_119: -1873904292929319749
+      ReaperFxGreen_12: -7439805385612225491
+      ReaperFxGreen_120: -298112832445538811
+      ReaperFxGreen_121: 8041015925677649622
+      ReaperFxGreen_122: -3560630810486354230
+      ReaperFxGreen_123: 1004906251615524984
+      ReaperFxGreen_124: 1183814249134890216
+      ReaperFxGreen_125: -6584558590379067024
+      ReaperFxGreen_126: -1235197490443771413
+      ReaperFxGreen_127: 865593264296969990
+      ReaperFxGreen_128: -3223304419538885023
+      ReaperFxGreen_129: -784903877911847889
+      ReaperFxGreen_13: -6040594957272749419
+      ReaperFxGreen_130: 7198832685124657231
+      ReaperFxGreen_131: -3972050245093505248
+      ReaperFxGreen_132: 7897735429823237404
+      ReaperFxGreen_133: 5339941397572532616
+      ReaperFxGreen_134: 3093450445288442780
+      ReaperFxGreen_135: -3674055972789614166
+      ReaperFxGreen_136: 972613518831616126
+      ReaperFxGreen_137: -7686339304371424805
+      ReaperFxGreen_138: 8209193602738840346
+      ReaperFxGreen_139: 5124177362341595036
+      ReaperFxGreen_14: -2670440620153256776
+      ReaperFxGreen_140: 6819138749373647213
+      ReaperFxGreen_141: 6093181960956107509
+      ReaperFxGreen_142: -3113394068045612121
+      ReaperFxGreen_143: 4135370597504058636
+      ReaperFxGreen_144: -408779190731945817
+      ReaperFxGreen_145: -5494414492101922157
+      ReaperFxGreen_146: 5151916994208190900
+      ReaperFxGreen_147: -2533813900712199893
+      ReaperFxGreen_148: -8467280321700071174
+      ReaperFxGreen_149: 3738873351889789989
+      ReaperFxGreen_15: -5612263178564478793
+      ReaperFxGreen_150: -8764078429091162608
+      ReaperFxGreen_151: 7481466823951069919
+      ReaperFxGreen_152: -4705727682427335999
+      ReaperFxGreen_153: -4901478521497902877
+      ReaperFxGreen_154: -7232846161853016219
+      ReaperFxGreen_155: 3287175329837475797
+      ReaperFxGreen_156: -6335125140700032996
+      ReaperFxGreen_157: 4570471295356888629
+      ReaperFxGreen_158: 6263452830621247485
+      ReaperFxGreen_159: -3072872115649107201
+      ReaperFxGreen_16: 2372948185629038604
+      ReaperFxGreen_160: 8723340354366493502
+      ReaperFxGreen_161: -8241337480063335854
+      ReaperFxGreen_162: 5660272966092505226
+      ReaperFxGreen_163: -8603044875613229933
+      ReaperFxGreen_164: -6756806325365001148
+      ReaperFxGreen_165: -6207440900757037109
+      ReaperFxGreen_166: -206372685278055551
+      ReaperFxGreen_167: -1710305870242019894
+      ReaperFxGreen_168: -8685691988018247691
+      ReaperFxGreen_169: 5656669691042037975
+      ReaperFxGreen_17: -6254915236404024316
+      ReaperFxGreen_170: 6113812773508608464
+      ReaperFxGreen_171: -4830901023533930031
+      ReaperFxGreen_172: -4958185846190551648
+      ReaperFxGreen_173: -4083178784130550701
+      ReaperFxGreen_174: -3400093400611254318
+      ReaperFxGreen_175: 924256338041782644
+      ReaperFxGreen_176: -5833091997698222428
+      ReaperFxGreen_177: -6955865835736933574
+      ReaperFxGreen_178: -977809702708135954
+      ReaperFxGreen_179: -2552214428042218376
+      ReaperFxGreen_18: 3840893447574830482
+      ReaperFxGreen_19: 8556883070855198094
+      ReaperFxGreen_2: 7074633709622000893
+      ReaperFxGreen_20: -8757546543817751357
+      ReaperFxGreen_21: 7133073097455945469
+      ReaperFxGreen_22: 1244838482686840407
+      ReaperFxGreen_23: -7484581902968590944
+      ReaperFxGreen_24: 529713017345578456
+      ReaperFxGreen_25: 370122824051293395
+      ReaperFxGreen_26: -7201217017168572598
+      ReaperFxGreen_27: -444563607792690910
+      ReaperFxGreen_28: 6835134720607290433
+      ReaperFxGreen_29: -4173426499698122870
+      ReaperFxGreen_3: -832354032729733040
+      ReaperFxGreen_30: 444334069192282474
+      ReaperFxGreen_31: 2448939886882446839
+      ReaperFxGreen_32: 6489345536266864552
+      ReaperFxGreen_33: 6425420581783466568
+      ReaperFxGreen_34: 184996472915281238
+      ReaperFxGreen_35: 8638749413994057392
+      ReaperFxGreen_36: 1657088048439853902
+      ReaperFxGreen_37: -7286511012358093813
+      ReaperFxGreen_38: -2365608347154735222
+      ReaperFxGreen_39: -3120791612418595870
+      ReaperFxGreen_4: 4035544791736861651
+      ReaperFxGreen_40: -4234105342300949340
+      ReaperFxGreen_41: -1463727123716537828
+      ReaperFxGreen_42: 1833447313541862356
+      ReaperFxGreen_43: 8239811883133575858
+      ReaperFxGreen_44: -7820068642009372821
+      ReaperFxGreen_45: -2169400515847464791
+      ReaperFxGreen_46: -2094743918120095818
+      ReaperFxGreen_47: -6742068731669898116
+      ReaperFxGreen_48: 7263269939119399446
+      ReaperFxGreen_49: -6126641850724568869
+      ReaperFxGreen_5: 2088998432976611176
+      ReaperFxGreen_50: 6765011744041599145
+      ReaperFxGreen_51: 8209670456072963109
+      ReaperFxGreen_52: 5728001855868423981
+      ReaperFxGreen_53: -1020090417004307638
+      ReaperFxGreen_54: 3740413697164946685
+      ReaperFxGreen_55: 756612234645017110
+      ReaperFxGreen_56: 3339562600861712786
+      ReaperFxGreen_57: 3855289656469619279
+      ReaperFxGreen_58: -8811578725942945459
+      ReaperFxGreen_59: 764436347976522779
+      ReaperFxGreen_6: -4293330933811959060
+      ReaperFxGreen_60: -1954034344485184993
+      ReaperFxGreen_61: -3571008954828568667
+      ReaperFxGreen_62: -3970470834518600428
+      ReaperFxGreen_63: 8827628086868416426
+      ReaperFxGreen_64: -4828172582796812381
+      ReaperFxGreen_65: -6657744349753195663
+      ReaperFxGreen_66: -8552262545904242693
+      ReaperFxGreen_67: 4348573232124011454
+      ReaperFxGreen_68: -3030915167690179752
+      ReaperFxGreen_69: 2842023942243831846
+      ReaperFxGreen_7: 2143383653896361331
+      ReaperFxGreen_70: 5989815096524124087
+      ReaperFxGreen_71: -4412844254357180571
+      ReaperFxGreen_72: -7609859624154372640
+      ReaperFxGreen_73: 5108265770926535384
+      ReaperFxGreen_74: 7714530908127347817
+      ReaperFxGreen_75: 2937974011483672380
+      ReaperFxGreen_76: -3059564044085557688
+      ReaperFxGreen_77: 5319525862689868457
+      ReaperFxGreen_78: 8912873360657963148
+      ReaperFxGreen_79: -4240932990570462874
+      ReaperFxGreen_8: -5024798710696910155
+      ReaperFxGreen_80: -7821244482703524922
+      ReaperFxGreen_81: -4823476680620069583
+      ReaperFxGreen_82: 821494818986542403
+      ReaperFxGreen_83: 5227218978064536492
+      ReaperFxGreen_84: -488781348317898958
+      ReaperFxGreen_85: 7124309653820579119
+      ReaperFxGreen_86: 7731510727569158599
+      ReaperFxGreen_87: 5728853576747683508
+      ReaperFxGreen_88: -7429948661324046004
+      ReaperFxGreen_89: -7940684033453670595
+      ReaperFxGreen_9: -3101030099705197965
+      ReaperFxGreen_90: 1384183063356410542
+      ReaperFxGreen_91: -8246556519238036614
+      ReaperFxGreen_92: -2092952135558800766
+      ReaperFxGreen_93: -7729512509781542816
+      ReaperFxGreen_94: -3070802406450007591
+      ReaperFxGreen_95: 2861063598404260902
+      ReaperFxGreen_96: -1664426234315645626
+      ReaperFxGreen_97: -6767446508007012243
+      ReaperFxGreen_98: -7833299594980744971
+      ReaperFxGreen_99: -1866709459100003673
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

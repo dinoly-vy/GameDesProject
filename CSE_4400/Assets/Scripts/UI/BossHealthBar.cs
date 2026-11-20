@@ -8,8 +8,9 @@ using UnityEngine.UI;
 // and fills it up before the fight; it fades out when the boss dies.
 public class BossHealthBar : MonoBehaviour
 {
-    // Found in the scene if left empty
+    // Found in the scene if left empty: the Arch Demon, or any other boss with an IBossBar component
     [SerializeField] private ArchDemonBoss boss;
+    private IBossBar target;
 
     // Fill and chip: their right edge (anchorMax.x) tracks health
     [SerializeField] private RectTransform fill;
@@ -17,19 +18,12 @@ public class BossHealthBar : MonoBehaviour
     [SerializeField] private TMP_Text nameText;
     [SerializeField] private CanvasGroup group;
 
-    // How fast the fill catches up (fraction of the bar per second); refilling into phase 2 uses the slower speed
-    [SerializeField] private float fillSpeed = 2f;
-    [SerializeField] private float refillSpeed = 0.8f;
-
-    // The chip waits this long after a hit, then slides down to the fill
-    [SerializeField] private float chipDelay = 0.5f;
-    [SerializeField] private float chipSpeed = 0.7f;
-
-    // Fade in/out speed (alpha per second)
-    [SerializeField] private float fadeSpeed = 2f;
-
     // Intro: seconds for the empty bar to fill up once it has faded in
     [SerializeField] private float introFillTime = 1.2f;
+
+    // Look only, fixed in code: how fast the fill catches up (bar fractions per second; refilling into a new phase
+    // is slower), how long the light chip waits after a hit and how fast it then slides, fade in/out speed (alpha/s)
+    private const float fillSpeed = 2f, refillSpeed = 0.8f, chipDelay = 0.5f, chipSpeed = 0.7f, fadeSpeed = 2f;
 
     private Image fillImage, chipImage;
     private float shown, shownChip, chipWait;
@@ -40,6 +34,7 @@ public class BossHealthBar : MonoBehaviour
     private void Awake()
     {
         if (boss == null) boss = FindFirstObjectByType<ArchDemonBoss>();
+        target = boss != null ? boss : FindBossBarTarget();
         fillImage = fill.GetComponent<Image>();
         chipImage = chip.GetComponent<Image>();
         group.alpha = 0f;
@@ -63,12 +58,13 @@ public class BossHealthBar : MonoBehaviour
 
     private void Update()
     {
-        if (boss != null && boss.FightStarted) active = true;
-        bool show = active && boss != null && !boss.IsDead;
+        bool exists = TargetExists();
+        if (exists && target.FightStarted) active = true;
+        bool show = active && exists && !target.IsDead;
         group.alpha = Mathf.MoveTowards(group.alpha, show ? 1f : 0f, fadeSpeed * Time.deltaTime);
-        if (boss == null || boss.Health == null || boss.Health.Max <= 0) return;
+        if (!exists || target.Health == null || target.Health.Max <= 0) return;
 
-        if (nameText != null) nameText.text = boss.DisplayName;
+        if (nameText != null) nameText.text = target.DisplayName;
 
         if (!introPlaying)
         {
@@ -93,8 +89,18 @@ public class BossHealthBar : MonoBehaviour
         SetEdge(chip, chipImage, shownChip);
     }
 
-    private float HealthFraction() => boss != null && boss.Health != null && boss.Health.Max > 0
-        ? (float)boss.Health.Current / boss.Health.Max : 0f;
+    private float HealthFraction() => TargetExists() && target.Health != null && target.Health.Max > 0
+        ? (float)target.Health.Current / target.Health.Max : 0f;
+
+    // False once the boss object is destroyed (an interface reference doesn't see Unity's "destroyed" null)
+    private bool TargetExists() => target is Object o && o != null;
+
+    private static IBossBar FindBossBarTarget()
+    {
+        foreach (var mb in FindObjectsByType<MonoBehaviour>(FindObjectsSortMode.None))
+            if (mb is IBossBar b) return b;
+        return null;
+    }
 
     private static void SetEdge(RectTransform rt, Image img, float amount)
     {

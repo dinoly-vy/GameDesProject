@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MonsterZombieWarriorUpper
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: ZombieBossPSB
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/LeftHand
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/LeftShoulder
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/Head
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/RightHand
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/RightShoulder
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/Body
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/LegLeft
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/FootLeft
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/FootRight
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/LegRight
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/Back
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneHead
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneShoulderLeft
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneShoulderLeft/BoneHandLeft
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneShoulderLeft/BoneHandLeft/BoneWristLeft
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneShoulderRight
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneShoulderRight/BoneHandRight
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneShoulderRight/BoneHandRight/BoneWeaponRight
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneBack
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneNeck/BoneBack/BoneBack2
+    m_Weight: 1
+  - m_Path: ZombieBossPSB/BoneBody/BoneLeftLeg
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody/BoneLeftLeg/BoneLeftLeg2
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody/BoneLeftLeg/BoneLeftLeg2/BoneLeftLeg3
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody/BoneRightLeg
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody/BoneRightLeg/BoneRightLeg2
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/BoneBody/BoneRightLeg/BoneRightLeg2/BoneRightLeg3
+    m_Weight: 0
+  - m_Path: ZombieBossPSB/CleaveEffect
+    m_Weight: 1
