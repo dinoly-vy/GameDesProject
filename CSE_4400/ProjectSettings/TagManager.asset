@@ -38,6 +38,9 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Background
+    uniqueID: 1214652779
+    locked: 0
   - name: background_far
     uniqueID: 1525451019
     locked: 0
