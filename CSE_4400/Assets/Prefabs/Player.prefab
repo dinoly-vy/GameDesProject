@@ -9997,16 +9997,16 @@ MonoBehaviour:
     lungeSpeed: 0
     lungeTime: 0
   - animation: Attack3
-    duration: 0.36
-    hitStart: 0.06
-    hitEnd: 0.18
-    boxOffset: {x: 1, y: 0.7}
-    boxSize: {x: 1.35, y: 1.45}
-    extraBoxOffset: {x: 0.43, y: 1.65}
-    extraBoxSize: {x: 1.46, y: 0.5}
+    duration: 0.4
+    hitStart: 0.15
+    hitEnd: 0.28
+    boxOffset: {x: 0.75, y: 0.92}
+    boxSize: {x: 1.1, y: 1.85}
+    extraBoxOffset: {x: 0, y: 0}
+    extraBoxSize: {x: 0, y: 0}
     damage: 2
-    lungeSpeed: 3
-    lungeTime: 0.15
+    lungeSpeed: 0
+    lungeTime: 0
   sprintOpener:
     animation: SprintAttack
     duration: 0.3
@@ -10020,6 +10020,9 @@ MonoBehaviour:
     lungeSpeed: 7.3
     lungeTime: 0.28
   comboWindow: 0.3
+  attackSpeed: 1.5
+  finisherLinger: 0.12
+  comboRecovery: 0.25
   enemyLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -10050,6 +10053,7 @@ MonoBehaviour:
   groundCheckDistance: 0.1
   maxSlopeAngle: 50
   slopeSnapDistance: 0.4
+  lookHoldTime: 0.5
 --- !u!95 &2938877390550215785
 Animator:
   serializedVersion: 7
@@ -10171,30 +10175,6 @@ MonoBehaviour:
   glowFront: {fileID: 194163528261338851}
   aura: {fileID: 6289660559484795721}
   body: {fileID: 1971565923787993997}
-  centre: {x: 0, y: 0.6}
-  moteCount: 24
-  absorbedPerTen: 4
-  orbitRadius: {x: 0.5, y: 0.8}
-  orbitTilt: 0.3
-  orbitSpeed: 400
-  startHeight: {x: 0.1, y: 1.05}
-  rise: 0.3
-  moteLife: {x: 0.5, y: 0.75}
-  moteSize: 0.09
-  absorbedSize: 0.14
-  trailTime: 0.2
-  glowSize: 1.7
-  glowBackAlpha: 0.42
-  glowFrontAlpha: 0.16
-  absorbFlash: 0.25
-  flashFade: 5
-  releaseFlash: 1.6
-  auraStartSize: 0.9
-  auraEndSize: 4.2
-  auraAlpha: 0.9
-  burstSparks: 18
-  burstSpeed: {x: 2.5, y: 5}
-  cancelFade: 0.12
 --- !u!1 &4210591027354316458
 GameObject:
   m_ObjectHideFlags: 0

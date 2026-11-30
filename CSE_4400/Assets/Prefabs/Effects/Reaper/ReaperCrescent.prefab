@@ -105,7 +105,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1c595cbfb62b71f4aab3c9729b206994, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MagicOrb
-  speed: 9
+  speed: 6.3
   radius: 0.35
   damage: 2
   lifetime: 4

@@ -343,7 +343,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ReaperBoss
   dashWindup: 0.45
-  dashSpeed: 15
+  dashSpeed: 11
   maxDashTime: 0.9
   dashStopGap: 1.7
   raiseTime: 0.3
@@ -391,19 +391,19 @@ MonoBehaviour:
   wisps: 0300000004000000
   wispGap: 0.18
   wispFan: 35
-  wallDashSpeed: 28
-  wallMargin: 1.2
-  maxWallDash: 9
+  wallDashSpeed: 19.5
+  wallMargin: 1
+  maxWallDash: 6.2
   leapHeight: 2.4
   leapTime: 0.35
   fallTime: 0.3
-  throwSpeed: 26.25
+  throwSpeed: 20
   throwOvershoot: 2.2
   throwMinHeight: 0.6
-  returnSpeed: 22.75
+  returnSpeed: 15.6
   scytheHitRadius: 0.75
   scytheDamage: 3
-  rushSpeed: 32
+  rushSpeed: 22
   rushStopGap: 1.4
   maxRushTime: 3
   blastTell:
@@ -421,7 +421,7 @@ MonoBehaviour:
   arenaLeft: 278
   arenaRight: 338.8
   hoverHeight: 0.95
-  wakeDistance: 13
+  wakeDistance: 8.5
   lockCamera: 1
   restTime:
   - 1.1
@@ -434,12 +434,12 @@ MonoBehaviour:
   fireWeight: 0.9
   wispWeight: 0.9
   throwWeight: 1
-  preferredMin: 3.5
-  preferredMax: 7
-  driftSpeed: 2.6
+  preferredMin: 3
+  preferredMax: 5
+  driftSpeed: 2
   crowdDistance: 1.8
   crowdTime: 0.6
-  fadeDistance: 6
+  fadeDistance: 4.6
   fadePuff: {fileID: 7416933018637853712, guid: 928dffdb454a4594dbef55edb3f50174, type: 3}
   canEnrage: 1
   enrageTime: 1.2

@@ -5,7 +5,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     // The modes the player can be in
-    private enum State { Normal, Dashing, WallLatched, LedgeHang, LedgeClimb, Attacking, Parrying, Healing, Hurt, Dead }
+    private enum State { Normal, Dashing, WallLatched, LedgeHang, LedgeClimb, Attacking, Parrying, Healing, Resting, Hurt, Dead }
 
     // One swing of the combo
     [System.Serializable]
@@ -133,14 +133,13 @@ public class PlayerController : MonoBehaviour
             boxOffset = new Vector2(0.33f, 0.65f), boxSize = new Vector2(2.45f, 1.1f),
             damage = 1,
         },
-        // Finisher: harder hit with a small step forward and a longer recovery
+        // Finisher (groupmate's overhead slash, 4 frames at 14 fps): wind-up, blade overhead, big arc in front, low follow-through
         new ComboHit
         {
-            animation = "Attack3", duration = 0.36f, hitStart = 0.06f, hitEnd = 0.18f,
-            // Front box = the cut down to the ground; extra box = the arc passing over his head
-            boxOffset = new Vector2(0.8f, 0.7f), boxSize = new Vector2(0.96f, 1.45f),
-            extraBoxOffset = new Vector2(0.35f, 1.7f), extraBoxSize = new Vector2(1.3f, 0.6f),
-            damage = 2, lungeSpeed = 3f, lungeTime = 0.15f,
+            animation = "Attack3", duration = 0.4f, hitStart = 0.15f, hitEnd = 0.28f,
+            // The arc in front, from head height down to the ground (frames 3-4: 0.2 to 1.3 u ahead, up to 1.85 u)
+            boxOffset = new Vector2(0.75f, 0.92f), boxSize = new Vector2(1.1f, 1.85f),
+            damage = 2,
         },
     };
 
@@ -155,6 +154,16 @@ public class PlayerController : MonoBehaviour
 
     // Seconds after a swing ends that another press still continues the combo
     [SerializeField] private float comboWindow = 0.3f;
+
+    // Speed of every sword swing (ground combo, sprint attack, air slash): swings, hit windows and animations together
+    // (the times in `combo` are at speed 1); the parry is not affected
+    [SerializeField] private float attackSpeed = 1.5f;
+
+    // After the combo's last hit (real seconds, not sped up): its last frame lingers this long, then no sword swing can
+    // start for this long (moving, jumping, rolling, healing and parrying are free again)
+    [SerializeField] private float finisherLinger = 0.12f;
+    [SerializeField] private float comboRecovery = 0.25f;
+    private float comboRecoveryTimer;
 
     // Which layers the swing can hit
     [SerializeField] private LayerMask enemyLayer;
@@ -274,6 +283,22 @@ public class PlayerController : MonoBehaviour
     private bool shiftDashed;
     private bool downHeld;
     private bool upHeld;
+
+    // Looking up/down: hold W or S this long while standing still on the ground, then the camera shifts (CameraFollow)
+    [SerializeField] private float lookHoldTime = 0.5f;
+    private float lookTimer;
+    private int lookDir;
+
+    // 1 = looking up, -1 = looking down, 0 = not looking
+    public int LookDirection => CameraCanPan && lookTimer >= lookHoldTime ? lookDir : 0;
+
+    // Set by the camera: false where it doesn't pan (locked on a boss, a fixed arena)
+    public bool CameraCanPan { get; set; }
+
+    // How long W has been held, moving or not: a parry needs a fresh press (at most lookHoldTime ago), so W can't be held
+    // down in anticipation
+    private float upHeldTime;
+    private bool FreshUp => upHeld && upHeldTime <= lookHoldTime;
     private bool attackPressed;
     private bool healPressed;
 
@@ -373,11 +398,44 @@ public class PlayerController : MonoBehaviour
     // A boss counted its swing as parried: like a deflected orb, no whiff lockout for this parry
     public void ParryLanded()
     {
-        if (state == State.Parrying) parryDeflected = true;
+        if (state == State.Parrying) ParryCaught();
     }
+
+    // This parry caught something: no whiff lockout, and the success sound plays once
+    private void ParryCaught()
+    {
+        if (!parryDeflected && Sound != null) Sound.PlaySFX(Sound.parrySuccess);
+        parryDeflected = true;
+    }
+
+    // The scene-spanning sound player (null when a scene is opened without one)
+    private static SoundManager Sound => SoundManager.instance;
+
+    // Seconds in the air, so only a real fall (not a one-tick bump) makes a landing sound
+    private float airTime;
+    private const float landingSoundAirTime = 0.12f;
 
     // Cutscenes and scene transitions switch the controls off; physics and animation keep running
     public bool InputLocked { get; set; }
+
+    // While locked: walk this way on his own (-1..1; walking in or out of a scene)
+    public float ScriptedMove { get; set; }
+
+    // A rest spot can sit him down only when he's standing on the ground in control
+    public bool CanRest => state == State.Normal && isGrounded && !InputLocked && !PauseMenu.BlocksInput && !Grabbed;
+    public bool IsResting => state == State.Resting;
+
+    // Sit down (called by a RestSpot); any move, jump, roll, attack or heal key stands him back up
+    public void Rest()
+    {
+        if (!CanRest) return;
+        state = State.Resting;
+        comboWindowTimer = 0f;
+        rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+    }
+
+    // A rest spot that restores the flask: heal charges back to full
+    public void RefillHealCharges() => healCharges = maxHealCharges;
 
     // Held by an enemy grab (the Arch Demon's ram): shows the Hit pose the whole time
     public bool Grabbed { get; set; }
@@ -427,7 +485,7 @@ public class PlayerController : MonoBehaviour
         // Controls off (cutscene, or the pause menu is up): act as if nothing is pressed (a Shift held through it won't roll on release)
         if (InputLocked || PauseMenu.BlocksInput)
         {
-            moveInput = 0f;
+            moveInput = InputLocked && !PauseMenu.BlocksInput ? ScriptedMove : 0f;
             jumpHeld = downHeld = upHeld = sprintHeld = false;
             jumpBufferCounter = 0f;
             dashPressed = attackPressed = healPressed = false;
@@ -473,6 +531,8 @@ public class PlayerController : MonoBehaviour
         // Remember a heal press (R) until physics uses it
         if (kb.rKey.wasPressedThisFrame) healPressed = true;
 
+        LockWhileLooking();
+
         // Face the direction of travel (not while on a wall or ledge)
         if (moveInput != 0f && state == State.Normal) SetFacing((int)Mathf.Sign(moveInput));
 
@@ -495,6 +555,7 @@ public class PlayerController : MonoBehaviour
             case State.Attacking: next = CurrentHit.animation; break;
             case State.Parrying: next = parryAnimation; break;
             case State.Healing: next = "Idle"; break;
+            case State.Resting: next = "Sit"; break;
             case State.Hurt: next = "Hit"; break;
             case State.Dead: next = "Death"; break;
             default:
@@ -517,6 +578,7 @@ public class PlayerController : MonoBehaviour
     private float AnimationSpeed(string clip)
     {
         if (clip == "Roll" && rollClipLength > 0f) return rollClipLength / rollDuration;
+        if (state == State.Attacking && !Grabbed) return attackSpeed;
         if (clip == "Run") return sprintHeld ? sprintAnimationSpeed : runAnimationSpeed;
         return 1f;
     }
@@ -524,12 +586,16 @@ public class PlayerController : MonoBehaviour
     // Run the current mode on the physics tick
     private void FixedUpdate()
     {
+        LockWhileLooking();
+        upHeldTime = upHeld ? upHeldTime + Time.fixedDeltaTime : 0f;
+
         // Tick timers
         dashCooldownTimer -= Time.fixedDeltaTime;
         wallJumpLockTimer -= Time.fixedDeltaTime;
         wallRelatchTimer -= Time.fixedDeltaTime;
         ledgeRegrabTimer -= Time.fixedDeltaTime;
         comboWindowTimer -= Time.fixedDeltaTime;
+        comboRecoveryTimer -= Time.fixedDeltaTime;
         parryCooldownTimer -= Time.fixedDeltaTime;
         rollCooldownTimer -= Time.fixedDeltaTime;
         rollInvulnerableTimer -= Time.fixedDeltaTime;
@@ -548,7 +614,7 @@ public class PlayerController : MonoBehaviour
         }
 
         // Slope gravity is only for standing/running in Normal: any other mode gets normal gravity back
-        if (slopeHold && state != State.Normal && state != State.Attacking && state != State.Parrying && state != State.Healing)
+        if (slopeHold && state != State.Normal && state != State.Attacking && state != State.Parrying && state != State.Healing && state != State.Resting)
         {
             rb.gravityScale = defaultGravityScale;
             slopeHold = false;
@@ -561,6 +627,16 @@ public class PlayerController : MonoBehaviour
             isGrounded = SnapToGround();
         groundedLastTick = isGrounded;
         jumpedThisTick = false;
+
+        // Landing sound after a real drop; hanging on a wall or ledge restarts the count
+        if (isGrounded)
+        {
+            if (airTime >= landingSoundAirTime && Sound != null) Sound.PlaySFX(Sound.landing);
+            airTime = 0f;
+        }
+        else if (state == State.WallLatched || state == State.LedgeHang || state == State.LedgeClimb) airTime = 0f;
+        else airTime += Time.fixedDeltaTime;
+
         if (rb.linearVelocity.y <= 0f) launched = false;
         if (isGrounded)
         {
@@ -580,14 +656,36 @@ public class PlayerController : MonoBehaviour
             case State.Attacking: TickAttack(); break;
             case State.Parrying: TickParry(); break;
             case State.Healing: TickHeal(); break;
+            case State.Resting: TickRest(); break;
             case State.Hurt: TickHurt(); break;
             case State.Dead: TickDead(); break;
         }
+
+        TickLook();
 
         // Consume one-shot presses either way
         dashPressed = false;
         attackPressed = false;
         healPressed = false;
+    }
+
+    // While the camera is panned he can't do anything: no moving, jumping, rolling, attacking, parrying or healing
+    private void LockWhileLooking()
+    {
+        if (LookDirection == 0) return;
+        moveInput = 0f;
+        jumpBufferCounter = 0f;
+        dashPressed = attackPressed = healPressed = sprintHeld = false;
+    }
+
+    // Count how long W or S has been held while standing (or sitting) still; anything else resets it
+    private void TickLook()
+    {
+        int dir = (upHeld ? 1 : 0) - (downHeld ? 1 : 0);
+        bool still = isGrounded && moveInput == 0f && (state == State.Normal || state == State.Resting);
+        if (dir == 0 || dir != lookDir || !still) lookTimer = 0f;
+        else lookTimer += Time.fixedDeltaTime;
+        lookDir = dir;
     }
 
     // Normal running and jumping
@@ -617,15 +715,19 @@ public class PlayerController : MonoBehaviour
         // Attack: W held on the ground parries; otherwise continue the combo inside its window, or start fresh
         if (attackPressed)
         {
-            if (upHeld && isGrounded)
+            if (FreshUp && isGrounded)
             {
                 // Still cooling down from the last parry: the press does nothing
                 if (parryCooldownTimer <= 0f) StartParry();
                 return;
             }
-            bool continues = comboWindowTimer > 0f && comboCanChain && isGrounded && comboIndex < combo.Length - 1;
-            StartAttack(continues ? comboIndex + 1 : 0);
-            return;
+            // Still recovering from a full combo: the press does nothing
+            if (comboRecoveryTimer <= 0f)
+            {
+                bool continues = comboWindowTimer > 0f && comboCanChain && isGrounded && comboIndex < combo.Length - 1;
+                StartAttack(continues ? comboIndex + 1 : 0);
+                return;
+            }
         }
 
         // Grab a ledge if airborne and one is in range
@@ -688,6 +790,7 @@ public class PlayerController : MonoBehaviour
     public void Launch(float upSpeed)
     {
         if (state == State.Dead) return;
+        if (Sound != null) Sound.PlaySFX(Sound.jumpSound);
         if (state != State.Normal && state != State.Attacking) ResetPhysicsState();
         state = State.Normal;
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, upSpeed);
@@ -698,6 +801,7 @@ public class PlayerController : MonoBehaviour
     // Set upward velocity and consume the jump inputs
     private void DoJump(float force)
     {
+        if (Sound != null) Sound.PlaySFX(Sound.jumpSound);
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, force);
         jumpBufferCounter = 0f;
         coyoteCounter = 0f;
@@ -707,6 +811,7 @@ public class PlayerController : MonoBehaviour
     // Enter dash mode: a roll on the ground, a fixed-speed gravity-free dash in the air
     private void StartDash()
     {
+        if (Sound != null) Sound.PlaySFX(Sound.rolling);
         state = State.Dashing;
         rolling = isGrounded;
         if (!isGrounded) airJumpsLeft--;
@@ -762,7 +867,7 @@ public class PlayerController : MonoBehaviour
         if (attackAfterDash)
         {
             attackAfterDash = false;
-            StartAttack(0);
+            if (comboRecoveryTimer <= 0f) StartAttack(0);
         }
     }
 
@@ -793,6 +898,7 @@ public class PlayerController : MonoBehaviour
         {
             jumpBufferCounter = 0f;
             ExitWallLatch();
+            if (Sound != null) Sound.PlaySFX(Sound.jumpSound);
             rb.linearVelocity = new Vector2(-wallDir * wallJumpHorizontal, wallJumpVertical);
             wallJumpLockTimer = wallJumpInputLock;
             SetFacing(-wallDir);
@@ -864,6 +970,7 @@ public class PlayerController : MonoBehaviour
 
             // Enter hang mode (no hang time if we didn't get pulled up)
             state = State.LedgeHang;
+            if (Sound != null) Sound.PlaySFX(Sound.mantling_ledge);
             wallDir = dir;
             SetFacing(dir);
             ledgeTimer = snapped ? ledgeHangTime : 0f;
@@ -895,6 +1002,7 @@ public class PlayerController : MonoBehaviour
         {
             jumpBufferCounter = 0f;
             LeaveLedge();
+            if (Sound != null) Sound.PlaySFX(Sound.jumpSound);
             rb.linearVelocity = new Vector2(0f, jumpForce);
             return;
         }
@@ -904,6 +1012,7 @@ public class PlayerController : MonoBehaviour
         if (ledgeTimer <= 0f)
         {
             state = State.LedgeClimb;
+            if (Sound != null) Sound.PlaySFX(Sound.climbing);
             ledgeTimer = 0f;
             rb.bodyType = RigidbodyType2D.Kinematic;
         }
@@ -943,6 +1052,8 @@ public class PlayerController : MonoBehaviour
     // Start one hit of the combo: face the held direction, start the swing timer (a new combo from a ground sprint opens with the sprint attack)
     private void StartAttack(int index)
     {
+        // Each combo hit has its own swing sound
+        if (Sound != null) Sound.PlaySFX(index == 0 ? Sound.attack1 : index == 1 ? Sound.attack2 : Sound.attack3);
         if (index == 0) sprintOpening = isGrounded && sprintHeld && moveInput != 0f;
         state = State.Attacking;
         comboIndex = index;
@@ -958,7 +1069,7 @@ public class PlayerController : MonoBehaviour
     private float LungeVelocity(ComboHit hit)
     {
         if (hit.lungeSpeed <= 0f || hit.lungeTime <= 0f) return 0f;
-        float left = Mathf.Clamp01(1f - attackTimer / hit.lungeTime);
+        float left = Mathf.Clamp01(1f - attackTimer / attackSpeed / hit.lungeTime);
         return facing * hit.lungeSpeed * left * left;
     }
 
@@ -966,7 +1077,7 @@ public class PlayerController : MonoBehaviour
     private void TickAttack()
     {
         var hit = CurrentHit;
-        attackTimer += Time.fixedDeltaTime;
+        attackTimer += Time.fixedDeltaTime * attackSpeed;
 
         // A press mid-swing queues the next hit
         if (attackPressed && comboCanChain && comboIndex < combo.Length - 1) comboQueued = true;
@@ -981,7 +1092,9 @@ public class PlayerController : MonoBehaviour
             if (hit.extraBoxSize != Vector2.zero) HitBox(BoxCenter(hit.extraBoxOffset), hit.extraBoxSize, hit.damage + damageBonus, true);
         }
 
-        if (attackTimer < hit.duration) return;
+        // The last hit holds its final frame a moment longer
+        bool finisher = comboIndex == combo.Length - 1;
+        if (attackTimer < hit.duration + (finisher ? finisherLinger * attackSpeed : 0f)) return;
 
         if (comboQueued && isGrounded)
         {
@@ -990,11 +1103,13 @@ public class PlayerController : MonoBehaviour
         }
         state = State.Normal;
         comboWindowTimer = comboWindow;
+        if (finisher) comboRecoveryTimer = comboRecovery;
     }
 
     // Start the upswing parry: plant the feet, face the held direction, open a fresh swing
     private void StartParry()
     {
+        if (Sound != null) Sound.PlaySFX(Sound.parry);
         state = State.Parrying;
         parryTimer = 0f;
         parryDeflected = false;
@@ -1014,7 +1129,7 @@ public class PlayerController : MonoBehaviour
         {
             Vector2 center = BoxCenter(parryBoxOffset);
             HitBox(center, parryBoxSize, ParryDamage);
-            if (DeflectOrbs(center, parryBoxSize)) parryDeflected = true;
+            if (DeflectOrbs(center, parryBoxSize)) ParryCaught();
         }
 
         float end = parryDuration + (parryDeflected ? 0f : parryWhiffLock);
@@ -1028,6 +1143,7 @@ public class PlayerController : MonoBehaviour
     // Start the heal: plant the feet and start gathering light
     private void StartHeal()
     {
+        if (Sound != null) Sound.PlaySFX(Sound.heal);
         state = State.Healing;
         healTimer = 0f;
         healApplied = false;
@@ -1080,6 +1196,36 @@ public class PlayerController : MonoBehaviour
         {
             healEffectOn = false;
             state = State.Normal;
+        }
+    }
+
+    // Sitting at a rest spot: hold still; any action key stands him up and acts on this same tick
+    private void TickRest()
+    {
+        bool getUp = Grabbed || !isGrounded || moveInput != 0f || jumpBufferCounter > 0f
+                     || dashPressed || attackPressed || healPressed;
+        if (getUp)
+        {
+            state = State.Normal;
+            if (!Grabbed) TickNormal();
+            return;
+        }
+
+        // On a slope gravity goes off so he doesn't slide (as when standing in Normal)
+        if (OnSlope())
+        {
+            rb.linearVelocity = Vector2.zero;
+            rb.gravityScale = 0f;
+            slopeHold = true;
+        }
+        else
+        {
+            if (slopeHold)
+            {
+                rb.gravityScale = defaultGravityScale;
+                slopeHold = false;
+            }
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
         }
     }
 
@@ -1147,6 +1293,7 @@ public class PlayerController : MonoBehaviour
     // Hit: leave any mode cleanly, get knocked back, lose control briefly
     private void OnDamaged(int amount, Vector2 pushDir)
     {
+        if (Sound != null) Sound.PlaySFX(Sound.takeDamage);
         // A parry cut short by a hit still has to cool down
         if (state == State.Parrying) parryCooldownTimer = parryCooldown;
         ResetPhysicsState();
@@ -1170,6 +1317,7 @@ public class PlayerController : MonoBehaviour
     // Enemy bodies stop being solid, so a corpse can't be left standing on top of one
     private void OnDied()
     {
+        if (Sound != null) Sound.PlaySFX(Sound.death);
         ResetPhysicsState();
         SetPhasing(true);
         state = State.Dead;

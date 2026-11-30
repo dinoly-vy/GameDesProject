@@ -37,7 +37,7 @@ public partial class ReaperBoss : MonoBehaviour, IBossBar, IPostureTarget
 
     [Header("Start")]
     // The fight starts when the player comes this close (horizontally)
-    [SerializeField] private float wakeDistance = 13f;
+    [SerializeField] private float wakeDistance = 8.5f;
 
     // Albert, 2026-11-19: once awake the camera locks (centred between the two) until the boss is beaten; invisible
     // barriers at the screen edges keep the knight on screen and the boss keeps itself inside them
@@ -56,15 +56,15 @@ public partial class ReaperBoss : MonoBehaviour, IBossBar, IPostureTarget
     [SerializeField] private float throwWeight = 1f;
 
     // While resting it drifts to stay between these distances from the player
-    [SerializeField] private float preferredMin = 3.5f;
-    [SerializeField] private float preferredMax = 7f;
-    [SerializeField] private float driftSpeed = 2.6f;
+    [SerializeField] private float preferredMin = 3f;
+    [SerializeField] private float preferredMax = 5f;
+    [SerializeField] private float driftSpeed = 2f;
 
     [Header("Fade away (repositioning)")]
     // Hugging it this close for this long makes it fade out and reappear fadeDistance from the player
     [SerializeField] private float crowdDistance = 1.8f;
     [SerializeField] private float crowdTime = 0.6f;
-    [SerializeField] private float fadeDistance = 6f;
+    [SerializeField] private float fadeDistance = 4.6f;
     [SerializeField] private GameObject fadePuff;
 
     // DASH TRAIL (commented out on Albert's request, 2026-11-19; uncomment this, the block in ReapingDash and FadingGhost.cs)

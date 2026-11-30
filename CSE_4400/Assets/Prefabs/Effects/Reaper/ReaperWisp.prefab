@@ -116,13 +116,13 @@ MonoBehaviour:
   artAngle: 270
   lockFlash: {r: 0.8, g: 1, b: 0.8, a: 1}
   lockFlashTime: 0.15
-  launchSpeed: 7
+  launchSpeed: 5.5
   launchTime: 0.2
   turnRate: 420
   arcTime: 0.55
   hoverSpeed: 0.25
   aimTime: 0.5
-  strikeSpeed: 16
+  strikeSpeed: 11.5
   lifetime: 6
   damage: 2
   radius: 0.25

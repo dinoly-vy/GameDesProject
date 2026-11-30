@@ -8,7 +8,7 @@ public partial class ReaperBoss
     [Header("Reaping Dash (parryable swing)")]
     // Pull back before the dash (the tell), then fly at this speed until this far from the player (or at most maxDashTime)
     [SerializeField] private float dashWindup = 0.45f;
-    [SerializeField] private float dashSpeed = 15f;
+    [SerializeField] private float dashSpeed = 11f;
     [SerializeField] private float maxDashTime = 0.9f;
     [SerializeField] private float dashStopGap = 1.7f;
 

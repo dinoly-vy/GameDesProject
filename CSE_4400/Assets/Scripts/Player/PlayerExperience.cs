@@ -22,7 +22,24 @@ public class PlayerExperience : MonoBehaviour
     private static int savedLevel = -1, savedXp;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    private static void ClearSaved() => savedLevel = -1;
+    private static void ClearSaved() => savedLevel = stashedLevel = -1;
+
+    // Progress put aside while in a boss room that uses its own level (-1 = nothing)
+    private static int stashedLevel = -1, stashedXp;
+
+    public void Stash()
+    {
+        stashedLevel = level;
+        stashedXp = xp;
+    }
+
+    // Leaving the boss room: the next scene gets the put-aside progress back
+    public static void RestoreStash()
+    {
+        if (stashedLevel < 1) return;
+        savedLevel = stashedLevel;
+        savedXp = stashedXp;
+    }
 
     public void SaveProgress()
     {

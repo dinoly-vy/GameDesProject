@@ -9,6 +9,13 @@ public class CameraFollow : MonoBehaviour
     // Seconds to catch up to the target
     [SerializeField] private float smoothTime = 0.15f;
 
+    [Header("Looking up / down")]
+    // How far the view shifts while the player holds W or S, and how softly it gets there and back
+    [SerializeField] private float lookDistance = 3.5f;
+    [SerializeField] private float lookSmoothTime = 0.25f;
+    private PlayerController lookPlayer;
+    private float lookOffset, lookVelocity;
+
     [Header("Stage edges")]
     // Stop following at the stage's ends, so the view never shows past them
     [SerializeField] private bool useBounds;
@@ -17,6 +24,8 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private float rightEdge = 100f;
     // Lowest world y the view may show (keeps the bottom of the ground out of sight)
     [SerializeField] private float bottomEdge = -100f;
+    // Highest world y the view may show (a shaft that leads up and out)
+    [SerializeField] private float topEdge = 100000f;
 
     // Scratch memory SmoothDamp needs between frames
     private Vector3 velocity;
@@ -42,6 +51,11 @@ public class CameraFollow : MonoBehaviour
 
     public void Unlock() => locked = false;
 
+    private void OnDisable()
+    {
+        if (lookPlayer != null) lookPlayer.CameraCanPan = false;
+    }
+
     // Screen shake (ImpactFeedback): strength in world units, fading over its time; runs on real time so it shakes
     // through a hit-stop
     private static float shakeStrength, shakeTime, shakeLeft;
@@ -61,6 +75,7 @@ public class CameraFollow : MonoBehaviour
     private void Awake()
     {
         cam = GetComponent<Camera>();
+        if (target != null) lookPlayer = target.GetComponent<PlayerController>();
         // With stage edges, start already in place (no pan at load; parallax layers record this spot in Start)
         if (useBounds && target != null && cam != null)
             transform.position = Clamp(new Vector3(target.position.x + offset.x, target.position.y + offset.y, transform.position.z));
@@ -74,6 +89,17 @@ public class CameraFollow : MonoBehaviour
         velocity = Vector3.zero;
     }
 
+    // Jump straight to the target (it was just moved to a scene entry)
+    public void Snap()
+    {
+        if (target == null) return;
+        var spot = new Vector3(target.position.x + offset.x, target.position.y + offset.y, transform.position.z);
+        followPosition = cam != null ? Clamp(spot) : spot;
+        transform.position = followPosition;
+        velocity = Vector3.zero;
+        lookOffset = lookVelocity = 0f;
+    }
+
     private void LateUpdate()
     {
         // Do nothing if no target is set
@@ -82,7 +108,13 @@ public class CameraFollow : MonoBehaviour
         // Calculate the target position with the offset (or the locked spot)
         Vector3 desired = locked ? lockPosition
             : new Vector3(target.position.x + offset.x, target.position.y + offset.y, transform.position.z);
-        if (useBounds && cam != null && !locked) desired = Clamp(desired);
+        // Looking up/down shifts the view (not while locked on a boss)
+        if (lookPlayer != null) lookPlayer.CameraCanPan = !locked;
+        int look = lookPlayer != null ? lookPlayer.LookDirection : 0;
+        // (not while paused: SmoothDamp breaks on a zero time step)
+        if (Time.deltaTime > 0f) lookOffset = Mathf.SmoothDamp(lookOffset, look * lookDistance, ref lookVelocity, lookSmoothTime);
+        if (!locked) desired.y += lookOffset;
+        if (cam != null && !locked) desired = Clamp(desired);
 
         // Smoothly move the camera towards that target position, then add any shake on top
         followPosition = Vector3.SmoothDamp(followPosition, desired, ref velocity, smoothTime);
@@ -101,10 +133,14 @@ public class CameraFollow : MonoBehaviour
     private Vector3 Clamp(Vector3 p)
     {
         float halfHeight = cam.orthographicSize;
+        // A hole out of the stage: the view stays put while the player drops out of it
+        float holeBottom = CameraLimit.BottomFor(target.position);
+        if (!float.IsNegativeInfinity(holeBottom)) p.y = Mathf.Max(p.y, holeBottom + halfHeight);
+        if (!useBounds) return p;
         float halfWidth = halfHeight * cam.aspect;
         float minX = leftEdge + halfWidth, maxX = rightEdge - halfWidth;
         p.x = minX <= maxX ? Mathf.Clamp(p.x, minX, maxX) : (leftEdge + rightEdge) * 0.5f;
-        p.y = Mathf.Max(p.y, bottomEdge + halfHeight);
+        p.y = Mathf.Max(Mathf.Min(p.y, topEdge - halfHeight), bottomEdge + halfHeight);
         return p;
     }
 }

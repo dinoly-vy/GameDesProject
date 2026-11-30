@@ -271,6 +271,8 @@ MonoBehaviour:
   intermissionTime: 3
   dashSpeed: 12
   dashStopDistance: 1.5
+  maxDashTime: 1.5
+  dashBlockedTime: 0.1
   slashWarningTime: 0.25
   slashProjectileSpeed: 8
   slashProjectileDuration: 2
@@ -381,8 +383,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDeath
   xpReward: 50
   evaporatePrefab: {fileID: 4433054174773775036, guid: 44d40c1e72a8bba47a584c92c7f42dbc, type: 3}
-  darkenTime: 0.25
-  fadeTime: 0.9
 --- !u!114 &93184599
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1659,6 +1659,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1214116811
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 120896274100354090, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_Name
+      value: SoundManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
 --- !u!1001 &1422780256
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2338,11 +2395,6 @@ MonoBehaviour:
   chip: {fileID: 1593356590}
   nameText: {fileID: 224218451}
   group: {fileID: 1976795016}
-  fillSpeed: 2
-  refillSpeed: 0.8
-  chipDelay: 0.5
-  chipSpeed: 0.7
-  fadeSpeed: 2
   introFillTime: 1.2
 --- !u!225 &1976795016
 CanvasGroup:
@@ -2445,3 +2497,4 @@ SceneRoots:
   - {fileID: 1422780256}
   - {fileID: 925102568}
   - {fileID: 1758613863}
+  - {fileID: 1214116811}

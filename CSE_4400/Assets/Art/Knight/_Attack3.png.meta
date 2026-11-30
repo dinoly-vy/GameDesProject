@@ -231,30 +231,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e52824cabcd60af448715be7c4315b6a
-      internalID: -1784697339
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Attack3_5
-      rect:
-        serializedVersion: 2
-        x: 600
-        y: 0
-        width: 120
-        height: 80
-      alignment: 9
-      pivot: {x: 0.45, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: bd60019258b5d9341acc94c3a3ebbaaf
-      internalID: -937088787
+      spriteID: 4d70da1aa28fc644ca67ad1bb99f43bd
+      internalID: -414468119
       vertices: []
       indices: 
       edges: []
@@ -277,8 +255,7 @@ TextureImporter:
       Attack3_1: 1042729195
       Attack3_2: -32521523
       Attack3_3: 1879742008
-      Attack3_4: -1784697339
-      Attack3_5: -937088787
+      Attack3_4: -414468119
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

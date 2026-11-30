@@ -6,11 +6,11 @@ public partial class ReaperBoss
 {
     [Header("Scythe Throw + soul blast")]
     // Untouchable dash to the nearer wall (stops this far from the arena edge)
-    [SerializeField] private float wallDashSpeed = 28f;
-    [SerializeField] private float wallMargin = 1.2f;
+    [SerializeField] private float wallDashSpeed = 19.5f;
+    [SerializeField] private float wallMargin = 1f;
 
     // ...but never more than this far in one go (the cave is 63 units wide; keeps it on screen)
-    [SerializeField] private float maxWallDash = 9f;
+    [SerializeField] private float maxWallDash = 6.2f;
 
     // Leap up, throw at the top, drop back to the floor
     [SerializeField] private float leapHeight = 2.4f;
@@ -20,16 +20,16 @@ public partial class ReaperBoss
     // The scythe flies through where the player was and turns throwOvershoot units past them, measured sideways (2.2 =
     // about half the knight's roll, Albert 2026-11-19), then comes straight back along that height (never lower than
     // throwMinHeight over the floor) to the boss; it spins and hurts on the way out and back
-    [SerializeField] private float throwSpeed = 26.25f;
+    [SerializeField] private float throwSpeed = 20f;
     [SerializeField] private float throwOvershoot = 2.2f;
     [SerializeField] private float throwMinHeight = 0.6f;
-    [SerializeField] private float returnSpeed = 22.75f;
+    [SerializeField] private float returnSpeed = 15.6f;
     [SerializeField] private float scytheHitRadius = 0.75f;
     [SerializeField] private int scytheDamage = 3;
 
     // From the scythe's turn: rush at the player (re-aimed every frame) while channelling, stop this far in front once
     // the scythe is back in hand, glint, then blast (parryable); the player takes one hit at most from scythe + blast
-    [SerializeField] private float rushSpeed = 32f;
+    [SerializeField] private float rushSpeed = 22f;
     [SerializeField] private float rushStopGap = 1.4f;
     [SerializeField] private float maxRushTime = 3f;
     [SerializeField] private float[] blastTell = { 0.5f, 0.4f };

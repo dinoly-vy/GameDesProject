@@ -47,5 +47,10 @@ public class BossArenaIntro : MonoBehaviour
         // Fight!
         if (boss != null) boss.StartFight();
         controller.InputLocked = false;
+
+        // Beaten: the way back up through the ceiling opens
+        if (boss == null) yield break;
+        yield return new WaitUntil(() => boss == null || boss.IsDead);
+        if (ceilingCap != null) ceilingCap.enabled = false;
     }
 }

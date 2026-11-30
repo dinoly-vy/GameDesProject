@@ -292,6 +292,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
   factor: 0.9
+  separateVertical: 0
+  verticalFactor: 0.9
 --- !u!212 &284403964
 SpriteRenderer:
   serializedVersion: 2
@@ -600,6 +602,108 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3324910538384309, guid: a4a191a6880a43c4dafb7cdde1925816, type: 3}
   m_PrefabInstance: {fileID: 464529259}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &478298241
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 478298243}
+  - component: {fileID: 478298242}
+  m_Layer: 0
+  m_Name: LevelMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &478298242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478298241}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8aa7f94519f043b3afc877f25fec410, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelMusic
+  levelMusic: {fileID: 8300000, guid: 7107b4cf875f24ba99e09b3a6eba1713, type: 3}
+--- !u!4 &478298243
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478298241}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &622201484
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 120896274100354090, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_Name
+      value: SoundManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5015240562484465948, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 14ba5e3b7a2f7894c928ba34eb5c3d3e, type: 3}
 --- !u!1001 &688598510
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1164,6 +1268,7 @@ GameObject:
   - component: {fileID: 1080281787}
   - component: {fileID: 1080281786}
   - component: {fileID: 1080281785}
+  - component: {fileID: 1080281788}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1186,6 +1291,10 @@ MonoBehaviour:
   target: {fileID: 322718317}
   offset: {x: 0, y: 1.5}
   smoothTime: 0.15
+  useBounds: 0
+  leftEdge: -10
+  rightEdge: 100
+  bottomEdge: -100
 --- !u!20 &1080281786
 Camera:
   m_ObjectHideFlags: 0
@@ -1253,6 +1362,14 @@ Transform:
   - {fileID: 2115949156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!81 &1080281788
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1080281784}
+  m_Enabled: 1
 --- !u!1 &1094414990
 GameObject:
   m_ObjectHideFlags: 0
@@ -1390,6 +1507,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
   factor: 0.85
+  separateVertical: 0
+  verticalFactor: 0.9
 --- !u!212 &1234132760
 SpriteRenderer:
   serializedVersion: 2
@@ -2104,6 +2223,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
   factor: 0.3
+  separateVertical: 0
+  verticalFactor: 0.9
 --- !u!212 &1595986101
 SpriteRenderer:
   serializedVersion: 2
@@ -2287,6 +2408,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
   factor: 0.65
+  separateVertical: 0
+  verticalFactor: 0.9
 --- !u!212 &1708876567
 SpriteRenderer:
   serializedVersion: 2
@@ -2969,6 +3092,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
   factor: 0.45
+  separateVertical: 0
+  verticalFactor: 0.9
 --- !u!212 &2146357608
 SpriteRenderer:
   serializedVersion: 2
@@ -3039,3 +3164,5 @@ SceneRoots:
   - {fileID: 322718316}
   - {fileID: 1532802416}
   - {fileID: 324903969}
+  - {fileID: 622201484}
+  - {fileID: 478298243}
