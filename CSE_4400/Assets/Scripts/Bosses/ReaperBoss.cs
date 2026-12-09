@@ -43,6 +43,11 @@ public partial class ReaperBoss : MonoBehaviour, IBossBar, IPostureTarget
     // barriers at the screen edges keep the knight on screen and the boss keeps itself inside them
     [SerializeField] private bool lockCamera = true;
 
+    // Said once the camera locks, before the flame flares (Evely's BossEncounter2), and after its death, before the
+    // camera lets go (her AfterBoss2); empty = nothing
+    [SerializeField] private Conversation beforeFight;
+    [SerializeField] private Conversation afterDefeat;
+
     [Header("Fight flow")]
     // Seconds of rest between attacks, and the speed-up of tells and projectiles, for phase 1 and 2 (enraged)
     [SerializeField] private float[] restTime = { 1.1f, 0.7f };
@@ -143,6 +148,7 @@ public partial class ReaperBoss : MonoBehaviour, IBossBar, IPostureTarget
     private void Awake()
     {
         health = GetComponent<Health>();
+        if (DemoBuild.On) health.ScaleMax(DemoBuild.BossHealthScale);
         bodyCollider = GetComponent<Collider2D>();
         GetComponent<Rigidbody2D>().bodyType = RigidbodyType2D.Kinematic;
         if (body != null) anim = body.GetComponent<Animator>();
@@ -215,6 +221,7 @@ public partial class ReaperBoss : MonoBehaviour, IBossBar, IPostureTarget
         }
 
         if (lockCamera) LockArena();
+        yield return DialogueBox.Play(beforeFight);
         Play("Ignite");
         var bar = FindFirstObjectByType<BossHealthBar>();
         Coroutine intro = bar != null ? bar.StartCoroutine(bar.PlayIntro()) : null;
@@ -410,6 +417,7 @@ public partial class ReaperBoss : MonoBehaviour, IBossBar, IPostureTarget
 
         // The camera lets go once the robe has settled
         yield return new WaitForSeconds(1f);
+        yield return DialogueBox.Play(afterDefeat);
         UnlockArena();
     }
 

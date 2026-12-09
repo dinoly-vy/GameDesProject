@@ -106,7 +106,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Press F
+  m_text: Purify (F)
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ab536be91c3f38d4c969ce2d79603d0f, type: 2}
   m_sharedMaterial: {fileID: -6907859425140625960, guid: ab536be91c3f38d4c969ce2d79603d0f, type: 2}

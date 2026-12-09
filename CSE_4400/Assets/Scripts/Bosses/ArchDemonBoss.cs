@@ -86,6 +86,9 @@ public partial class ArchDemonBoss : MonoBehaviour, IBossBar
     [SerializeField] private float orbForward = 1.1f;
     [SerializeField] private float orbHeight = 0.8f;
 
+    // Said once it lies grey, before its power rises (Evely's AfterBoss1); empty = nothing
+    [SerializeField] private Conversation afterDefeat;
+
     // Look only, fixed in code (2026-11-19: visual details are hardcoded, gameplay values stay in the Inspector):
     // hover bob, the red hit flash, and the defeat (fall gravity, lying tilt in degrees, body centre over the floor,
     // seconds for the grey copy to fade in)
@@ -136,6 +139,7 @@ public partial class ArchDemonBoss : MonoBehaviour, IBossBar
     private void Awake()
     {
         health = GetComponent<Health>();
+        if (DemoBuild.On) health.ScaleMax(DemoBuild.BossHealthScale);
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
         body = GetComponent<Collider2D>();
@@ -390,6 +394,8 @@ public partial class ArchDemonBoss : MonoBehaviour, IBossBar
             grey.color = Color.white;
             sr.enabled = false;
         }
+
+        yield return DialogueBox.Play(afterDefeat);
 
         if (powerOrbPrefab != null)
         {

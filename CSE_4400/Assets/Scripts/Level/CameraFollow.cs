@@ -10,6 +10,8 @@ public class CameraFollow : MonoBehaviour
     [SerializeField] private float smoothTime = 0.15f;
 
     [Header("Looking up / down")]
+    // Off in a boss arena: holding W never pans the view (or locks the player)
+    [SerializeField] private bool allowLook = true;
     // How far the view shifts while the player holds W or S, and how softly it gets there and back
     [SerializeField] private float lookDistance = 3.5f;
     [SerializeField] private float lookSmoothTime = 0.25f;
@@ -109,8 +111,8 @@ public class CameraFollow : MonoBehaviour
         Vector3 desired = locked ? lockPosition
             : new Vector3(target.position.x + offset.x, target.position.y + offset.y, transform.position.z);
         // Looking up/down shifts the view (not while locked on a boss)
-        if (lookPlayer != null) lookPlayer.CameraCanPan = !locked;
-        int look = lookPlayer != null ? lookPlayer.LookDirection : 0;
+        if (lookPlayer != null) lookPlayer.CameraCanPan = !locked && allowLook;
+        int look = lookPlayer != null && allowLook ? lookPlayer.LookDirection : 0;
         // (not while paused: SmoothDamp breaks on a zero time step)
         if (Time.deltaTime > 0f) lookOffset = Mathf.SmoothDamp(lookOffset, look * lookDistance, ref lookVelocity, lookSmoothTime);
         if (!locked) desired.y += lookOffset;

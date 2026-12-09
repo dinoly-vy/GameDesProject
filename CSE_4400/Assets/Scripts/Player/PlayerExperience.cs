@@ -12,6 +12,7 @@ public class PlayerExperience : MonoBehaviour
     [SerializeField, Min(0)] private int xp;
 
     public int Level => level;
+    public int Xp => xp;
     public int XpToNextLevel => xpPerLevel * level;
     public float Progress => Mathf.Clamp01((float)xp / XpToNextLevel);
 
@@ -39,6 +40,14 @@ public class PlayerExperience : MonoBehaviour
         if (stashedLevel < 1) return;
         savedLevel = stashedLevel;
         savedXp = stashedXp;
+    }
+
+    // Loading a save: the next scene's player starts with this progress
+    public static void CarryIn(int savedLevelIn, int savedXpIn)
+    {
+        savedLevel = Mathf.Max(1, savedLevelIn);
+        savedXp = Mathf.Max(0, savedXpIn);
+        stashedLevel = -1;
     }
 
     public void SaveProgress()

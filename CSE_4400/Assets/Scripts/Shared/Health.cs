@@ -44,6 +44,13 @@ public class Health : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
     }
 
+    // Change the hit points before a fight (the demo build's weaker bosses); starts full
+    public void ScaleMax(float scale)
+    {
+        maxHealth = Mathf.Max(1, Mathf.RoundToInt(maxHealth * scale));
+        Current = maxHealth;
+    }
+
     // Count down invulnerability and blink while it lasts
     private void Update()
     {
@@ -97,6 +104,12 @@ public class Health : MonoBehaviour
         int before = Current;
         Current = Mathf.Min(maxHealth, Current + amount);
         return Current - before;
+    }
+
+    // Arriving in a new scene hurt (PlayerCarry): this many points below max, never dead
+    public void SetMissing(int missing)
+    {
+        Current = Mathf.Clamp(maxHealth - missing, 1, maxHealth);
     }
 
     // Back to full health, visible, no invulnerability

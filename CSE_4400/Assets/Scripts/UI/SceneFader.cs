@@ -51,6 +51,21 @@ public class SceneFader : MonoBehaviour
 
     public static void ReloadScene() => LoadScene(SceneManager.GetActiveScene().name);
 
+    // Fade the screen to a darkness (0 clear..1 black) without loading anything, on real time (a rest spot's dip to black)
+    public static IEnumerator FadeTo(float darkness, float seconds)
+    {
+        if (instance == null || instance.loading) yield break;
+        var g = instance.group;
+        float from = g.alpha;
+        for (float t = 0f; t < seconds; t += FrameTime())
+        {
+            if (instance == null || instance.loading) yield break;
+            g.alpha = Mathf.Lerp(from, darkness, Mathf.SmoothStep(0f, 1f, t / seconds));
+            yield return null;
+        }
+        g.alpha = darkness;
+    }
+
     private IEnumerator FadeOutAndLoad(string sceneName)
     {
         float from = group.alpha;

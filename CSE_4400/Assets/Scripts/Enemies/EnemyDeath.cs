@@ -22,6 +22,8 @@ public class EnemyDeath : MonoBehaviour
     {
         anim = GetComponent<Animator>();
         GetComponent<Health>().Died += OnDied;
+        // A health bar over its head while it's being hit (bosses have their own bar at the bottom)
+        if (GetComponent<IBossBar>() == null && GetComponent<EnemyHealthBar>() == null) gameObject.AddComponent<EnemyHealthBar>();
     }
 
     private void OnDied()

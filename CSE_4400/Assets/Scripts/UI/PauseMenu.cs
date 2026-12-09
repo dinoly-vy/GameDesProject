@@ -136,10 +136,11 @@ public class PauseMenu : MonoBehaviour
         TintLabels(videoButtons);
     }
 
-    // Not over the death screen or the "Power Absorbed" popup
+    // Not over the death screen, the "Power Absorbed" popup or a rest spot's menu
     private bool CanPause()
     {
         if (playerHealth != null && playerHealth.IsDead) return false;
+        if (RestMenu.BlocksPause || DialogueBox.IsOpen) return false;
         return abilityPopup == null || !abilityPopup.IsOpen;
     }
 

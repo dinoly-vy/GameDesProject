@@ -25,6 +25,8 @@ public class PlayerLevelStats : MonoBehaviour
     {
         int levelsGained = GetComponent<PlayerExperience>().Level - 1;
         for (int i = 0; i < levelsGained; i++) OnLeveledUp(i + 2);
+        // Then any damage carried in from the last level (after max health is final)
+        PlayerCarry.Apply(health, controller);
     }
 
     private void OnLeveledUp(int newLevel)

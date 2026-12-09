@@ -52580,6 +52580,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneEntry
   id: left
   direction: 1
+  fallIn: 0
 --- !u!1 &1774823943
 GameObject:
   m_ObjectHideFlags: 0
@@ -56794,7 +56795,7 @@ GameObject:
   - component: {fileID: 1924214116}
   - component: {fileID: 1924214115}
   m_Layer: 0
-  m_Name: To level_1.5
+  m_Name: To CaveRest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -56827,7 +56828,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ed5016abc1ac684e9e63dc16837e7b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneTransition
-  sceneName: level_1.5
+  sceneName: CaveRest
   entryId: right
   carryProgress: 0
   bringBackProgress: 1

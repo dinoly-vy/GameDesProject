@@ -210,8 +210,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c00bb3bb6020c044bc3b141c314aa8a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WizardController
-  detectRange: 11
-  loseRange: 16
+  detectRange: 8.5
+  loseRange: 11
   loseSightTime: 3
   artFacesLeft: 0
   tooClose: 3.5
@@ -241,5 +241,3 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDeath
   xpReward: 10
   evaporatePrefab: {fileID: 4433054174773775036, guid: 44d40c1e72a8bba47a584c92c7f42dbc, type: 3}
-  darkenTime: 0.25
-  fadeTime: 0.9

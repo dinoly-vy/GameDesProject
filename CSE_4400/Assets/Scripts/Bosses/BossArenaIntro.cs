@@ -19,6 +19,9 @@ public class BossArenaIntro : MonoBehaviour
     // Invisible lid that closes the ceiling hole once the player is down
     [SerializeField] private Collider2D ceilingCap;
 
+    // Said after the boss's entrance, before its health bar fills (Evely's BossEncounter1); empty = nothing
+    [SerializeField] private Conversation beforeFight;
+
     private IEnumerator Start()
     {
         if (boss == null) boss = FindFirstObjectByType<ArchDemonBoss>();
@@ -40,11 +43,17 @@ public class BossArenaIntro : MonoBehaviour
         if (ceilingCap != null) ceilingCap.enabled = true;
 
         // The boss appears inside its aura and bursts out, then its health bar fills up
+        // (the camera holds halfway between them, so both are in view on any screen shape)
+        var follow = FindFirstObjectByType<CameraFollow>();
+        if (follow != null && boss != null)
+            follow.LockAt(new Vector2((player.transform.position.x + boss.transform.position.x) * 0.5f, player.transform.position.y + follow.Offset.y));
         yield return new WaitForSeconds(bossDelay);
         if (boss != null) yield return boss.Entrance();
+        yield return DialogueBox.Play(beforeFight);
         if (healthBar != null) yield return healthBar.PlayIntro();
 
         // Fight!
+        if (follow != null) follow.Unlock();
         if (boss != null) boss.StartFight();
         controller.InputLocked = false;
 

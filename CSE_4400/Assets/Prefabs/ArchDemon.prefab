@@ -218,50 +218,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c4e06b3a6d5eb024796723a64cd7dd5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ArchDemonBoss
-  displayName: Arch Demon
-  floorY: 0
-  centerX: 0
-  halfWidth: 9
-  minHeight: 1
-  ceiling: 9
-  perchX: 7.5
-  perchHeight: 1.7
-  entranceAuraTime: 1.2
-  entranceSettle: 0.6
-  restTime:
-  - 1.4
-  - 1
-  - 0.7
-  tempo:
-  - 1
-  - 1.1
-  - 1.25
-  basicWeight: 1
-  aerialWeight: 0.8
-  arcWeight: 0.8
-  tooClose: 4.5
-  teleportChance: 0.5
-  flyTime: 1
-  flyArc: 3
-  bobHeight: 0.12
-  bobSpeed: 2.2
-  teleportTime: 0.16
-  teleportSparks: {fileID: 4631895357884836424, guid: d56c979823df95e4685b3d2c9482eac1, type: 3}
-  boltPrefab: {fileID: 9103737635275543997, guid: a196f77e967e83943aba77ec6601a4f3, type: 3}
-  castPoint: {x: 0.62, y: -0.15}
-  castChargeStart: 0.25
-  quickRelease: 0.19
-  firstBoltWindup: 0.6
-  boltInterval: 0.4
-  behindDistance: 1.7
-  meleeWindup: 0.4
-  meleeBurst: {fileID: 8681236091214050713, guid: 7b1ce9e9ee0c6a54b99ffca1f306538a, type: 3}
-  meleeRecover: 0.5
   homingPrefab: {fileID: 6127033881686823502, guid: b279ccc7c38f94e4e84c929d1120887f, type: 3}
   airHeight: 5.4
   airSweep: 7.5
   airSweepPeriod: 5
-  airWave: 0.45
   airShots: 4
   airShotInterval: 1.1
   airShotOutward: 0.6
@@ -299,19 +259,51 @@ MonoBehaviour:
   slamDamage: 1
   slamBursts: 8
   slamRecover: 0.9
+  boltPrefab: {fileID: 9103737635275543997, guid: a196f77e967e83943aba77ec6601a4f3, type: 3}
+  castChargeStart: 0.25
+  quickRelease: 0.19
+  firstBoltWindup: 0.6
+  boltInterval: 0.4
+  behindDistance: 1.7
+  meleeWindup: 0.4
+  meleeBurst: {fileID: 8681236091214050713, guid: 7b1ce9e9ee0c6a54b99ffca1f306538a, type: 3}
+  meleeRecover: 0.5
+  displayName: Arch Demon
+  floorY: 0
+  centerX: 0
+  halfWidth: 9
+  minHeight: 1
+  ceiling: 9
+  perchX: 7.5
+  perchHeight: 1.7
+  entranceAuraTime: 1.2
+  entranceSettle: 0.6
+  restTime:
+  - 1.4
+  - 1
+  - 0.7
+  tempo:
+  - 1
+  - 1.1
+  - 1.25
+  basicWeight: 1
+  aerialWeight: 0.8
+  arcWeight: 0.8
+  tooClose: 4.5
+  teleportChance: 0.5
+  flyTime: 1
+  flyArc: 3
+  teleportTime: 0.16
+  teleportSparks: {fileID: 4631895357884836424, guid: d56c979823df95e4685b3d2c9482eac1, type: 3}
+  touchDamage: 0
   contactDamage: 1
   contactInset: 0.1
-  hitColor: {r: 1, g: 0.55, b: 0.6, a: 1}
-  hitFlashTime: 0.1
   phaseChangeTime: 1.4
   xpReward: 60
   defeatedSprite: {fileID: -1462640314477377944, guid: 2e1793f6572fa5e42b47f1c1918e5e94, type: 3}
   defeatStun: 0.5
-  defeatGravity: 30
-  lyingAngle: 90
-  lyingHeight: 0.45
   defeatedGreySprite: {fileID: -2690751121904100019, guid: dfc91606012011c459ea32e6e6d61be9, type: 3}
-  greyTime: 1.2
   powerOrbPrefab: {fileID: 2702222706979165269, guid: f9566d90e04827e44aac2f3c680b38b9, type: 3}
   orbForward: 1.1
   orbHeight: 0.8
+  afterDefeat: {fileID: 11400000, guid: 579eb0b87e43bf14d9bff13d06f97ac3, type: 2}

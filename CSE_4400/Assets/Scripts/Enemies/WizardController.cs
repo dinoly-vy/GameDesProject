@@ -8,11 +8,11 @@ public class WizardController : MonoBehaviour
     private enum State { Idle, Walk, Cast, Dash, Hurt, Dead }
 
     [Header("Targeting")]
-    // Notices the player inside this distance (needs line of sight)
-    [SerializeField] private float detectRange = 11f;
+    // Notices the player inside this distance (needs line of sight; 8.5 = just inside the 5.5 camera's half width)
+    [SerializeField] private float detectRange = 8.5f;
 
     // Forgets the player beyond this distance, or after this long without line of sight
-    [SerializeField] private float loseRange = 16f;
+    [SerializeField] private float loseRange = 11f;
     [SerializeField] private float loseSightTime = 3f;
 
     // Tick if the sprite is drawn facing left

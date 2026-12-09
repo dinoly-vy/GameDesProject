@@ -436,6 +436,7 @@ public class PlayerController : MonoBehaviour
 
     // A rest spot that restores the flask: heal charges back to full
     public void RefillHealCharges() => healCharges = maxHealCharges;
+    public void SetHealCharges(int count) => healCharges = Mathf.Clamp(count, 0, maxHealCharges);
 
     // Held by an enemy grab (the Arch Demon's ram): shows the Hit pose the whole time
     public bool Grabbed { get; set; }
@@ -452,6 +453,9 @@ public class PlayerController : MonoBehaviour
     {
         doubleJumpUnlocked = doubleJumpEarned = true;
     }
+
+    // Loading a save that had it: the next scene's player has the double jump
+    public static void RestoreDoubleJump() => doubleJumpEarned = true;
 
     // Rising from a bounce pad: skip the jump-cut gravity until the apex
     private bool launched;

@@ -423,6 +423,8 @@ MonoBehaviour:
   hoverHeight: 0.95
   wakeDistance: 8.5
   lockCamera: 1
+  beforeFight: {fileID: 11400000, guid: 4c7b181e5926e4546bc23dbe61678774, type: 2}
+  afterDefeat: {fileID: 11400000, guid: 339f5c1bbf053794ba2819ee0519d491, type: 2}
   restTime:
   - 1.1
   - 0.7

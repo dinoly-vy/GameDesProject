@@ -38,6 +38,7 @@ public class SceneTransition : MonoBehaviour
         }
         if (freezeOnExit && body != null) body.simulated = false;
         if (other.TryGetComponent(out Health health)) health.Immune = true;
+        PlayerCarry.Store(other.gameObject);
 
         if (bringBackProgress) PlayerExperience.RestoreStash();
         else if (other.TryGetComponent(out PlayerExperience experience))
